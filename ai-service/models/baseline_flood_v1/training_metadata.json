@@ -1,0 +1,80 @@
+{
+  "pipeline_name": "NDIP Flood Risk Prediction Baseline Training",
+  "version": "1.0.0",
+  "execution_timestamp": "2026-11-25T23:59:03.125443",
+  "execution_duration_seconds": 22.89,
+  "library_versions": {
+    "python": "3.14.7",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0"
+  },
+  "random_seed": 42,
+  "datasets": {
+    "train_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_train.csv",
+    "val_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_validation.csv",
+    "test_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_test.csv",
+    "train_rows": 1372,
+    "val_rows": 4556,
+    "test_rows": 2180
+  },
+  "features": {
+    "input_feature_columns": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm",
+      "event_month",
+      "state_code",
+      "district_lgd_code"
+    ],
+    "numeric_features": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm"
+    ],
+    "categorical_features": [
+      "event_month",
+      "state_code",
+      "district_lgd_code"
+    ],
+    "transformed_feature_count": 214,
+    "excluded_leakage_columns": [
+      "event_date",
+      "event_day",
+      "event_duplicate_group_id",
+      "event_duplicate_status",
+      "event_incident_count",
+      "event_mapping_confidence",
+      "event_mapping_tier",
+      "event_raw_row_id",
+      "event_source",
+      "event_uei",
+      "event_year",
+      "label_provenance",
+      "label_source",
+      "same_day_rainfall_r1_mm",
+      "sample_label_class",
+      "sampling_stratum_tier",
+      "selection_reason",
+      "target_label"
+    ]
+  },
+  "artifacts": {
+    "model_joblib": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\flood_baseline_model.joblib",
+    "preprocessor_joblib": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\flood_preprocessor.joblib",
+    "validation_comparison_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\validation_model_comparison.csv",
+    "feature_importance_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\feature_importance.csv",
+    "evaluation_results_json": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\evaluation_results.json"
+  },
+  "verification": {
+    "model_reload_check_passed": true,
+    "feature_schema_match_passed": true,
+    "zero_leakage_features_verified": true,
+    "test_evaluated_once_only": true
+  }
+}

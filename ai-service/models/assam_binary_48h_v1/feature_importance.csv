@@ -1,0 +1,17 @@
+feature,val_perm_pr_auc_drop_mean,val_perm_pr_auc_drop_std
+rainfall_prev_1d_mm,0.03493,0.00434
+min_margin_to_warning_m,0.0246,0.01479
+riverlevel_change_3d_m,0.02195,0.0028
+min_margin_to_danger_m,0.01132,0.01154
+rainfall_prev_3d_mm,0.00938,0.00233
+rainfall_prev_7d_mm,0.00783,0.0027
+riverlevel_change_1d_m,0.0069,0.00285
+prediction_month,0.00293,0.00421
+max_stage_prev_3d_margin_to_warning_m,0.00203,0.00516
+latest_riverlevel_max_m,0.00192,0.0053
+latest_riverlevel_mean_m,0.00173,0.00421
+district_thresholded_station_count,0.00126,0.00128
+stations_reporting_at_cutoff,0.00121,0.00101
+latest_riverlevel_lag_days,0.0,0.0
+rainfall_prev_5d_mm,-0.00023,0.00103
+season,-0.00306,0.00225

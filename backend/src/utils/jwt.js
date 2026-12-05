@@ -40,6 +40,7 @@ export const generateToken = (payload, expiresIn) => {
       id: payload.id,
       role: payload.role,
       email: payload.email,
+      tokenVersion: payload.tokenVersion ?? 0,
     },
     secret,
     { expiresIn: tokenExpiresIn }

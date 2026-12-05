@@ -1,0 +1,35 @@
+{
+  "pipeline_name": "NDIP Phase 4.2 Flood Risk Model Improvement Experiment",
+  "version": "2.0.0",
+  "execution_timestamp": "2026-11-26T00:09:30.219453",
+  "execution_duration_seconds": 18.15,
+  "library_versions": {
+    "python": "3.14.7",
+    "scikit_learn": "1.9.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "joblib": "1.6.0"
+  },
+  "random_seed": 42,
+  "datasets": {
+    "train_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_train.csv",
+    "val_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_validation.csv",
+    "train_rows": 1372,
+    "val_rows": 4556,
+    "test_csv_touched": false
+  },
+  "artifacts": {
+    "model_joblib": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\flood_improved_model.joblib",
+    "preprocessor_joblib": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\flood_improved_preprocessor.joblib",
+    "feature_list_json": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\feature_list.json",
+    "validation_comparison_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\validation_model_comparison.csv",
+    "feature_importance_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\feature_importance.csv",
+    "evaluation_results_json": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\improved_flood_v2\\evaluation_results.json"
+  },
+  "verification": {
+    "model_reload_check_passed": true,
+    "preprocessor_reload_check_passed": true,
+    "raw_input_schema_exact_match": true,
+    "test_set_not_used_in_experiment": true
+  }
+}

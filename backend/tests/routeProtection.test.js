@@ -151,4 +151,40 @@ describe('Route Protection & RBAC Integration Tests', () => {
       assert.equal(res.status, 401);
     });
   });
+
+  describe('JWT Expiration & Invalid Token Rejection Across Protected Endpoints', () => {
+    test('rejects expired and invalid JWT tokens with 401 across auth, assistance, dashboard, and flood routes', async () => {
+      const expiredAdminToken = generateToken(
+        { id: 'a1', role: 'ADMIN', email: 'admin@ndip.gov' },
+        '-10s'
+      );
+      const unknownRoleToken = generateToken({
+        id: 'u1',
+        role: 'GUEST',
+        email: 'guest@ndip.gov',
+      });
+
+      const protectedTargets = [
+        { method: 'GET', url: '/api/auth/me' },
+        { method: 'GET', url: '/api/assistance-requests/my' },
+        { method: 'GET', url: '/api/dashboard/summary' },
+        { method: 'GET', url: '/api/dashboard/assistance-requests' },
+        { method: 'POST', url: '/api/flood/predict' },
+      ];
+
+      for (const target of protectedTargets) {
+        const expiredRes = await request(app, {
+          ...target,
+          headers: { authorization: `Bearer ${expiredAdminToken}` },
+        });
+        assert.equal(expiredRes.status, 401, `Expired token must return 401 on ${target.url}`);
+
+        const unknownRoleRes = await request(app, {
+          ...target,
+          headers: { authorization: `Bearer ${unknownRoleToken}` },
+        });
+        assert.equal(unknownRoleRes.status, 401, `Invalid role claim must return 401 on ${target.url}`);
+      }
+    });
+  });
 });

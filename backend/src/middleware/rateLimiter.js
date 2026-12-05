@@ -43,4 +43,35 @@ export const createAuthLimiter = (customOptions = {}) => {
  */
 export const authLimiter = createAuthLimiter();
 
+const resetRateLimitHandler = (req, res) => {
+  res.status(429).json({
+    success: false,
+    error: 'Too Many Requests',
+    message: 'Too many password reset attempts from this IP address. Please try again later.',
+  });
+};
+
+/**
+ * Dedicated per-endpoint rate limiters for password-reset endpoints so React StrictMode
+ * validation fetches or normal retries do not prematurely exhaust a shared bucket.
+ */
+export const forgotPasswordLimiter = createAuthLimiter({
+  limit: process.env.PASSWORD_RESET_RATE_LIMIT_MAX
+    ? parseInt(process.env.PASSWORD_RESET_RATE_LIMIT_MAX, 10)
+    : 5,
+  handler: resetRateLimitHandler,
+});
+
+export const resetValidateLimiter = createAuthLimiter({
+  limit: 20,
+  handler: resetRateLimitHandler,
+});
+
+export const resetPasswordSubmitLimiter = createAuthLimiter({
+  limit: 10,
+  handler: resetRateLimitHandler,
+});
+
+export const passwordResetLimiter = forgotPasswordLimiter;
+
 export default authLimiter;

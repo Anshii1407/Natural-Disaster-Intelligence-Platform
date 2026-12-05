@@ -3,6 +3,8 @@
  * Centralizes HTTP communication with backend authentication endpoints.
  */
 
+import { notifySessionExpired } from '../utils/jwtClient';
+
 const API_BASE = (import.meta.env.VITE_BACKEND_URL || 'http://localhost:5000').replace(/\/+$/, '');
 
 /**
@@ -110,10 +112,76 @@ export async function getMeApi(token) {
         Authorization: `Bearer ${token}`,
       },
     });
+    if (response.status === 401) {
+      notifySessionExpired();
+    }
     return await parseResponse(response);
   } catch (error) {
     if (error.name === 'TypeError' && error.message.includes('fetch')) {
       const netError = new Error('Cannot connect to authentication service.');
+      netError.status = 0;
+      throw netError;
+    }
+    throw error;
+  }
+}
+
+export async function forgotPasswordApi({ email }) {
+  try {
+    const response = await fetch(`${API_BASE}/api/auth/forgot-password`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ email }),
+    });
+    return await parseResponse(response);
+  } catch (error) {
+    if (error.name === 'TypeError' && error.message.includes('fetch')) {
+      const netError = new Error('Cannot connect to authentication service. Ensure backend is running.');
+      netError.status = 0;
+      throw netError;
+    }
+    throw error;
+  }
+}
+
+export async function validateResetTokenApi(token, { signal = null } = {}) {
+  try {
+    const response = await fetch(
+      `${API_BASE}/api/auth/reset-password/validate?token=${encodeURIComponent(token || '')}`,
+      {
+        method: 'GET',
+        headers: {
+          Accept: 'application/json',
+        },
+        signal,
+      }
+    );
+    return await parseResponse(response);
+  } catch (error) {
+    if (error.name === 'TypeError' && error.message.includes('fetch')) {
+      const netError = new Error('Cannot connect to authentication service. Ensure backend is running.');
+      netError.status = 0;
+      throw netError;
+    }
+    throw error;
+  }
+}
+
+export async function resetPasswordApi({ token, password, confirmPassword }) {
+  try {
+    const response = await fetch(`${API_BASE}/api/auth/reset-password`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify({ token, password, confirmPassword }),
+    });
+    return await parseResponse(response);
+  } catch (error) {
+    if (error.name === 'TypeError' && error.message.includes('fetch')) {
+      const netError = new Error('Cannot connect to authentication service. Ensure backend is running.');
       netError.status = 0;
       throw netError;
     }

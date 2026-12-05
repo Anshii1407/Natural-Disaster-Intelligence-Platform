@@ -1,0 +1,124 @@
+{
+  "evaluation_metadata": {
+    "evaluation_stage": "Phase 4.3 Final Baseline Test Evaluation",
+    "execution_timestamp": "2026-11-26T00:15:19.711068",
+    "test_set_used_for_tuning_or_selection": false,
+    "threshold_tuning_performed": false
+  },
+  "retained_model": {
+    "model_name": "LogisticRegression(C=0.1, class_weight=balanced)",
+    "model_family": "LogisticRegression",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "model_joblib_path": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\flood_baseline_model.joblib",
+    "model_joblib_sha256": "8334a1cda324987142f91d365b86503f7ab844e4c4f98aa00d5bc185d67dee85",
+    "preprocessor_joblib_path": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\models\\baseline_flood_v1\\flood_preprocessor.joblib",
+    "preprocessor_joblib_sha256": "65e71cee495a7cb9905e139711ea6933c0665b8091d90c615f8c07c3fce61754"
+  },
+  "preprocessing_and_schema": {
+    "input_feature_columns": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm",
+      "event_month",
+      "state_code",
+      "district_lgd_code"
+    ],
+    "numeric_features": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm"
+    ],
+    "categorical_features": [
+      "event_month",
+      "state_code",
+      "district_lgd_code"
+    ],
+    "encoded_feature_count": 214,
+    "standalone_preprocessor_parity_verified": true,
+    "feature_schema_match_verified": true
+  },
+  "test_dataset": {
+    "file_path": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_test.csv",
+    "file_sha256": "1842c11f83a9d21cb78f32c1d854298f95285dcc97e41eff51be68eb9708c1d3",
+    "year": 2023,
+    "date_range": {
+      "min_date": "2023-01-15",
+      "max_date": "2023-12-06"
+    },
+    "total_samples": 2180,
+    "confirmed_flood_positives": 545,
+    "proxy_negatives": 1635,
+    "neg_to_pos_ratio": 3.0,
+    "unique_districts": 221,
+    "unique_states": 25
+  },
+  "test_metrics": {
+    "threshold": 0.5,
+    "pr_auc": 0.395862,
+    "roc_auc": 0.670517,
+    "precision": 0.382208,
+    "recall": 0.425688,
+    "f1_score": 0.402778,
+    "accuracy": 0.684404,
+    "confusion_matrix": {
+      "tn": 1260,
+      "fp": 375,
+      "fn": 313,
+      "tp": 232,
+      "matrix_2x2": [
+        [
+          1260,
+          375
+        ],
+        [
+          313,
+          232
+        ]
+      ]
+    }
+  },
+  "validation_reference_metrics": {
+    "threshold": 0.5,
+    "precision": 0.495094,
+    "recall": 0.575944,
+    "f1_score": 0.532468,
+    "pr_auc": 0.560157,
+    "roc_auc": 0.74805,
+    "confusion_matrix": {
+      "tn": 2748,
+      "fp": 669,
+      "fn": 483,
+      "tp": 656,
+      "matrix_2x2": [
+        [
+          2748,
+          669
+        ],
+        [
+          483,
+          656
+        ]
+      ]
+    },
+    "support": {
+      "positives": 1139,
+      "proxy_negatives": 3417,
+      "total": 4556
+    }
+  },
+  "limitations": [
+    "Output scores are trained on a 3:1 proxy-negative sample (25% positive) with class_weight='balanced' and must NOT be interpreted as calibrated real-world flood probabilities.",
+    "Proxy-negative test records reflect absence of an IFI flood report outside +/-14 days, not physically verified flood-free days.",
+    "Training data (2014-2020) includes only 343 positives across 167 districts, whereas the 2023 test set has 545 positives across 221 districts (introducing district-shift and reporting-density differences).",
+    "Predictors are restricted to 0.25-degree antecedent rainfall (1, 3, 5, 7, 10-day windows) plus month/state/district identifiers without river gauge, elevation, slope, or soil-moisture data."
+  ]
+}

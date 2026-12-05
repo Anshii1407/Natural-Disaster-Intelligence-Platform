@@ -1,0 +1,60 @@
+{
+  "pipeline_metadata": {
+    "pipeline_name": "ndip_flood_event_preprocessing",
+    "version": "1.0.0",
+    "execution_timestamp": "2026-11-25T01:25:29.331565",
+    "input_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\raw\\India_Flood_Inventory_v3.csv",
+    "crosswalk_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\crosswalks\\ifi_district_lgd_crosswalk.csv",
+    "lgd_master_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\reference\\lgd_district_master.csv",
+    "output_directory": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed"
+  },
+  "reconciliation": {
+    "total_input_records": 6876,
+    "total_cleaned_records": 4208,
+    "total_review_records": 2668,
+    "records_lost_or_dropped": 0,
+    "reconciliation_status": "PASSED"
+  },
+  "cleaned_dataset_statistics": {
+    "total_cleaned_records": 4208,
+    "unique_district_day_onsets": 4147,
+    "single_incident_onsets": 4098,
+    "multi_incident_groups": 49,
+    "primary_events": 4147,
+    "secondary_duplicate_incidents": 61,
+    "mapping_tier_distribution": {
+      "TIER_1_EXACT": 3968,
+      "TIER_2A_CONTROLLED_ALIAS": 174,
+      "TIER_2B_HISTORICAL_REORGANIZATION": 66
+    },
+    "temporal_coverage": {
+      "min_start_date": "1968-08-01",
+      "max_start_date": "2023-09-12",
+      "unique_years_count": 54,
+      "peak_decades": {
+        "1968-1979": 80,
+        "1980-1989": 454,
+        "1990-1999": 634,
+        "2000-2009": 547,
+        "2010-2019": 517,
+        "2020-2023": 1976
+      }
+    }
+  },
+  "review_dataset_statistics": {
+    "total_review_records": 2668,
+    "by_category": {
+      "MULTI_DISTRICT_AGGREGATE": 2378,
+      "TIER_3_MAPPING_REVIEW": 131,
+      "NARRATIVE_EXCLUDED": 81,
+      "EMPTY_DISTRICT": 60,
+      "MISSING_START_DATE": 18
+    }
+  },
+  "inclusion_criteria": "A record is included in flood_events_cleaned.csv if and only if: (1) It represents a single-district entity with an approved, validated mapping to an official LGD code (Tiers 1, 2A, 2B); and (2) It contains a valid, parseable flood start date. Records in this file have an explicit duplicate_status and is_primary_onset_event flag to enable unambiguous positive onset labeling without synthetic data.",
+  "known_limitations": [
+    "Cleaned records reflect reported disaster incidents and may carry reporting bias toward severe/damaging events.",
+    "Multi-district events (2,378 rows) are preserved in the review queue and not allocated to districts in Step 1.",
+    "End dates and calculated durations are missing in records where only the onset date was documented."
+  ]
+}

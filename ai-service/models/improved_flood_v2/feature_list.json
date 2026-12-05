@@ -1,0 +1,46 @@
+{
+  "raw_input_columns": [
+    "pre_event_rainfall_prev_1d_mm",
+    "pre_event_rainfall_prev_3d_mm",
+    "pre_event_rainfall_prev_5d_mm",
+    "pre_event_rainfall_prev_7d_mm",
+    "pre_event_rainfall_prev_10d_mm",
+    "event_month",
+    "state_code",
+    "district_lgd_code"
+  ],
+  "selected_feature_mode": "compact_log1p",
+  "engineered_numeric_features": [
+    "log1p_prev_1d",
+    "log1p_prev_3d",
+    "log1p_prev_5d",
+    "log1p_prev_7d",
+    "log1p_prev_10d",
+    "rain_1d_to_7d_share"
+  ],
+  "selected_categorical_features": [
+    "event_month",
+    "state_code"
+  ],
+  "encoded_feature_count": 48,
+  "excluded_leakage_columns": [
+    "event_date",
+    "event_day",
+    "event_duplicate_group_id",
+    "event_duplicate_status",
+    "event_incident_count",
+    "event_mapping_confidence",
+    "event_mapping_tier",
+    "event_raw_row_id",
+    "event_source",
+    "event_uei",
+    "event_year",
+    "label_provenance",
+    "label_source",
+    "same_day_rainfall_r1_mm",
+    "sample_label_class",
+    "sampling_stratum_tier",
+    "selection_reason",
+    "target_label"
+  ]
+}

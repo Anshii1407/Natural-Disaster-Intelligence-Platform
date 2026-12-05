@@ -1,0 +1,17 @@
+feature,level,importance_mean_pr_auc_drop,importance_std
+log1p_prev_5d,engineered_feature,0.132658,0.009294
+log1p_prev_1d,engineered_feature,0.078429,0.009691
+event_month,engineered_feature,0.060061,0.005004
+log1p_prev_3d,engineered_feature,0.029324,0.005749
+state_code,engineered_feature,0.006977,0.00371
+log1p_prev_10d,engineered_feature,0.005271,0.001019
+log1p_prev_7d,engineered_feature,-0.003779,0.003805
+rain_1d_to_7d_share,engineered_feature,-0.007524,0.00439
+pre_event_rainfall_prev_1d_mm,raw_input,0.271343,0.004112
+pre_event_rainfall_prev_5d_mm,raw_input,0.132658,0.009294
+pre_event_rainfall_prev_7d_mm,raw_input,0.091002,0.010317
+event_month,raw_input,0.060061,0.005004
+pre_event_rainfall_prev_3d_mm,raw_input,0.029324,0.005749
+state_code,raw_input,0.006977,0.00371
+pre_event_rainfall_prev_10d_mm,raw_input,0.005271,0.001019
+district_lgd_code,raw_input,0.0,0.0

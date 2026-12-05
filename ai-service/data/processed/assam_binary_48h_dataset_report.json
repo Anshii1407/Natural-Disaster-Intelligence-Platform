@@ -1,0 +1,267 @@
+{
+  "generated_at": "2026-12-02T14:37:11.390132",
+  "dataset_version": "assam_binary_48h_v1",
+  "output_csv": "data/processed/assam_binary_flood_dataset_48h.csv",
+  "prediction_definition": {
+    "prediction_timestamp_ist": "{prediction_date}T23:59:59+05:30",
+    "forecast_horizon": "(prediction_timestamp, prediction_timestamp + 48h]",
+    "calendar_equivalent_window": "[prediction_date + 1d, prediction_date + 2d]",
+    "temporal_resolution_caveat": "Underlying IFI flood onsets are date-only (00:00 placeholder), IMD gridded rainfall accumulates daily (08:30 IST to 08:30 IST ending on prediction_date), and CWC FFS riverlevel_daily is aggregated by calendar day (00:00-23:59). Thus the dataset provides a leakage-free 2-calendar-day (0-48h daily-resolved / approximate ~24-48h) early-warning horizon rather than sub-daily hour-exact lead times."
+  },
+  "study_coverage": {
+    "districts_count": 19,
+    "date_range": "2018-01-01 to 2023-12-31",
+    "total_panel_district_days": 41629
+  },
+  "reconciliation": {
+    "total_panel_district_days": 41629,
+    "total_included_observations": 29857,
+    "total_excluded_district_days": 11772,
+    "reconciliation_passed": true,
+    "exclusion_breakdown": {
+      "AMBIGUOUS_CWC_ABOVE_WARNING_WITHOUT_IFI": 3926,
+      "MISSING_CWC_MONITORING_48H_WINDOW": 1938,
+      "PRE_OR_POST_FLOOD_TRANSITION_BUFFER": 3925,
+      "ACTIVE_FLOOD_ON_PREDICTION_DATE": 1713,
+      "SPLIT_BOUNDARY_OR_POST_2023_WINDOW": 114,
+      "UNCONFIRMED_IFI_MULTI_DISTRICT_EXCLUSION": 156
+    }
+  },
+  "class_balance": {
+    "total_observations": 29857,
+    "flood_count": 326,
+    "no_flood_count": 29531,
+    "positive_rate_pct": 1.092,
+    "unique_flood_event_clusters": 163,
+    "lead_horizon_breakdown": {
+      "24_48H_CALENDAR_DAY_2": 163,
+      "0_24H_CALENDAR_DAY_1": 163
+    },
+    "label_source_breakdown": {
+      "CWC_48H_BELOW_WARN_IFI_EXCLUDED": 29531,
+      "IFI_MULTI_DISTRICT_CWC_CONFIRMED": 96,
+      "IFI_SINGLE_DISTRICT": 178,
+      "IFI_AND_CWC_CORROBORATED": 28,
+      "CWC_DANGER_EXCEEDANCE_ONSET": 24
+    }
+  },
+  "chronological_splits": {
+    "train": {
+      "years": "2018-2021",
+      "total": 20210,
+      "flood": 120,
+      "no_flood": 20090,
+      "positive_rate_pct": 0.594
+    },
+    "validation": {
+      "years": "2022",
+      "total": 4546,
+      "flood": 110,
+      "no_flood": 4436,
+      "positive_rate_pct": 2.42
+    },
+    "test": {
+      "years": "2023",
+      "total": 5101,
+      "flood": 96,
+      "no_flood": 5005,
+      "positive_rate_pct": 1.882
+    }
+  },
+  "year_breakdown": {
+    "2018": {
+      "flood": 20,
+      "no_flood": 5612
+    },
+    "2019": {
+      "flood": 50,
+      "no_flood": 4431
+    },
+    "2020": {
+      "flood": 20,
+      "no_flood": 4285
+    },
+    "2021": {
+      "flood": 30,
+      "no_flood": 5762
+    },
+    "2022": {
+      "flood": 110,
+      "no_flood": 4436
+    },
+    "2023": {
+      "flood": 96,
+      "no_flood": 5005
+    }
+  },
+  "district_breakdown": {
+    "Barpeta": {
+      "flood": 16,
+      "no_flood": 1284
+    },
+    "Bongaigaon": {
+      "flood": 16,
+      "no_flood": 1644
+    },
+    "Cachar": {
+      "flood": 10,
+      "no_flood": 1829
+    },
+    "Dhubri": {
+      "flood": 14,
+      "no_flood": 1501
+    },
+    "Dibrugarh": {
+      "flood": 24,
+      "no_flood": 1471
+    },
+    "Goalpara": {
+      "flood": 16,
+      "no_flood": 1469
+    },
+    "Golaghat": {
+      "flood": 24,
+      "no_flood": 1478
+    },
+    "Hailakandi": {
+      "flood": 8,
+      "no_flood": 1910
+    },
+    "Jorhat": {
+      "flood": 14,
+      "no_flood": 1290
+    },
+    "Kamrup": {
+      "flood": 20,
+      "no_flood": 1652
+    },
+    "Kamrup Metropolitan": {
+      "flood": 16,
+      "no_flood": 1609
+    },
+    "Kokrajhar": {
+      "flood": 14,
+      "no_flood": 1632
+    },
+    "Lakhimpur": {
+      "flood": 24,
+      "no_flood": 1537
+    },
+    "Morigaon": {
+      "flood": 14,
+      "no_flood": 1660
+    },
+    "Nagaon": {
+      "flood": 24,
+      "no_flood": 1588
+    },
+    "Nalbari": {
+      "flood": 18,
+      "no_flood": 1633
+    },
+    "Sivasagar": {
+      "flood": 20,
+      "no_flood": 1621
+    },
+    "Sonitpur": {
+      "flood": 18,
+      "no_flood": 1315
+    },
+    "Tinsukia": {
+      "flood": 16,
+      "no_flood": 1408
+    }
+  },
+  "feature_schema": {
+    "strictly_pre_cutoff_model_features": [
+      "prediction_year",
+      "prediction_month",
+      "season",
+      "rainfall_prev_1d_mm",
+      "rainfall_prev_3d_mm",
+      "rainfall_prev_5d_mm",
+      "rainfall_prev_7d_mm",
+      "district_thresholded_station_count",
+      "stations_reporting_at_cutoff",
+      "latest_riverlevel_lag_days",
+      "latest_riverlevel_max_m",
+      "latest_riverlevel_mean_m",
+      "min_margin_to_warning_m",
+      "min_margin_to_danger_m",
+      "max_stage_prev_3d_margin_to_warning_m",
+      "riverlevel_change_1d_m",
+      "riverlevel_change_3d_m"
+    ],
+    "missing_feature_counts": {
+      "riverlevel_change_1d_m": 136,
+      "riverlevel_change_3d_m": 236,
+      "latest_riverlevel_lag_days": 2,
+      "latest_riverlevel_max_m": 2,
+      "latest_riverlevel_mean_m": 2,
+      "min_margin_to_warning_m": 2,
+      "min_margin_to_danger_m": 2,
+      "max_stage_prev_3d_margin_to_warning_m": 2
+    },
+    "feature_medians_by_class": {
+      "rainfall_prev_1d_mm": {
+        "flood_median": 16.28,
+        "no_flood_median": 0.0
+      },
+      "rainfall_prev_3d_mm": {
+        "flood_median": 47.03,
+        "no_flood_median": 1.1
+      },
+      "rainfall_prev_5d_mm": {
+        "flood_median": 72.925,
+        "no_flood_median": 4.07
+      },
+      "rainfall_prev_7d_mm": {
+        "flood_median": 91.53,
+        "no_flood_median": 7.4
+      },
+      "latest_riverlevel_max_m": {
+        "flood_median": 55.095,
+        "no_flood_median": 50.11
+      },
+      "min_margin_to_warning_m": {
+        "flood_median": 0.13,
+        "no_flood_median": 2.02
+      },
+      "min_margin_to_danger_m": {
+        "flood_median": 1.105,
+        "no_flood_median": 2.91
+      },
+      "riverlevel_change_1d_m": {
+        "flood_median": 0.19,
+        "no_flood_median": 0.0
+      },
+      "riverlevel_change_3d_m": {
+        "flood_median": 0.51,
+        "no_flood_median": -0.01
+      }
+    }
+  },
+  "leakage_and_integrity_checks": {
+    "shared_event_clusters_across_splits": 0,
+    "forecast_horizon_violations": 0,
+    "onset_after_cutoff_violations": 0,
+    "post_cutoff_rainfall_days_used": 0,
+    "post_cutoff_river_days_used": 0,
+    "cwc_audit_summary": {
+      "total_assam_ffs_stations": 84,
+      "thresholded_stations_in_19_districts": 33,
+      "stations_without_warning_level_in_19_districts": 39,
+      "embedded_header_rows_skipped": 1,
+      "invalid_numeric_station_rows_skipped": 0,
+      "duplicate_station_day_rows": 0,
+      "telemetry_spikes_removed": 17
+    },
+    "ifi_audit_summary": {
+      "ifi_single_district_primary": 320,
+      "ifi_multi_district_cwc_confirmed": 638,
+      "ifi_monthly_aggregate_district_entries_deferred_to_cwc": 75,
+      "ifi_multi_district_unconfirmed_excluded": 111
+    },
+    "cwc_danger_waves_detected": 26
+  }
+}

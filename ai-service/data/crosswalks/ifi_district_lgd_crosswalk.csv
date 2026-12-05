@@ -1,0 +1,679 @@
+raw_district,raw_state,clean_district,clean_state,match_tier,match_status,confidence_score,resolved_state_name,resolved_state_code,resolved_district_name,resolved_district_lgd_code,census_2011_code,ifi_event_count,mapping_notes
+North And Middle Andaman,Andaman & Nicobar Islands,north and middle andaman,andaman nicobar islands,TIER_1_EXACT,APPROVED_EXACT,1.00,Andaman And Nicobar Islands,35,North And Middle Andaman,632,639,2,Exact state-aware match to official LGD district
+South Andamans,Andaman & Nicobar Islands,south andamans,andaman nicobar islands,TIER_1_EXACT,APPROVED_EXACT,1.00,Andaman And Nicobar Islands,35,South Andamans,602,640,1,Exact state-aware match to official LGD district
+Adilabad,Andhra Pradesh,adilabad,andhra pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Telangana,36,Adilabad,501,532,3,Bifurcated into Telangana in June 2014
+Ananthapuramuamu,Andhra Pradesh,ananthapuramuamu,andhra pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Andhra Pradesh,28,Ananthapuramu,502,553,3,IFI stutter corruption for Ananthapuramu
+Chittoor,Andhra Pradesh,chittoor,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Chittoor,503,554,1,Exact state-aware match to official LGD district
+Dakshina Kannada,Andhra Pradesh,dakshina kannada,andhra pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Dakshina Kannada under Andhra Pradesh; geographically in Karnataka
+East Godavari,Andhra Pradesh,east godavari,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,East Godavari,505,545,5,Exact state-aware match to official LGD district
+Guntur,Andhra Pradesh,guntur,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Guntur,506,548,2,Exact state-aware match to official LGD district
+Hyderabad,Andhra Pradesh,hyderabad,andhra pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Telangana,36,Hyderabad,507,536,8,Bifurcated into Telangana in June 2014
+Karimnagar,Andhra Pradesh,karimnagar,andhra pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Telangana,36,Karimnagar,508,534,1,Bifurcated into Telangana in June 2014
+Khammam,Andhra Pradesh,khammam,andhra pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Telangana,36,Khammam,509,541,3,Bifurcated into Telangana in June 2014
+Krishna,Andhra Pradesh,krishna,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Krishna,510,547,1,Exact state-aware match to official LGD district
+Kurnool,Andhra Pradesh,kurnool,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Kurnool,511,552,4,Exact state-aware match to official LGD district
+Nizamabad,Andhra Pradesh,nizamabad,andhra pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Telangana,36,Nizamabad,516,533,1,Bifurcated into Telangana in June 2014
+Papum Pare,Andhra Pradesh,papum pare,andhra pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Papum Pare under Andhra Pradesh; geographically in Arunachal Pradesh
+Prakasam,Andhra Pradesh,prakasam,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Prakasam,517,549,3,Exact state-aware match to official LGD district
+Sri Potti Sriramulu Nellore,Andhra Pradesh,sri potti sriramulu nellore,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Sri Potti Sriramulu Nellore,515,550,7,Exact state-aware match to official LGD district
+Srikakulam,Andhra Pradesh,srikakulam,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Srikakulam,519,542,6,Exact state-aware match to official LGD district
+Visakhapatnam,Andhra Pradesh,visakhapatnam,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,Visakhapatnam,520,544,4,Exact state-aware match to official LGD district
+West Godavari,Andhra Pradesh,west godavari,andhra pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Andhra Pradesh,28,West Godavari,523,546,6,Exact state-aware match to official LGD district
+Y.S.R.,Andhra Pradesh,y s r,andhra pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Andhra Pradesh,28,Y.S.R. Kadapa,504,551,2,Abbreviation Y.S.R. for Y.S.R. Kadapa
+Anjaw,Arunachal Pradesh,anjaw,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Anjaw,628,260,3,Exact state-aware match to official LGD district
+Changlang,Arunachal Pradesh,changlang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Changlang,229,253,4,Exact state-aware match to official LGD district
+Dibang Valley,Arunachal Pradesh,dibang valley,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Dibang Valley,230,257,2,Exact state-aware match to official LGD district
+East Siang,Arunachal Pradesh,east siang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,East Siang,232,251,1,Exact state-aware match to official LGD district
+Itanagar,Arunachal Pradesh,itanagar,arunachal pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,19,[SUBDISTRICT_OR_CITY] State capital city; located in Papum Pare district
+Kamle,Arunachal Pradesh,kamle,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Kamle,718,000,4,Exact state-aware match to official LGD district
+Kra Daadi,Arunachal Pradesh,kra daadi,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Kra Daadi,677,000,5,Exact state-aware match to official LGD district
+Kurung Kumey,Arunachal Pradesh,kurung kumey,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Kurung Kumey,233,256,8,Exact state-aware match to official LGD district
+Leparada,Arunachal Pradesh,leparada,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Leparada,724,000,1,Exact state-aware match to official LGD district
+Lohit,Arunachal Pradesh,lohit,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Lohit,234,259,11,Exact state-aware match to official LGD district
+Longding,Arunachal Pradesh,longding,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Longding,666,000,3,Exact state-aware match to official LGD district
+Lower Dibang Valley,Arunachal Pradesh,lower dibang valley,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Lower Dibang Valley,235,258,2,Exact state-aware match to official LGD district
+Lower Lower Subansiri,Arunachal Pradesh,lower lower subansiri,arunachal pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[TYPO_STUTTER] Repetition corruption for Lower Subansiri
+Lower Subansiri,Arunachal Pradesh,lower subansiri,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Lower Subansiri,236,255,1,Exact state-aware match to official LGD district
+Namsai,Arunachal Pradesh,namsai,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Namsai,678,000,1,Exact state-aware match to official LGD district
+Pakke Kessang,Arunachal Pradesh,pakke kessang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Pakke Kessang,723,000,1,Exact state-aware match to official LGD district
+Papum Pare,Arunachal Pradesh,papum pare,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Papum Pare,237,248,9,Exact state-aware match to official LGD district
+Siang,Arunachal Pradesh,siang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Siang,679,000,1,Exact state-aware match to official LGD district
+Tawang,Arunachal Pradesh,tawang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Tawang,238,245,10,Exact state-aware match to official LGD district
+Tirap,Arunachal Pradesh,tirap,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Tirap,239,254,2,Exact state-aware match to official LGD district
+Upper Lower Subansiri,Arunachal Pradesh,upper lower subansiri,arunachal pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,4,[CONCATENATED_DISTRICTS] Concatenation of Upper and Lower Subansiri
+Upper Siang,Arunachal Pradesh,upper siang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,Upper Siang,240,252,4,Exact state-aware match to official LGD district
+West Siang,Arunachal Pradesh,west siang,arunachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Arunachal Pradesh,12,West Siang,243,250,5,Exact state-aware match to official LGD district
+Baksa,Assam,baksa,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Baksa,616,324,40,Exact state-aware match to official LGD district
+Barpeta,Assam,barpeta,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Barpeta,280,303,31,Exact state-aware match to official LGD district
+Biswanath,Assam,biswanath,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Biswanath,705,000,15,Exact state-aware match to official LGD district
+Bongaigaon,Assam,bongaigaon,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Bongaigaon,281,319,7,Exact state-aware match to official LGD district
+Cachar,Assam,cachar,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Cachar,282,316,40,Exact state-aware match to official LGD district
+Charaideo,Assam,charaideo,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Charaideo,708,000,4,Exact state-aware match to official LGD district
+Chirang,Assam,chirang,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Chirang,612,320,13,Exact state-aware match to official LGD district
+Dakshina Kannada,Assam,dakshina kannada,assam,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Dakshina Kannada under Assam; geographically in Karnataka
+Darrang,Assam,darrang,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Darrang,283,325,28,Exact state-aware match to official LGD district
+Dhemaji,Assam,dhemaji,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Dhemaji,284,308,40,Exact state-aware match to official LGD district
+Dhubri,Assam,dhubri,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Dhubri,285,301,17,Exact state-aware match to official LGD district
+Dibrugarh,Assam,dibrugarh,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Dibrugarh,286,310,26,Exact state-aware match to official LGD district
+Dima Hasao,Assam,dima hasao,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Dima Hasao,299,315,9,Exact state-aware match to official LGD district
+Goalpara,Assam,goalpara,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Goalpara,287,302,16,Exact state-aware match to official LGD district
+Golaghat,Assam,golaghat,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Golaghat,288,313,21,Exact state-aware match to official LGD district
+Hailakandi,Assam,hailakandi,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Hailakandi,289,318,8,Exact state-aware match to official LGD district
+Hojai,Assam,hojai,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Hojai,709,000,14,Exact state-aware match to official LGD district
+Jorhat,Assam,jorhat,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Jorhat,290,312,14,Exact state-aware match to official LGD district
+Kamrup,Assam,kamrup,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Kamrup,291,321,41,Exact state-aware match to official LGD district
+Kamrup Metro,Assam,kamrup metro,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Kamrup Metro,618,322,18,Exact state-aware match to official LGD district
+Karbi Anglong,Assam,karbi anglong,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Karbi Anglong,292,314,6,Exact state-aware match to official LGD district
+Karimganj,Assam,karimganj,assam,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Assam,18,Sribhumi,293,317,14,Official renaming to Sribhumi in Dec 2024
+Kokrajhar,Assam,kokrajhar,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Kokrajhar,294,300,12,Exact state-aware match to official LGD district
+Lakhimpur,Assam,lakhimpur,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Lakhimpur,295,307,41,Exact state-aware match to official LGD district
+Majuli,Assam,majuli,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Majuli,706,000,10,Exact state-aware match to official LGD district
+Mancachar,Assam,mancachar,assam,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[SUBDISTRICT_OR_CITY] Historical town in South Salmara-Mankachar district
+Marigaon,Assam,marigaon,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Marigaon,296,304,23,Exact state-aware match to official LGD district
+Nagaon,Assam,nagaon,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Nagaon,297,305,40,Exact state-aware match to official LGD district
+Nalbari,Assam,nalbari,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Nalbari,298,323,23,Exact state-aware match to official LGD district
+Sivasagar,Assam,sivasagar,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Sivasagar,300,311,15,Exact state-aware match to official LGD district
+Sonitpur,Assam,sonitpur,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Sonitpur,301,306,22,Exact state-aware match to official LGD district
+South Assam,Assam,south assam,assam,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[REGIONAL_NARRATIVE] Barak valley regional grouping (Cachar, Karimganj, Hailakandi)"
+South Salmara Mancachar,Assam,south salmara mancachar,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,South Salmara Mancachar,707,000,1,Exact state-aware match to official LGD district
+Tinsukia,Assam,tinsukia,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Tinsukia,302,309,4,Exact state-aware match to official LGD district
+Udalguri,Assam,udalguri,assam,TIER_1_EXACT,APPROVED_EXACT,1.00,Assam,18,Udalguri,617,326,12,Exact state-aware match to official LGD district
+Begusarai,Bihar,begusarai,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Begusarai,191,222,2,Exact state-aware match to official LGD district
+Bhagalpur,Bihar,bhagalpur,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Bhagalpur,192,224,2,Exact state-aware match to official LGD district
+Darbhanga,Bihar,darbhanga,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Darbhanga,195,215,1,Exact state-aware match to official LGD district
+Gaya,Bihar,gaya,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Gaya,196,236,1,Exact state-aware match to official LGD district
+Katihar,Bihar,katihar,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Katihar,201,212,3,Exact state-aware match to official LGD district
+Kishanganj,Bihar,kishanganj,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Kishanganj,203,210,1,Exact state-aware match to official LGD district
+Madhubani,Bihar,madhubani,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Madhubani,206,207,1,Exact state-aware match to official LGD district
+Munger,Bihar,munger,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Munger,207,226,3,Exact state-aware match to official LGD district
+Muzaffarpur,Bihar,muzaffarpur,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Muzaffarpur,208,216,1,Exact state-aware match to official LGD district
+Nawada,Bihar,nawada,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Nawada,210,237,1,Exact state-aware match to official LGD district
+Pashchim Champaran,Bihar,pashchim champaran,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Pashchim Champaran,211,203,1,Exact state-aware match to official LGD district
+Pashchimi West Singhbhum,Bihar,pashchimi west singhbhum,bihar,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Jharkhand,20,West Singhbhum,343,368,1,Carved out of Bihar into Jharkhand in Nov 2000 (with IFI prefix corruption)
+Patna,Bihar,patna,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Patna,212,230,9,Exact state-aware match to official LGD district
+Purbi Champaran,Bihar,purbi champaran,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Purbi Champaran,213,204,2,Exact state-aware match to official LGD district
+Purbi West Singhbhum,Bihar,purbi west singhbhum,bihar,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[UNRESOLVED] Potential cross-state candidates: []
+Purnia,Bihar,purnia,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Purnia,214,211,2,Exact state-aware match to official LGD district
+Saran,Bihar,saran,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Saran,218,219,2,Exact state-aware match to official LGD district
+Sitamarhi,Bihar,sitamarhi,bihar,TIER_1_EXACT,APPROVED_EXACT,1.00,Bihar,10,Sitamarhi,221,206,2,Exact state-aware match to official LGD district
+West Singhbhum,Bihar,west singhbhum,bihar,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Jharkhand,20,West Singhbhum,343,368,1,Carved out of Bihar into Jharkhand in Nov 2000
+Bhagalpur,"Bihar, Jharkhand",bhagalpur,bihar jharkhand,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Bihar,10,Bhagalpur,192,224,1,District is solely in Bihar
+Bhojpur,"Bihar, Jharkhand",bhojpur,bihar jharkhand,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Bihar,10,Bhojpur,193,231,1,District is solely in Bihar
+Buxar,"Bihar, Jharkhand",buxar,bihar jharkhand,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Bihar,10,Buxar,194,232,1,District is solely in Bihar
+Chandigarh,Chandigarh,chandigarh,chandigarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chandigarh,4,Chandigarh,44,055,6,Exact state-aware match to official LGD district
+Balod,Chhattisgarh,balod,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Balod,646,000,1,Exact state-aware match to official LGD district
+Bastar,Chhattisgarh,bastar,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Bastar,374,414,3,Exact state-aware match to official LGD district
+Bemetara,Chhattisgarh,bemetara,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Bemetara,650,000,1,Exact state-aware match to official LGD district
+Bijapur,Chhattisgarh,bijapur,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Bijapur,636,417,4,Exact state-aware match to official LGD district
+Bilaspur,Chhattisgarh,bilaspur,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Bilaspur,375,406,1,Exact state-aware match to official LGD district
+Dakshin Bastar Dantewada,Chhattisgarh,dakshin bastar dantewada,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Dakshin Bastar Dantewada,376,416,1,Exact state-aware match to official LGD district
+Dhamtari,Chhattisgarh,dhamtari,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Dhamtari,377,412,1,Exact state-aware match to official LGD district
+Durg,Chhattisgarh,durg,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Durg,378,409,3,Exact state-aware match to official LGD district
+Jalpaiguri,Chhattisgarh,jalpaiguri,chhattisgarh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Jalpaiguri under Chhattisgarh; geographically in West Bengal
+Janjgir-Champa,Chhattisgarh,janjgir champa,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Janjgir- Champa,379,405,1,Exact state-aware match to official LGD district
+Kabeerdham,Chhattisgarh,kabeerdham,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Kabeerdham,382,407,1,Exact state-aware match to official LGD district
+Korba,Chhattisgarh,korba,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Korba,383,404,1,Exact state-aware match to official LGD district
+Korea,Chhattisgarh,korea,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Korea,384,400,1,Exact state-aware match to official LGD district
+Mungeli,Chhattisgarh,mungeli,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Mungeli,647,000,1,Exact state-aware match to official LGD district
+Raigarh,Chhattisgarh,raigarh,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Raigarh,386,403,1,Exact state-aware match to official LGD district
+Raipur,Chhattisgarh,raipur,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Raipur,387,410,7,Exact state-aware match to official LGD district
+Rajnandgaon,Chhattisgarh,rajnandgaon,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Rajnandgaon,388,408,1,Exact state-aware match to official LGD district
+Sukma,Chhattisgarh,sukma,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Sukma,642,000,1,Exact state-aware match to official LGD district
+Surguja,Chhattisgarh,surguja,chhattisgarh,TIER_1_EXACT,APPROVED_EXACT,1.00,Chhattisgarh,22,Surguja,389,401,3,Exact state-aware match to official LGD district
+Uttar Kashi Bastar Kanker,Chhattisgarh,uttar kashi bastar kanker,chhattisgarh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Chhattisgarh,22,Uttar Bastar Kanker,381,413,2,IFI regex corruption for Uttar Bastar Kanker
+Dadra And Nagar Haveli,Dadar&Nagar Haveli,dadra and nagar haveli,dadar nagar haveli,TIER_1_EXACT,APPROVED_EXACT,1.00,The Dadra And Nagar Haveli And Daman And Diu,38,Dadra And Nagar Haveli,465,496,1,Exact state-aware match to official LGD district
+Goa,Daman and Diu,goa,daman and diu,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,4,[UNRESOLVED] Potential cross-state candidates: []
+Central,Delhi,central,delhi,TIER_1_EXACT,APPROVED_EXACT,1.00,Delhi,7,Central,77,095,1,Exact state-aware match to official LGD district
+New Delhi,Delhi,new delhi,delhi,TIER_1_EXACT,APPROVED_EXACT,1.00,Delhi,7,New Delhi,79,094,11,Exact state-aware match to official LGD district
+New New Delhi,Delhi,new new delhi,delhi,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Delhi,7,New Delhi,79,094,11,IFI stutter corruption for New Delhi
+North,Delhi,north,delhi,TIER_1_EXACT,APPROVED_EXACT,1.00,Delhi,7,North,80,091,2,Exact state-aware match to official LGD district
+North East,Delhi,north east,delhi,TIER_1_EXACT,APPROVED_EXACT,1.00,Delhi,7,North East,81,092,1,Exact state-aware match to official LGD district
+West,Delhi,west,delhi,TIER_1_EXACT,APPROVED_EXACT,1.00,Delhi,7,West,85,096,1,Exact state-aware match to official LGD district
+North Goa,Goa,north goa,goa,TIER_1_EXACT,APPROVED_EXACT,1.00,Goa,30,North Goa,551,585,11,Exact state-aware match to official LGD district
+South Goa,Goa,south goa,goa,TIER_1_EXACT,APPROVED_EXACT,1.00,Goa,30,South Goa,552,586,14,Exact state-aware match to official LGD district
+North Goa,"Goa, Daman and Diu",north goa,goa daman and diu,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Goa,30,North Goa,551,585,1,District is in Goa
+North Goa,"Goa, Daman,Diu",north goa,goa daman diu,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Goa,30,North Goa,551,585,2,District is in Goa
+Ahmedabad,Gujarat,ahmedabad,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Ahmedabad,438,474,10,Exact state-aware match to official LGD district
+Amreli,Gujarat,amreli,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Amreli,439,480,3,Exact state-aware match to official LGD district
+Anand,Gujarat,anand,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Anand,440,482,1,Exact state-aware match to official LGD district
+Bharuch,Gujarat,bharuch,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Bharuch,442,488,6,Exact state-aware match to official LGD district
+Bhavnagar,Gujarat,bhavnagar,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Bhavnagar,443,481,3,Exact state-aware match to official LGD district
+Chota Udaipur,Gujarat,chota udaipur,gujarat,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Gujarat,24,Chhotaudepur,668,000,1,LGD compound spelling Chhotaudepur
+Dahod,Gujarat,dahod,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Dahod,445,485,1,Exact state-aware match to official LGD district
+Dangs,Gujarat,dangs,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Dangs,444,489,2,Exact state-aware match to official LGD district
+Devbhumi Dwarka Dwarka,Gujarat,devbhumi dwarka dwarka,gujarat,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Gujarat,24,Devbhumi Dwarka,674,000,2,IFI repeated word corruption for Devbhumi Dwarka
+Gandhinagar,Gujarat,gandhinagar,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Gandhinagar,446,473,1,Exact state-aware match to official LGD district
+Gir Somnath,Gujarat,gir somnath,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Gir Somnath,675,000,3,Exact state-aware match to official LGD district
+Jamnagar,Gujarat,jamnagar,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Jamnagar,447,477,1,Exact state-aware match to official LGD district
+Junagadh,Gujarat,junagadh,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Junagadh,448,479,5,Exact state-aware match to official LGD district
+Kachchh,Gujarat,kachchh,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Kachchh,449,468,1,Exact state-aware match to official LGD district
+Kheda,Gujarat,kheda,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Kheda,450,483,3,Exact state-aware match to official LGD district
+Morbi,Gujarat,morbi,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Morbi,673,000,1,Exact state-aware match to official LGD district
+Narmada,Gujarat,narmada,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Narmada,452,487,1,Exact state-aware match to official LGD district
+Navsari,Gujarat,navsari,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Navsari,453,490,3,Exact state-aware match to official LGD district
+Panch Mahals,Gujarat,panch mahals,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Panch Mahals,454,484,2,Exact state-aware match to official LGD district
+Porbandar,Gujarat,porbandar,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Porbandar,456,478,1,Exact state-aware match to official LGD district
+Rajkot,Gujarat,rajkot,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Rajkot,457,476,5,Exact state-aware match to official LGD district
+Surat,Gujarat,surat,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Surat,459,492,8,Exact state-aware match to official LGD district
+Surendranagar,Gujarat,surendranagar,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Surendranagar,460,475,1,Exact state-aware match to official LGD district
+Tapi,Gujarat,tapi,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Tapi,641,493,2,Exact state-aware match to official LGD district
+Vadodara,Gujarat,vadodara,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Vadodara,461,486,3,Exact state-aware match to official LGD district
+Valsad,Gujarat,valsad,gujarat,TIER_1_EXACT,APPROVED_EXACT,1.00,Gujarat,24,Valsad,462,491,3,Exact state-aware match to official LGD district
+Ambala,Haryana,ambala,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Ambala,58,070,6,Exact state-aware match to official LGD district
+Bhiwani,Haryana,bhiwani,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Bhiwani,59,081,3,Exact state-aware match to official LGD district
+Faridabad,Haryana,faridabad,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Faridabad,60,088,1,Exact state-aware match to official LGD district
+Fatehabad,Haryana,fatehabad,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Fatehabad,61,078,1,Exact state-aware match to official LGD district
+Gurugram,Haryana,gurugram,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Gurugram,62,086,2,Exact state-aware match to official LGD district
+Jind,Haryana,jind,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Jind,65,077,2,Exact state-aware match to official LGD district
+Kangra,Haryana,kangra,haryana,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Kangra under Haryana; geographically in Himachal Pradesh
+Karnal,Haryana,karnal,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Karnal,67,074,2,Exact state-aware match to official LGD district
+Kurukshetra,Haryana,kurukshetra,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Kurukshetra,68,072,2,Exact state-aware match to official LGD district
+Panchkula,Haryana,panchkula,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Panchkula,70,069,7,Exact state-aware match to official LGD district
+Panipat,Haryana,panipat,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Panipat,71,075,4,Exact state-aware match to official LGD district
+Rewari,Haryana,rewari,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Rewari,72,085,1,Exact state-aware match to official LGD district
+Rohtak,Haryana,rohtak,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Rohtak,73,082,2,Exact state-aware match to official LGD district
+Sirsa,Haryana,sirsa,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Sirsa,74,079,3,Exact state-aware match to official LGD district
+Sonipat,Haryana,sonipat,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Sonipat,75,076,2,Exact state-aware match to official LGD district
+Yamunanagar,Haryana,yamunanagar,haryana,TIER_1_EXACT,APPROVED_EXACT,1.00,Haryana,6,Yamunanagar,76,071,4,Exact state-aware match to official LGD district
+Bilaspur,Himachal Pradesh,bilaspur,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Bilaspur,15,030,7,Exact state-aware match to official LGD district
+Chamba,Himachal Pradesh,chamba,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Chamba,16,023,20,Exact state-aware match to official LGD district
+Hamirpur,Himachal Pradesh,hamirpur,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Hamirpur,17,028,19,Exact state-aware match to official LGD district
+Kangra,Himachal Pradesh,kangra,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Kangra,18,024,28,Exact state-aware match to official LGD district
+Kinnaur,Himachal Pradesh,kinnaur,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Kinnaur,19,034,14,Exact state-aware match to official LGD district
+Kullu,Himachal Pradesh,kullu,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Kullu,20,026,35,Exact state-aware match to official LGD district
+Lahul And Spiti,Himachal Pradesh,lahul and spiti,himachal pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Himachal Pradesh,2,Lahaul And Spiti,21,025,7,Vowel spelling variation Lahaul And Spiti in LGD
+Manali,Himachal Pradesh,manali,himachal pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[SUBDISTRICT_OR_CITY] Town located within Kullu district
+Mandi,Himachal Pradesh,mandi,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Mandi,22,027,27,Exact state-aware match to official LGD district
+Shimla,Himachal Pradesh,shimla,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Shimla,23,033,37,Exact state-aware match to official LGD district
+Sirmaur,Himachal Pradesh,sirmaur,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Sirmaur,24,032,15,Exact state-aware match to official LGD district
+Solan,Himachal Pradesh,solan,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Solan,25,031,16,Exact state-aware match to official LGD district
+Una,Himachal Pradesh,una,himachal pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Himachal Pradesh,2,Una,26,029,6,Exact state-aware match to official LGD district
+Anantnag,Jammu & Kashmir,anantnag,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Anantnag,1,014,6,Exact state-aware match to official LGD district
+Bandipora,Jammu & Kashmir,bandipora,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Bandipora,623,009,1,Exact state-aware match to official LGD district
+Baramulla,Jammu & Kashmir,baramulla,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Baramulla,3,008,5,Exact state-aware match to official LGD district
+Budgam,Jammu & Kashmir,budgam,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Budgam,2,002,2,Exact state-aware match to official LGD district
+Doda,Jammu & Kashmir,doda,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Doda,4,016,7,Exact state-aware match to official LGD district
+Ganderbal,Jammu & Kashmir,ganderbal,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Ganderbal,626,011,4,Exact state-aware match to official LGD district
+Kathua,Jammu & Kashmir,kathua,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Kathua,7,007,6,Exact state-aware match to official LGD district
+Kishtwar,Jammu & Kashmir,kishtwar,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Kishtwar,620,018,8,Exact state-aware match to official LGD district
+Kulgam,Jammu & Kashmir,kulgam,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Kulgam,622,015,1,Exact state-aware match to official LGD district
+Kupwara,Jammu & Kashmir,kupwara,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Kupwara,8,001,4,Exact state-aware match to official LGD district
+Leh ladakh,Jammu & Kashmir,leh ladakh,jammu kashmir,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Ladakh,37,Leh Ladakh,9,003,1,Carved out into Ladakh UT in Oct 2019
+Poonch,Jammu & Kashmir,poonch,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Poonch,10,005,10,Exact state-aware match to official LGD district
+Pulwama,Jammu & Kashmir,pulwama,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Pulwama,11,012,7,Exact state-aware match to official LGD district
+Rajouri,Jammu & Kashmir,rajouri,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Rajouri,12,006,10,Exact state-aware match to official LGD district
+Ramban,Jammu & Kashmir,ramban,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Ramban,621,017,9,Exact state-aware match to official LGD district
+Reasi,Jammu & Kashmir,reasi,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Reasi,627,020,4,Exact state-aware match to official LGD district
+Samba,Jammu & Kashmir,samba,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Samba,624,022,2,Exact state-aware match to official LGD district
+Udhampur,Jammu & Kashmir,udhampur,jammu kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Udhampur,14,019,7,Exact state-aware match to official LGD district
+Anantnag,Jammu and Kashmir,anantnag,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Anantnag,1,014,10,Exact state-aware match to official LGD district
+Baramulla,Jammu and Kashmir,baramulla,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Baramulla,3,008,6,Exact state-aware match to official LGD district
+Budgam,Jammu and Kashmir,budgam,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Budgam,2,002,3,Exact state-aware match to official LGD district
+Chumanung,Jammu and Kashmir,chumanung,jammu and kashmir,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[SUBDISTRICT_OR_CITY] Remote valley/settlement; no matching administrative district
+Doda,Jammu and Kashmir,doda,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Doda,4,016,4,Exact state-aware match to official LGD district
+Hilly areas,Jammu and Kashmir,hilly areas,jammu and kashmir,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[REGIONAL_NARRATIVE] Non-district regional descriptive phrase
+Jammu,Jammu and Kashmir,jammu,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Jammu,5,021,16,Exact state-aware match to official LGD district
+Kargil,Jammu and Kashmir,kargil,jammu and kashmir,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Ladakh,37,Kargil,6,004,5,Carved out into Ladakh UT in Oct 2019
+Kashmir Valley,Jammu and Kashmir,kashmir valley,jammu and kashmir,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,3,[REGIONAL_NARRATIVE] Geographic basin covering multiple districts
+Kashmir valley,Jammu and Kashmir,kashmir valley,jammu and kashmir,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[REGIONAL_NARRATIVE] Geographic basin covering multiple districts
+Kupwara,Jammu and Kashmir,kupwara,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Kupwara,8,001,3,Exact state-aware match to official LGD district
+Leh ladakh,Jammu and Kashmir,leh ladakh,jammu and kashmir,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Ladakh,37,Leh Ladakh,9,003,1,Carved out into Ladakh UT in Oct 2019
+Poonch,Jammu and Kashmir,poonch,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Poonch,10,005,8,Exact state-aware match to official LGD district
+Pulwama,Jammu and Kashmir,pulwama,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Pulwama,11,012,3,Exact state-aware match to official LGD district
+Rajouri,Jammu and Kashmir,rajouri,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Rajouri,12,006,3,Exact state-aware match to official LGD district
+Ramban,Jammu and Kashmir,ramban,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Ramban,621,017,2,Exact state-aware match to official LGD district
+Reasi,Jammu and Kashmir,reasi,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Reasi,627,020,1,Exact state-aware match to official LGD district
+Shopian,Jammu and Kashmir,shopian,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Shopian,625,013,1,Exact state-aware match to official LGD district
+South Kashmir,Jammu and Kashmir,south kashmir,jammu and kashmir,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[REGIONAL_NARRATIVE] Regional grouping of southern J&K districts
+Srinagar,Jammu and Kashmir,srinagar,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Srinagar,13,010,3,Exact state-aware match to official LGD district
+Udhampur,Jammu and Kashmir,udhampur,jammu and kashmir,TIER_1_EXACT,APPROVED_EXACT,1.00,Jammu And Kashmir,1,Udhampur,14,019,1,Exact state-aware match to official LGD district
+Deoghar,Jharkhand,deoghar,jharkhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Jharkhand,20,Deoghar,324,350,1,Exact state-aware match to official LGD district
+East West Singhbhum,Jharkhand,east west singhbhum,jharkhand,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CONCATENATED_DISTRICTS] Concatenation of East and West Singhbhum
+Godda,Jharkhand,godda,jharkhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Jharkhand,20,Godda,330,351,1,Exact state-aware match to official LGD district
+Gumla,Jharkhand,gumla,jharkhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Jharkhand,20,Gumla,331,366,1,Exact state-aware match to official LGD district
+Pashchimi West Singhbhum,Jharkhand,pashchimi west singhbhum,jharkhand,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Jharkhand,20,West Singhbhum,343,368,1,IFI duplicate prefix corruption for West Singhbhum
+Ramgarh,Jharkhand,ramgarh,jharkhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Jharkhand,20,Ramgarh,607,361,2,Exact state-aware match to official LGD district
+Ranchi,Jharkhand,ranchi,jharkhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Jharkhand,20,Ranchi,339,364,4,Exact state-aware match to official LGD district
+Bagalkote,Karnataka,bagalkote,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Bagalkote,524,556,3,Exact state-aware match to official LGD district
+Bagalkotee,Karnataka,bagalkotee,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Bagalkote,524,556,2,Typographical stutter in IFI for Bagalkote
+BagalkoteeBijapur,Karnataka,bagalkoteebijapur,karnataka,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CONCATENATED_DISTRICTS] Concatenation of two distinct districts: Bagalkote and Bijapur
+Ballari,Karnataka,ballari,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Ballari,528,565,10,Exact state-aware match to official LGD district
+Beedar,Karnataka,beedar,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Bidar,529,558,4,Phonetic spelling variation for Bidar
+Belagavi,Karnataka,belagavi,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Belagavi,527,555,21,Exact state-aware match to official LGD district
+Bengaluru Rural,Karnataka,bengaluru rural,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Bengaluru Rural,526,583,40,Exact state-aware match to official LGD district
+Bengaluru Urban,Karnataka,bengaluru urban,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Bengaluru Urban,525,572,23,Exact state-aware match to official LGD district
+Bijapur,Karnataka,bijapur,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Vijayapura,530,557,6,Official renaming to Vijayapura (2014)
+Chamarajanagara,Karnataka,chamarajanagara,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Chamarajanagar,531,578,1,Kannada terminal vowel transcription
+Chamarajanagaraa  Kalaburagi,Karnataka,chamarajanagaraa kalaburagi,karnataka,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CONCATENATED_DISTRICTS] Concatenation of Chamarajanagar and Kalaburagi
+Chikkaballapura,Karnataka,chikkaballapura,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Chikkaballapura,630,582,10,Exact state-aware match to official LGD district
+Chikkamagaluru,Karnataka,chikkamagaluru,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Chikkamagaluru,532,570,3,Exact state-aware match to official LGD district
+Chitradurga,Karnataka,chitradurga,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Chitradurga,533,566,5,Exact state-aware match to official LGD district
+Dakshina Kannada,Karnataka,dakshina kannada,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Dakshina Kannada,534,575,22,Exact state-aware match to official LGD district
+Davangere,Karnataka,davangere,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Davanagere,535,567,4,Spelling variation Davanagere in LGD
+Davangere����,Karnataka,davangere����,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Davanagere,535,567,1,Encoding artifact in IFI for Davanagere
+Dharwad,Karnataka,dharwad,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Dharwad,536,562,15,Exact state-aware match to official LGD district
+Gadag,Karnataka,gadag,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Gadag,537,561,4,Exact state-aware match to official LGD district
+Hassan,Karnataka,hassan,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Hassan,539,574,6,Exact state-aware match to official LGD district
+Haveri,Karnataka,haveri,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Haveri,540,564,3,Exact state-aware match to official LGD district
+Kalaburagi,Karnataka,kalaburagi,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Kalaburagi,538,579,12,Exact state-aware match to official LGD district
+Kodagu,Karnataka,kodagu,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Kodagu,541,576,14,Exact state-aware match to official LGD district
+Kolar,Karnataka,kolar,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Kolar,542,581,8,Exact state-aware match to official LGD district
+Koppal,Karnataka,koppal,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Koppal,543,560,4,Exact state-aware match to official LGD district
+Mandya,Karnataka,mandya,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Mandya,544,573,6,Exact state-aware match to official LGD district
+Mangalore,Karnataka,mangalore,karnataka,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[SUBDISTRICT_OR_CITY] District headquarters city of Dakshina Kannada
+Mysuru,Karnataka,mysuru,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Mysuru,545,577,14,Exact state-aware match to official LGD district
+Raichur,Karnataka,raichur,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Raichur,546,559,9,Exact state-aware match to official LGD district
+Shivamogga,Karnataka,shivamogga,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Shivamogga,547,568,5,Exact state-aware match to official LGD district
+Surendranagar,Karnataka,surendranagar,karnataka,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Surendranagar under Karnataka; geographically in Gujarat
+Tumakuru,Karnataka,tumakuru,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Tumakuru,548,571,7,Exact state-aware match to official LGD district
+Udupi,Karnataka,udupi,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Udupi,549,569,7,Exact state-aware match to official LGD district
+Uttar Kashia Kannada,Karnataka,uttar kashia kannada,karnataka,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Karnataka,29,Uttara Kannada,550,563,22,IFI regex corruption (Uttar->Uttar Kashi) for Uttara Kannada
+Vijayapura,Karnataka,vijayapura,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Vijayapura,530,557,4,Exact state-aware match to official LGD district
+Yadgir,Karnataka,yadgir,karnataka,TIER_1_EXACT,APPROVED_EXACT,1.00,Karnataka,29,Yadgir,635,580,2,Exact state-aware match to official LGD district
+Alappuzha,Kerala,alappuzha,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Alappuzha,554,598,18,Exact state-aware match to official LGD district
+Ernakulam,Kerala,ernakulam,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Ernakulam,555,595,18,Exact state-aware match to official LGD district
+Ernakulam ant Thiruvananthapuram,Kerala,ernakulam ant thiruvananthapuram,kerala,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[CONCATENATED_DISTRICTS] Typo ""ant"" for ""and"" connecting Ernakulam and Thiruvananthapuram"
+Idukki,Kerala,idukki,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Idukki,556,596,27,Exact state-aware match to official LGD district
+Kannur,Kerala,kannur,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Kannur,557,589,23,Exact state-aware match to official LGD district
+Kasaragod,Kerala,kasaragod,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Kasaragod,558,588,13,Exact state-aware match to official LGD district
+Kollam,Kerala,kollam,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Kollam,559,600,18,Exact state-aware match to official LGD district
+Kottayam,Kerala,kottayam,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Kottayam,560,597,22,Exact state-aware match to official LGD district
+Kozhikode,Kerala,kozhikode,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Kozhikode,561,591,26,Exact state-aware match to official LGD district
+Malappuram,Kerala,malappuram,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Malappuram,562,592,16,Exact state-aware match to official LGD district
+Palakkad,Kerala,palakkad,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Palakkad,563,593,12,Exact state-aware match to official LGD district
+Pathanamthitta,Kerala,pathanamthitta,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Pathanamthitta,564,599,11,Exact state-aware match to official LGD district
+Thiruvananthapuram,Kerala,thiruvananthapuram,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Thiruvananthapuram,565,601,97,Exact state-aware match to official LGD district
+Thrissur,Kerala,thrissur,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Thrissur,566,594,16,Exact state-aware match to official LGD district
+Wayanad,Kerala,wayanad,kerala,TIER_1_EXACT,APPROVED_EXACT,1.00,Kerala,32,Wayanad,567,590,65,Exact state-aware match to official LGD district
+Agar-Malwa,Madhya Pradesh,agar malwa,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Agar- Malwa,667,000,2,Exact state-aware match to official LGD district
+Alirajpur,Madhya Pradesh,alirajpur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Alirajpur,639,465,2,Exact state-aware match to official LGD district
+Anuppur,Madhya Pradesh,anuppur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Anuppur,390,461,1,Exact state-aware match to official LGD district
+Ashoknagar,Madhya Pradesh,ashoknagar,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Ashoknagar,391,459,1,Exact state-aware match to official LGD district
+Balaghat,Madhya Pradesh,balaghat,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Balaghat,392,457,5,Exact state-aware match to official LGD district
+Barwani,Madhya Pradesh,barwani,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Barwani,393,441,3,Exact state-aware match to official LGD district
+Bastar,Madhya Pradesh,bastar,madhya pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Bastar,374,414,3,Carved out of MP into Chhattisgarh in Nov 2000
+Betul,Madhya Pradesh,betul,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Betul,394,447,3,Exact state-aware match to official LGD district
+Bhind,Madhya Pradesh,bhind,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Bhind,395,420,3,Exact state-aware match to official LGD district
+Bhopal,Madhya Pradesh,bhopal,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Bhopal,396,444,16,Exact state-aware match to official LGD district
+Bilaspur,Madhya Pradesh,bilaspur,madhya pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Bilaspur,375,406,1,Carved out of MP into Chhattisgarh in Nov 2000
+Burhanpur,Madhya Pradesh,burhanpur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Burhanpur,397,467,1,Exact state-aware match to official LGD district
+Chhatarpur,Madhya Pradesh,chhatarpur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Chhatarpur,398,425,3,Exact state-aware match to official LGD district
+Chhindwara,Madhya Pradesh,chhindwara,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Chhindwara,399,455,5,Exact state-aware match to official LGD district
+Damoh,Madhya Pradesh,damoh,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Damoh,400,428,3,Exact state-aware match to official LGD district
+Datia,Madhya Pradesh,datia,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Datia,401,422,1,Exact state-aware match to official LGD district
+Dewas,Madhya Pradesh,dewas,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Dewas,402,437,2,Exact state-aware match to official LGD district
+Dhar,Madhya Pradesh,dhar,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Dhar,403,438,6,Exact state-aware match to official LGD district
+Dindori,Madhya Pradesh,dindori,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Dindori,404,453,4,Exact state-aware match to official LGD district
+East Nimar,Madhya Pradesh,east nimar,madhya pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Madhya Pradesh,23,Khandwa (East Nimar),405,466,1,Historical name East Nimar is Khandwa (East Nimar)
+Guna,Madhya Pradesh,guna,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Guna,406,458,1,Exact state-aware match to official LGD district
+Gwalior,Madhya Pradesh,gwalior,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Gwalior,407,421,4,Exact state-aware match to official LGD district
+Harda,Madhya Pradesh,harda,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Harda,408,448,1,Exact state-aware match to official LGD district
+Indore,Madhya Pradesh,indore,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Indore,410,439,8,Exact state-aware match to official LGD district
+Jabalpur,Madhya Pradesh,jabalpur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Jabalpur,411,451,7,Exact state-aware match to official LGD district
+Jhabua,Madhya Pradesh,jhabua,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Jhabua,412,464,3,Exact state-aware match to official LGD district
+Katni,Madhya Pradesh,katni,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Katni,413,450,1,Exact state-aware match to official LGD district
+Khargone (Khargone (West Nimar)),Madhya Pradesh,khargone khargone west nimar,madhya pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Madhya Pradesh,23,Khargone (West Nimar),414,440,6,IFI repeated string corruption for Khargone (West Nimar)
+Mandla,Madhya Pradesh,mandla,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Mandla,415,454,2,Exact state-aware match to official LGD district
+Mandsaur,Madhya Pradesh,mandsaur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Mandsaur,416,433,3,Exact state-aware match to official LGD district
+Morena,Madhya Pradesh,morena,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Morena,417,419,3,Exact state-aware match to official LGD district
+Narmadapuram,Madhya Pradesh,narmadapuram,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Narmadapuram,409,449,2,Exact state-aware match to official LGD district
+Narsimhapur,Madhya Pradesh,narsimhapur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Narsimhapur,418,452,1,Exact state-aware match to official LGD district
+Neemuch,Madhya Pradesh,neemuch,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Neemuch,419,432,1,Exact state-aware match to official LGD district
+Raigarh,Madhya Pradesh,raigarh,madhya pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Raigarh,386,403,2,Carved out of MP into Chhattisgarh in Nov 2000
+Raipur,Madhya Pradesh,raipur,madhya pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Raipur,387,410,3,Carved out of MP into Chhattisgarh in Nov 2000
+Raisen,Madhya Pradesh,raisen,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Raisen,421,446,3,Exact state-aware match to official LGD district
+Rajgarh,Madhya Pradesh,rajgarh,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Rajgarh,422,442,3,Exact state-aware match to official LGD district
+Rajnandgaon,Madhya Pradesh,rajnandgaon,madhya pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Rajnandgaon,388,408,1,Carved out of MP into Chhattisgarh in Nov 2000
+Ratlam,Madhya Pradesh,ratlam,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Ratlam,423,434,1,Exact state-aware match to official LGD district
+Rewa,Madhya Pradesh,rewa,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Rewa,424,430,5,Exact state-aware match to official LGD district
+Sagar,Madhya Pradesh,sagar,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Sagar,425,427,4,Exact state-aware match to official LGD district
+Sehore,Madhya Pradesh,sehore,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Sehore,427,445,3,Exact state-aware match to official LGD district
+Seoni,Madhya Pradesh,seoni,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Seoni,428,456,5,Exact state-aware match to official LGD district
+Shahdol,Madhya Pradesh,shahdol,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Shahdol,429,460,4,Exact state-aware match to official LGD district
+Shajapur,Madhya Pradesh,shajapur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Shajapur,430,436,2,Exact state-aware match to official LGD district
+Sheopur,Madhya Pradesh,sheopur,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Sheopur,431,418,2,Exact state-aware match to official LGD district
+Shivpuri,Madhya Pradesh,shivpuri,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Shivpuri,432,423,3,Exact state-aware match to official LGD district
+Singrauli,Madhya Pradesh,singrauli,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Singrauli,638,463,1,Exact state-aware match to official LGD district
+Tikamgarh,Madhya Pradesh,tikamgarh,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Tikamgarh,434,424,1,Exact state-aware match to official LGD district
+Ujjain,Madhya Pradesh,ujjain,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Ujjain,435,435,3,Exact state-aware match to official LGD district
+Umaria,Madhya Pradesh,umaria,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Umaria,436,431,4,Exact state-aware match to official LGD district
+Vidisha,Madhya Pradesh,vidisha,madhya pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Madhya Pradesh,23,Vidisha,437,443,5,Exact state-aware match to official LGD district
+Bilaspur,"Madhya Pradesh,  Chhattisgarh",bilaspur,madhya pradesh chhattisgarh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Bilaspur,375,406,1,District is in Chhattisgarh
+Chhatisgarh,"Madhya Pradesh,  Chhattisgarh",chhatisgarh,madhya pradesh chhattisgarh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[STATE_NAME_REPETITION] State name in District field
+Khargone (Khargone (West Nimar)),"Madhya Pradesh,  Chhattisgarh",khargone khargone west nimar,madhya pradesh chhattisgarh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Madhya Pradesh,23,Khargone (West Nimar),414,440,1,District is in Madhya Pradesh
+Uttar Kashi Bastar Kanker,"Madhya Pradesh,  Chhattisgarh",uttar kashi bastar kanker,madhya pradesh chhattisgarh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chhattisgarh,22,Uttar Bastar Kanker,381,413,1,District is in Chhattisgarh
+Ahmedabad,Maharashtra,ahmedabad,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Ahmedabad under Maharashtra; geographically in Gujarat
+Ahmednagar,Maharashtra,ahmednagar,maharashtra,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Maharashtra,27,Ahilyanagar,466,522,14,Official renaming to Ahilyanagar (2024)
+Akola,Maharashtra,akola,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Akola,467,501,21,Exact state-aware match to official LGD district
+Amravati,Maharashtra,amravati,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Amravati,468,503,24,Exact state-aware match to official LGD district
+Aurangabad,Maharashtra,aurangabad,maharashtra,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Maharashtra,27,Chhatrapati Sambhajinagar,469,515,13,Official renaming to Chhatrapati Sambhajinagar (2023)
+Beed,Maharashtra,beed,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Beed,470,523,8,Exact state-aware match to official LGD district
+Bhandara,Maharashtra,bhandara,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Bhandara,471,506,14,Exact state-aware match to official LGD district
+Buldhana,Maharashtra,buldhana,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Buldhana,472,500,14,Exact state-aware match to official LGD district
+Chandrapur,Maharashtra,chandrapur,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Chandrapur,473,509,11,Exact state-aware match to official LGD district
+Dharashiv,Maharashtra,dharashiv,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Dharashiv,488,525,5,Exact state-aware match to official LGD district
+Dhule,Maharashtra,dhule,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Dhule,474,498,4,Exact state-aware match to official LGD district
+Gadchiroli,Maharashtra,gadchiroli,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Gadchiroli,475,508,18,Exact state-aware match to official LGD district
+Ghat area,Maharashtra,ghat area,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[REGIONAL_NARRATIVE] Geomorphic mountain zone; non-district entity
+Gondia,Maharashtra,gondia,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Gondia,476,507,9,Exact state-aware match to official LGD district
+Hingoli,Maharashtra,hingoli,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Hingoli,477,512,4,Exact state-aware match to official LGD district
+Jalgaon,Maharashtra,jalgaon,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Jalgaon,478,499,17,Exact state-aware match to official LGD district
+Jalna,Maharashtra,jalna,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Jalna,479,514,5,Exact state-aware match to official LGD district
+Kolhapur,Maharashtra,kolhapur,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Kolhapur,480,530,15,Exact state-aware match to official LGD district
+Latur,Maharashtra,latur,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Latur,481,524,9,Exact state-aware match to official LGD district
+Marathwada,Maharashtra,marathwada,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[REGIONAL_DIVISION] Revenue division covering 8 districts (Aurangabad, Nanded, etc.)"
+Mumbai,Maharashtra,mumbai,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Mumbai,482,519,92,Exact state-aware match to official LGD district
+Mumbai (Colaba),Maharashtra,mumbai colaba,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[SUBDISTRICT_OR_CITY] Neighborhood located in Mumbai City district
+Mumbai Suburban,Maharashtra,mumbai suburban,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Mumbai Suburban,483,518,9,Exact state-aware match to official LGD district
+Nagpur,Maharashtra,nagpur,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Nagpur,484,505,70,Exact state-aware match to official LGD district
+Nanded,Maharashtra,nanded,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Nanded,485,511,20,Exact state-aware match to official LGD district
+Nandurbar,Maharashtra,nandurbar,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Nandurbar,486,497,4,Exact state-aware match to official LGD district
+Nashik,Maharashtra,nashik,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Nashik,487,516,40,Exact state-aware match to official LGD district
+Palghar,Maharashtra,palghar,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Palghar,665,000,13,Exact state-aware match to official LGD district
+Parbhani,Maharashtra,parbhani,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Parbhani,489,513,9,Exact state-aware match to official LGD district
+Pune,Maharashtra,pune,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Pune,490,521,74,Exact state-aware match to official LGD district
+Raigarh,Maharashtra,raigarh,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,14,[HISTORICAL_AMBIGUITY] Could refer to Raigad MH (LGD 490 Raigarh) or Raigarh CG (LGD 386)
+Rajgarh,Maharashtra,rajgarh,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Rajgarh under Maharashtra; geographically in Madhya Pradesh
+Ramagiri,Maharashtra,ramagiri,maharashtra,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[SUBDISTRICT_OR_CITY] Pilgrimage site/hill in Ramtek, Nagpur district"
+Ratnagiri,Maharashtra,ratnagiri,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Ratnagiri,492,528,21,Exact state-aware match to official LGD district
+Sangli,Maharashtra,sangli,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Sangli,493,531,7,Exact state-aware match to official LGD district
+Satara,Maharashtra,satara,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Satara,494,527,16,Exact state-aware match to official LGD district
+Sindhudurg,Maharashtra,sindhudurg,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Sindhudurg,495,529,14,Exact state-aware match to official LGD district
+Solapur,Maharashtra,solapur,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Solapur,496,526,9,Exact state-aware match to official LGD district
+Thane,Maharashtra,thane,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Thane,497,517,41,Exact state-aware match to official LGD district
+Wardha,Maharashtra,wardha,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Wardha,498,504,18,Exact state-aware match to official LGD district
+Washim,Maharashtra,washim,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Washim,499,502,26,Exact state-aware match to official LGD district
+Yavatmal,Maharashtra,yavatmal,maharashtra,TIER_1_EXACT,APPROVED_EXACT,1.00,Maharashtra,27,Yavatmal,500,510,18,Exact state-aware match to official LGD district
+Jiribam,Manipur,jiribam,manipur,TIER_1_EXACT,APPROVED_EXACT,1.00,Manipur,14,Jiribam,713,000,1,Exact state-aware match to official LGD district
+Noney,Manipur,noney,manipur,TIER_1_EXACT,APPROVED_EXACT,1.00,Manipur,14,Noney,714,000,1,Exact state-aware match to official LGD district
+Tamenglong,Manipur,tamenglong,manipur,TIER_1_EXACT,APPROVED_EXACT,1.00,Manipur,14,Tamenglong,258,273,2,Exact state-aware match to official LGD district
+Thoubal,Manipur,thoubal,manipur,TIER_1_EXACT,APPROVED_EXACT,1.00,Manipur,14,Thoubal,259,276,1,Exact state-aware match to official LGD district
+East East Jaintia Hills,Meghalaya,east east jaintia hills,meghalaya,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Meghalaya,17,East Jaintia Hills,657,000,1,IFI stutter corruption for East Jaintia Hills
+East Garo Hills,Meghalaya,east garo hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,East Garo Hills,273,294,1,Exact state-aware match to official LGD district
+East Jaintia Hills,Meghalaya,east jaintia hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,East Jaintia Hills,657,000,3,Exact state-aware match to official LGD district
+East Khasi Hills,Meghalaya,east khasi hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,East Khasi Hills,274,298,9,Exact state-aware match to official LGD district
+North Garo Hills,Meghalaya,north garo hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,North Garo Hills,656,000,1,Exact state-aware match to official LGD district
+Ri Bhoi,Meghalaya,ri bhoi,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,Ri Bhoi,276,297,6,Exact state-aware match to official LGD district
+Siang,Meghalaya,siang,meghalaya,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[CLERICAL_STATE_MISMATCH] IFI lists Siang under Meghalaya; geographically in Arunachal Pradesh
+South Garo Hills,Meghalaya,south garo hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,South Garo Hills,277,295,1,Exact state-aware match to official LGD district
+South West Garo Hills,Meghalaya,south west garo hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,South West Garo Hills,663,000,2,Exact state-aware match to official LGD district
+South West Khasi Hills,Meghalaya,south west khasi hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,South West Khasi Hills,658,000,1,Exact state-aware match to official LGD district
+West East Jaintia Hills,Meghalaya,west east jaintia hills,meghalaya,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Meghalaya,17,West Jaintia Hills,275,299,1,IFI stutter corruption for West Jaintia Hills
+West Garo Hills,Meghalaya,west garo hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,West Garo Hills,278,293,9,Exact state-aware match to official LGD district
+West Khasi Hills,Meghalaya,west khasi hills,meghalaya,TIER_1_EXACT,APPROVED_EXACT,1.00,Meghalaya,17,West Khasi Hills,279,296,5,Exact state-aware match to official LGD district
+Aizawl,Mizoram,aizawl,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Aizawl,261,283,13,Exact state-aware match to official LGD district
+Champhai,Mizoram,champhai,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Champhai,262,284,3,Exact state-aware match to official LGD district
+Lawngtlai,Mizoram,lawngtlai,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Lawngtlai,264,287,1,Exact state-aware match to official LGD district
+Lunglei,Mizoram,lunglei,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Lunglei,265,286,1,Exact state-aware match to official LGD district
+Mamit,Mizoram,mamit,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Mamit,266,281,1,Exact state-aware match to official LGD district
+Serchhip,Mizoram,serchhip,mizoram,TIER_1_EXACT,APPROVED_EXACT,1.00,Mizoram,15,Serchhip,268,285,1,Exact state-aware match to official LGD district
+Dimapur,Nagaland,dimapur,nagaland,TIER_1_EXACT,APPROVED_EXACT,1.00,Nagaland,13,Dimapur,244,265,2,Exact state-aware match to official LGD district
+Kohima,Nagaland,kohima,nagaland,TIER_1_EXACT,APPROVED_EXACT,1.00,Nagaland,13,Kohima,245,270,7,Exact state-aware match to official LGD district
+Peren,Nagaland,peren,nagaland,TIER_1_EXACT,APPROVED_EXACT,1.00,Nagaland,13,Peren,613,271,2,Exact state-aware match to official LGD district
+Phek,Nagaland,phek,nagaland,TIER_1_EXACT,APPROVED_EXACT,1.00,Nagaland,13,Phek,248,266,1,Exact state-aware match to official LGD district
+New Delhi,New Delhi,new delhi,new delhi,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Delhi,7,New Delhi,79,094,1,New Delhi in Delhi UT
+Anugul,Odisha,anugul,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Anugola,344,384,1,Odia official spelling Anugola for Angul/Anugul
+Baleshwar,Odisha,baleshwar,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Baleshwar,346,377,12,Exact state-aware match to official LGD district
+Bargarh,Odisha,bargarh,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Baragada,347,370,2,Odia official spelling Baragada for Bargarh
+Bhadrak,Odisha,bhadrak,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Bhadrak,348,378,3,Exact state-aware match to official LGD district
+Bhubaneshwar,Odisha,bhubaneshwar,odisha,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[SUBDISTRICT_OR_CITY] State capital city; located in Khordha district
+Cuttack,Odisha,cuttack,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Kataka,350,381,11,Odia official spelling Kataka for Cuttack
+Deogarh,Odisha,deogarh,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Debagada,351,373,1,Odia official spelling Debagada for Deogarh
+Dhenkanal,Odisha,dhenkanal,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Dhenkanal,352,383,2,Exact state-aware match to official LGD district
+Gajapati,Odisha,gajapati,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Gajapati,353,389,3,Exact state-aware match to official LGD district
+Ganjam,Odisha,ganjam,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Ganjam,354,388,6,Exact state-aware match to official LGD district
+Jajapur,Odisha,jajapur,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Jajpur,356,382,2,Spelling variation Jajpur in LGD
+Jharsuguda,Odisha,jharsuguda,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Jharsuguda,357,371,1,Exact state-aware match to official LGD district
+Kalahandi,Odisha,kalahandi,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Kalahandi,358,395,1,Exact state-aware match to official LGD district
+Kandhamal,Odisha,kandhamal,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Kandhamala,359,390,1,Odia official spelling Kandhamala in LGD
+Kendrapara,Odisha,kendrapara,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Kendrapada,360,379,5,Odia official spelling Kendrapada in LGD
+Kendujhar,Odisha,kendujhar,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Kendujhar,361,375,6,Exact state-aware match to official LGD district
+Khordha,Odisha,khordha,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Khordha,362,386,3,Exact state-aware match to official LGD district
+Koraput,Odisha,koraput,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Koraput,363,398,9,Exact state-aware match to official LGD district
+Mayurbhanj,Odisha,mayurbhanj,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Mayurbhanj,365,376,4,Exact state-aware match to official LGD district
+Puri,Odisha,puri,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Puri,369,387,2,Exact state-aware match to official LGD district
+Sambalpur,Odisha,sambalpur,odisha,TIER_1_EXACT,APPROVED_EXACT,1.00,Odisha,21,Sambalpur,371,372,7,Exact state-aware match to official LGD district
+Sundargarh,Odisha,sundargarh,odisha,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Odisha,21,Sundaragada,373,374,1,Odia official spelling Sundaragada for Sundargarh
+Pondicherry,Puducherry,pondicherry,puducherry,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Puducherry,34,Puducherry,600,635,5,Puducherry district in Puducherry UT
+Amritsar,Punjab,amritsar,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Amritsar,27,049,9,Exact state-aware match to official LGD district
+Bathinda,Punjab,bathinda,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Bathinda,28,046,9,Exact state-aware match to official LGD district
+Chandigarh,Punjab,chandigarh,punjab,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Chandigarh,4,Chandigarh,44,055,13,Chandigarh is joint capital / separate UT
+Faridkot,Punjab,faridkot,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Faridkot,29,045,4,Exact state-aware match to official LGD district
+Fatehgarh Sahib,Punjab,fatehgarh sahib,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Fatehgarh Sahib,30,040,3,Exact state-aware match to official LGD district
+Ferozepur,Punjab,ferozepur,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Ferozepur,31,043,6,Exact state-aware match to official LGD district
+Gurdaspur,Punjab,gurdaspur,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Gurdaspur,32,035,10,Exact state-aware match to official LGD district
+Hoshiarpur,Punjab,hoshiarpur,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Hoshiarpur,33,038,5,Exact state-aware match to official LGD district
+Jalandhar,Punjab,jalandhar,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Jalandhar,34,037,6,Exact state-aware match to official LGD district
+Kapurthala,Punjab,kapurthala,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Kapurthala,35,036,5,Exact state-aware match to official LGD district
+Ludhiana,Punjab,ludhiana,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Ludhiana,36,041,4,Exact state-aware match to official LGD district
+Mansa,Punjab,mansa,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Mansa,37,047,3,Exact state-aware match to official LGD district
+Moga,Punjab,moga,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Moga,38,042,2,Exact state-aware match to official LGD district
+Pathankot,Punjab,pathankot,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Pathankot,662,000,1,Exact state-aware match to official LGD district
+Patiala,Punjab,patiala,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Patiala,41,048,14,Exact state-aware match to official LGD district
+Rupnagar,Punjab,rupnagar,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Rupnagar,42,051,9,Exact state-aware match to official LGD district
+S.A.S Nagar,Punjab,s a s nagar,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,S.A.S Nagar,608,052,2,Exact state-aware match to official LGD district
+S.A.S Nagar*,Punjab,s a s nagar,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,S.A.S Nagar,608,052,1,Exact state-aware match to official LGD district
+Sangrur,Punjab,sangrur,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Sangrur,43,053,4,Exact state-aware match to official LGD district
+Sri Muktsar Sahib,Punjab,sri muktsar sahib,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Sri Muktsar Sahib,39,044,1,Exact state-aware match to official LGD district
+Tarn Taran,Punjab,tarn taran,punjab,TIER_1_EXACT,APPROVED_EXACT,1.00,Punjab,3,Tarn Taran,609,050,1,Exact state-aware match to official LGD district
+Ajmer,Rajasthan,ajmer,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Ajmer,86,119,8,Exact state-aware match to official LGD district
+Alwar,Rajasthan,alwar,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Alwar,87,104,8,Exact state-aware match to official LGD district
+Banswara,Rajasthan,banswara,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Banswara,88,125,7,Exact state-aware match to official LGD district
+Baran,Rajasthan,baran,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Baran,89,128,4,Exact state-aware match to official LGD district
+Barmer,Rajasthan,barmer,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Barmer,90,115,3,Exact state-aware match to official LGD district
+Bharatpur,Rajasthan,bharatpur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Bharatpur,91,105,6,Exact state-aware match to official LGD district
+Bhilwara,Rajasthan,bhilwara,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Bhilwara,92,122,3,Exact state-aware match to official LGD district
+Bikaner,Rajasthan,bikaner,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Bikaner,93,101,9,Exact state-aware match to official LGD district
+Bundi,Rajasthan,bundi,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Bundi,94,121,5,Exact state-aware match to official LGD district
+Churu,Rajasthan,churu,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Churu,96,102,1,Exact state-aware match to official LGD district
+Dausa,Rajasthan,dausa,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Dausa,97,109,2,Exact state-aware match to official LGD district
+Dholpur,Rajasthan,dholpur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Dholpur,98,106,4,Exact state-aware match to official LGD district
+Dungarpur,Rajasthan,dungarpur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Dungarpur,99,124,1,Exact state-aware match to official LGD district
+Ganganagar,Rajasthan,ganganagar,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Ganganagar,100,099,8,Exact state-aware match to official LGD district
+Hanumangarh,Rajasthan,hanumangarh,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Hanumangarh,101,100,1,Exact state-aware match to official LGD district
+Jaipur,Rajasthan,jaipur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Jaipur,102,110,17,Exact state-aware match to official LGD district
+Jaloree,Rajasthan,jaloree,rajasthan,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,3,[TYPO_SPELLING] Trailing vowel typo for Jalore (Jalor in LGD)
+Jhalawar,Rajasthan,jhalawar,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Jhalawar,105,129,6,Exact state-aware match to official LGD district
+Jhunjhunu,Rajasthan,jhunjhunu,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Jhunjhunu,106,103,1,Exact state-aware match to official LGD district
+Jodhpur,Rajasthan,jodhpur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Jodhpur,107,113,8,Exact state-aware match to official LGD district
+Karauli,Rajasthan,karauli,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Karauli,108,107,3,Exact state-aware match to official LGD district
+Kota,Rajasthan,kota,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Kota,109,127,11,Exact state-aware match to official LGD district
+Nagaur,Rajasthan,nagaur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Nagaur,110,112,1,Exact state-aware match to official LGD district
+Pali,Rajasthan,pali,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Pali,111,118,4,Exact state-aware match to official LGD district
+Pratapgarh,Rajasthan,pratapgarh,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Pratapgarh,629,131,4,Exact state-aware match to official LGD district
+Rajsamand,Rajasthan,rajsamand,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Rajsamand,112,123,2,Exact state-aware match to official LGD district
+Sawai Madhopur,Rajasthan,sawai madhopur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Sawai Madhopur,113,108,2,Exact state-aware match to official LGD district
+Sikar,Rajasthan,sikar,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Sikar,114,111,2,Exact state-aware match to official LGD district
+Sirohi,Rajasthan,sirohi,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Sirohi,115,117,4,Exact state-aware match to official LGD district
+Tonk,Rajasthan,tonk,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Tonk,116,120,4,Exact state-aware match to official LGD district
+Udaipur,Rajasthan,udaipur,rajasthan,TIER_1_EXACT,APPROVED_EXACT,1.00,Rajasthan,8,Udaipur,117,130,12,Exact state-aware match to official LGD district
+Gangtok,Sikkim,gangtok,sikkim,TIER_1_EXACT,APPROVED_EXACT,1.00,Sikkim,11,Gangtok,225,244,23,Exact state-aware match to official LGD district
+Gyalshing,Sikkim,gyalshing,sikkim,TIER_1_EXACT,APPROVED_EXACT,1.00,Sikkim,11,Gyalshing,228,242,8,Exact state-aware match to official LGD district
+Mangan,Sikkim,mangan,sikkim,TIER_1_EXACT,APPROVED_EXACT,1.00,Sikkim,11,Mangan,226,241,7,Exact state-aware match to official LGD district
+Namchi,Sikkim,namchi,sikkim,TIER_1_EXACT,APPROVED_EXACT,1.00,Sikkim,11,Namchi,227,243,7,Exact state-aware match to official LGD district
+Chengalpattu,Tamil Nadu,chengalpattu,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Chengalpattu,730,000,1,Exact state-aware match to official LGD district
+Chennai,Tamil Nadu,chennai,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Chennai,568,603,18,Exact state-aware match to official LGD district
+Coimbatore,Tamil Nadu,coimbatore,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Coimbatore,569,632,10,Exact state-aware match to official LGD district
+Cuddalore,Tamil Nadu,cuddalore,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Cuddalore,570,617,4,Exact state-aware match to official LGD district
+Dindigul,Tamil Nadu,dindigul,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Dindigul,572,612,2,Exact state-aware match to official LGD district
+Erode,Tamil Nadu,erode,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Erode,573,610,2,Exact state-aware match to official LGD district
+Kallakurichi,Tamil Nadu,kallakurichi,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Kallakurichi,729,000,2,Exact state-aware match to official LGD district
+Kancheepuram,Tamil Nadu,kancheepuram,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Kancheepuram,574,604,3,Exact state-aware match to official LGD district
+Kanniyakumariumari,Tamil Nadu,kanniyakumariumari,tamil nadu,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,6,[TYPO_STUTTER] Repetition typo for Kanniyakumari
+Krishnagiri,Tamil Nadu,krishnagiri,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Krishnagiri,577,631,3,Exact state-aware match to official LGD district
+Madurai,Tamil Nadu,madurai,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Madurai,578,623,3,Exact state-aware match to official LGD district
+Nagapattinam,Tamil Nadu,nagapattinam,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Nagapattinam,579,618,4,Exact state-aware match to official LGD district
+Pudukkottai,Tamil Nadu,pudukkottai,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Pudukkottai,582,621,3,Exact state-aware match to official LGD district
+Ramanathapuram,Tamil Nadu,ramanathapuram,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Ramanathapuram,583,626,1,Exact state-aware match to official LGD district
+Ranipet,Tamil Nadu,ranipet,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Ranipet,731,000,1,Exact state-aware match to official LGD district
+Salem,Tamil Nadu,salem,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Salem,584,608,2,Exact state-aware match to official LGD district
+Sivaganga,Tamil Nadu,sivaganga,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Sivaganga,585,622,1,Exact state-aware match to official LGD district
+South Tripura,Tamil Nadu,south tripura,tamil nadu,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists South Tripura under Tamil Nadu; geographically in Tripura
+Thanjavur,Tamil Nadu,thanjavur,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Thanjavur,586,620,5,Exact state-aware match to official LGD district
+The Nilgiris,Tamil Nadu,the nilgiris,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,The Nilgiris,587,611,6,Exact state-aware match to official LGD district
+Theni,Tamil Nadu,theni,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Theni,588,624,1,Exact state-aware match to official LGD district
+Thiruvallur,Tamil Nadu,thiruvallur,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Thiruvallur,589,602,2,Exact state-aware match to official LGD district
+Thiruvarur,Tamil Nadu,thiruvarur,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Thiruvarur,590,619,2,Exact state-aware match to official LGD district
+Tiruchirappalli,Tamil Nadu,tiruchirappalli,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Tiruchirappalli,591,614,3,Exact state-aware match to official LGD district
+Tirunelveli,Tamil Nadu,tirunelveli,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Tirunelveli,592,628,3,Exact state-aware match to official LGD district
+Tiruppur,Tamil Nadu,tiruppur,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Tiruppur,634,633,1,Exact state-aware match to official LGD district
+Tiruvannamalai,Tamil Nadu,tiruvannamalai,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Tiruvannamalai,593,606,4,Exact state-aware match to official LGD district
+Vellore,Tamil Nadu,vellore,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Vellore,595,605,8,Exact state-aware match to official LGD district
+Viluppuram,Tamil Nadu,viluppuram,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Viluppuram,596,607,3,Exact state-aware match to official LGD district
+Virudhunagar,Tamil Nadu,virudhunagar,tamil nadu,TIER_1_EXACT,APPROVED_EXACT,1.00,Tamil Nadu,33,Virudhunagar,597,625,1,Exact state-aware match to official LGD district
+Adilabad,Telangana,adilabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Adilabad,501,532,2,Exact state-aware match to official LGD district
+Bhadradri Bhadradri Kothagudem,Telangana,bhadradri bhadradri kothagudem,telangana,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Telangana,36,Bhadradri Kothagudem,690,000,1,IFI stutter corruption for Bhadradri Kothagudem
+Bhadradri Bhadradri Kothagudem Bhadradri Kothagudem,Telangana,bhadradri bhadradri kothagudem bhadradri kothagudem,telangana,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Telangana,36,Bhadradri Kothagudem,690,000,1,IFI stutter corruption for Bhadradri Kothagudem
+Bhadradri Kothagudem,Telangana,bhadradri kothagudem,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Bhadradri Kothagudem,690,000,6,Exact state-aware match to official LGD district
+Hyderabad,Telangana,hyderabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Hyderabad,507,536,13,Exact state-aware match to official LGD district
+Jayashankar Bhupalapally,Telangana,jayashankar bhupalapally,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Jayashankar Bhupalapally,687,000,4,Exact state-aware match to official LGD district
+Jogulamba Gadwal,Telangana,jogulamba gadwal,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Jogulamba Gadwal,695,000,1,Exact state-aware match to official LGD district
+Karimnagar,Telangana,karimnagar,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Karimnagar,508,534,10,Exact state-aware match to official LGD district
+Khammam,Telangana,khammam,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Khammam,509,541,4,Exact state-aware match to official LGD district
+Kumuram Bheem Asifabad,Telangana,kumuram bheem asifabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Kumuram Bheem Asifabad,699,000,3,Exact state-aware match to official LGD district
+Mahabubabad,Telangana,mahabubabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Mahabubabad,688,000,3,Exact state-aware match to official LGD district
+Mahabubnagar,Telangana,mahabubnagar,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Mahabubnagar,512,538,9,Exact state-aware match to official LGD district
+Mancherial,Telangana,mancherial,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Mancherial,684,000,1,Exact state-aware match to official LGD district
+Medak,Telangana,medak,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Medak,513,535,7,Exact state-aware match to official LGD district
+Medchal Malkajgiri,Telangana,medchal malkajgiri,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Medchal Malkajgiri,700,000,1,Exact state-aware match to official LGD district
+Mulugu,Telangana,mulugu,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Mulugu,720,000,3,Exact state-aware match to official LGD district
+Nagarkurnool,Telangana,nagarkurnool,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Nagarkurnool,694,000,1,Exact state-aware match to official LGD district
+Nalgonda,Telangana,nalgonda,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Nalgonda,514,539,4,Exact state-aware match to official LGD district
+Narayanpet,Telangana,narayanpet,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Narayanpet,721,000,5,Exact state-aware match to official LGD district
+Nizamabad,Telangana,nizamabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Nizamabad,516,533,13,Exact state-aware match to official LGD district
+Rajanna Sircilla,Telangana,rajanna sircilla,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Rajanna Sircilla,683,000,1,Exact state-aware match to official LGD district
+Ranga Reddy,Telangana,ranga reddy,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Ranga Reddy,518,537,10,Exact state-aware match to official LGD district
+Sangareddy,Telangana,sangareddy,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Sangareddy,691,000,7,Exact state-aware match to official LGD district
+Siddipet,Telangana,siddipet,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Siddipet,692,000,3,Exact state-aware match to official LGD district
+Suryapet,Telangana,suryapet,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Suryapet,696,000,1,Exact state-aware match to official LGD district
+Vikarabad,Telangana,vikarabad,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Vikarabad,698,000,5,Exact state-aware match to official LGD district
+Wanaparthy,Telangana,wanaparthy,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Wanaparthy,693,000,1,Exact state-aware match to official LGD district
+Warangal,Telangana,warangal,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Warangal,522,540,1,Exact state-aware match to official LGD district
+Yadadri Bhuvanagiri,Telangana,yadadri bhuvanagiri,telangana,TIER_1_EXACT,APPROVED_EXACT,1.00,Telangana,36,Yadadri Bhuvanagiri,697,000,2,Exact state-aware match to official LGD district
+Yadadri Yadadri Bhuvanagiri Yadadri Bhuvanagiri,Telangana,yadadri yadadri bhuvanagiri yadadri bhuvanagiri,telangana,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Telangana,36,Yadadri Bhuvanagiri,697,000,1,IFI stutter corruption for Yadadri Bhuvanagiri
+Dhalai,Tripura,dhalai,tripura,TIER_1_EXACT,APPROVED_EXACT,1.00,Tripura,16,Dhalai,269,291,1,Exact state-aware match to official LGD district
+North Tripura,Tripura,north tripura,tripura,TIER_1_EXACT,APPROVED_EXACT,1.00,Tripura,16,North Tripura,270,292,6,Exact state-aware match to official LGD district
+South Tripura,Tripura,south tripura,tripura,TIER_1_EXACT,APPROVED_EXACT,1.00,Tripura,16,South Tripura,271,290,2,Exact state-aware match to official LGD district
+Tripura,Tripura,tripura,tripura,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[STATE_NAME_REPETITION] State name repeated in District field
+West Tripura,Tripura,west tripura,tripura,TIER_1_EXACT,APPROVED_EXACT,1.00,Tripura,16,West Tripura,272,289,11,Exact state-aware match to official LGD district
+Agra,Uttar Pradesh,agra,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Agra,118,146,3,Exact state-aware match to official LGD district
+Aligarh,Uttar Pradesh,aligarh,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Aligarh,119,143,3,Exact state-aware match to official LGD district
+Ambedkar Nagar,Uttar Pradesh,ambedkar nagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Ambedkar Nagar,121,178,2,Exact state-aware match to official LGD district
+Amethi,Uttar Pradesh,amethi,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Amethi,640,000,4,Exact state-aware match to official LGD district
+Amroha,Uttar Pradesh,amroha,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Amroha,154,137,1,Exact state-aware match to official LGD district
+Ayodhya,Uttar Pradesh,ayodhya,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Ayodhya,140,177,4,Exact state-aware match to official LGD district
+Azamgarh,Uttar Pradesh,azamgarh,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Azamgarh,123,191,2,Exact state-aware match to official LGD district
+Baghpat,Uttar Pradesh,baghpat,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Baghpat,124,139,2,Exact state-aware match to official LGD district
+Bahraich,Uttar Pradesh,bahraich,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Bahraich,125,180,1,Exact state-aware match to official LGD district
+Ballia,Uttar Pradesh,ballia,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Ballia,126,193,4,Exact state-aware match to official LGD district
+Balrampur,Uttar Pradesh,balrampur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Balrampur,127,182,3,Exact state-aware match to official LGD district
+Banda,Uttar Pradesh,banda,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Banda,128,170,5,Exact state-aware match to official LGD district
+Bara Banki,Uttar Pradesh,bara banki,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Bara Banki,129,176,10,Exact state-aware match to official LGD district
+Bareilly,Uttar Pradesh,bareilly,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Bareilly,130,150,7,Exact state-aware match to official LGD district
+Basti,Uttar Pradesh,basti,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Basti,131,185,5,Exact state-aware match to official LGD district
+Bijnor,Uttar Pradesh,bijnor,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Bijnor,132,134,1,Exact state-aware match to official LGD district
+Budaun,Uttar Pradesh,budaun,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Budaun,133,149,2,Exact state-aware match to official LGD district
+Bulandshahr,Uttar Pradesh,bulandshahr,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Bulandshahr,134,142,2,Exact state-aware match to official LGD district
+Chamoli,Uttar Pradesh,chamoli,uttar pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Uttarakhand,5,Chamoli,47,057,2,Carved out of UP into Uttarakhand in Nov 2000
+Chandauli,Uttar Pradesh,chandauli,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Chandauli,135,196,1,Exact state-aware match to official LGD district
+Chitrakoot,Uttar Pradesh,chitrakoot,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Chitrakoot,136,171,2,Exact state-aware match to official LGD district
+Dehradun,Uttar Pradesh,dehradun,uttar pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Uttarakhand,5,Dehradun,49,060,1,Carved out of UP into Uttarakhand in Nov 2000
+Deoria,Uttar Pradesh,deoria,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Deoria,137,190,5,Exact state-aware match to official LGD district
+East Uttar Kashi Pradesh,Uttar Pradesh,east uttar kashi pradesh,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,5,[REGIONAL_NARRATIVE] Corrupted regional phrase (East UP)
+Etah,Uttar Pradesh,etah,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Etah,138,201,4,Exact state-aware match to official LGD district
+Etawah,Uttar Pradesh,etawah,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Etawah,139,161,7,Exact state-aware match to official LGD district
+Farrukhabad,Uttar Pradesh,farrukhabad,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Farrukhabad,141,159,5,Exact state-aware match to official LGD district
+Fatehpur,Uttar Pradesh,fatehpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Fatehpur,142,172,12,Exact state-aware match to official LGD district
+Firozabad,Uttar Pradesh,firozabad,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Firozabad,143,147,3,Exact state-aware match to official LGD district
+Garhwal,Uttar Pradesh,garhwal,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[HISTORICAL_DIVISION] Historical division covering multiple districts (Pauri, Tehri, Chamoli, etc.)"
+Gautam Buddha Nagar,Uttar Pradesh,gautam buddha nagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Gautam Buddha Nagar,144,141,3,Exact state-aware match to official LGD district
+Ghaziabad,Uttar Pradesh,ghaziabad,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Ghaziabad,145,140,1,Exact state-aware match to official LGD district
+Ghazipurr,Uttar Pradesh,ghazipurr,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,5,[TYPO_SPELLING] Trailing letter typo for Ghazipur
+Gonda,Uttar Pradesh,gonda,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Gonda,147,183,7,Exact state-aware match to official LGD district
+Gorakhpur,Uttar Pradesh,gorakhpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Gorakhpur,148,188,7,Exact state-aware match to official LGD district
+Hamirpur,Uttar Pradesh,hamirpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Hamirpur,149,168,7,Exact state-aware match to official LGD district
+Hardoi,Uttar Pradesh,hardoi,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Hardoi,150,155,6,Exact state-aware match to official LGD district
+Hathras,Uttar Pradesh,hathras,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Hathras,163,144,1,Exact state-aware match to official LGD district
+Jalaun,Uttar Pradesh,jalaun,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Jalaun,151,165,3,Exact state-aware match to official LGD district
+Jaunpur,Uttar Pradesh,jaunpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Jaunpur,152,194,4,Exact state-aware match to official LGD district
+Kannauj,Uttar Pradesh,kannauj,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Kannauj,155,160,3,Exact state-aware match to official LGD district
+Kanpur nagar,Uttar Pradesh,kanpur nagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Kanpur Nagar,157,164,4,Exact state-aware match to official LGD district
+Kanpur nagar Dehat,Uttar Pradesh,kanpur nagar dehat,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,9,[CONCATENATED_DISTRICTS] Concatenation of Kanpur Dehat and Kanpur Nagar
+Kanpur nagar Nagar,Uttar Pradesh,kanpur nagar nagar,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[TYPO_STUTTER] Repetition corruption for Kanpur Nagar
+Kaushambi,Uttar Pradesh,kaushambi,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Kaushambi,158,174,6,Exact state-aware match to official LGD district
+Kheri,Uttar Pradesh,kheri,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Kheri,159,153,3,Exact state-aware match to official LGD district
+Kushinagar,Uttar Pradesh,kushinagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Kushinagar,160,189,1,Exact state-aware match to official LGD district
+Lalitpur,Uttar Pradesh,lalitpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Lalitpur,161,167,4,Exact state-aware match to official LGD district
+Lucknow,Uttar Pradesh,lucknow,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Lucknow,162,157,8,Exact state-aware match to official LGD district
+Mahoba,Uttar Pradesh,mahoba,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Mahoba,165,169,4,Exact state-aware match to official LGD district
+Mainpuri,Uttar Pradesh,mainpuri,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Mainpuri,166,148,2,Exact state-aware match to official LGD district
+Malda,Uttar Pradesh,malda,uttar pradesh,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Malda under Uttar Pradesh; geographically in West Bengal
+Mathura,Uttar Pradesh,mathura,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Mathura,167,145,2,Exact state-aware match to official LGD district
+Mau,Uttar Pradesh,mau,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Mau,168,192,2,Exact state-aware match to official LGD district
+Meerut,Uttar Pradesh,meerut,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Meerut,169,138,3,Exact state-aware match to official LGD district
+Mirzapur,Uttar Pradesh,mirzapur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Mirzapur,170,199,5,Exact state-aware match to official LGD district
+Moradabad,Uttar Pradesh,moradabad,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Moradabad,171,135,1,Exact state-aware match to official LGD district
+Muzaffarnagar,Uttar Pradesh,muzaffarnagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Muzaffarnagar,172,133,8,Exact state-aware match to official LGD district
+Pilibhit,Uttar Pradesh,pilibhit,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Pilibhit,173,151,1,Exact state-aware match to official LGD district
+Pithoragarh,Uttar Pradesh,pithoragarh,uttar pradesh,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Uttarakhand,5,Pithoragarh,53,062,3,Carved out of UP into Uttarakhand in Nov 2000
+Pratapgarh,Uttar Pradesh,pratapgarh,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Pratapgarh,174,173,5,Exact state-aware match to official LGD district
+Prayagraj,Uttar Pradesh,prayagraj,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Prayagraj,120,175,4,Exact state-aware match to official LGD district
+Rae Bareli,Uttar Pradesh,rae bareli,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Rae Bareli,175,158,1,Exact state-aware match to official LGD district
+Rampur,Uttar Pradesh,rampur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Rampur,176,136,2,Exact state-aware match to official LGD district
+SShrawasti,Uttar Pradesh,sshrawasti,uttar pradesh,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Uttar Pradesh,9,Shrawasti,181,181,2,Typo with double S in IFI (Shrawasti in LGD)
+Saharanpur,Uttar Pradesh,saharanpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Saharanpur,177,132,2,Exact state-aware match to official LGD district
+Sambhal,Uttar Pradesh,sambhal,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Sambhal,659,000,3,Exact state-aware match to official LGD district
+Sant Kabir Nagar,Uttar Pradesh,sant kabir nagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Sant Kabir Nagar,178,186,3,Exact state-aware match to official LGD district
+Shahjahanpur,Uttar Pradesh,shahjahanpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Shahjahanpur,180,152,5,Exact state-aware match to official LGD district
+Shamli,Uttar Pradesh,shamli,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Shamli,660,000,1,Exact state-aware match to official LGD district
+Siddharthnagar,Uttar Pradesh,siddharthnagar,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Siddharthnagar,182,184,2,Exact state-aware match to official LGD district
+Sitapur,Uttar Pradesh,sitapur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Sitapur,183,154,13,Exact state-aware match to official LGD district
+Sonbhadra,Uttar Pradesh,sonbhadra,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Sonbhadra,184,200,4,Exact state-aware match to official LGD district
+Sultanpur,Uttar Pradesh,sultanpur,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Sultanpur,185,179,6,Exact state-aware match to official LGD district
+Unnao,Uttar Pradesh,unnao,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Unnao,186,156,3,Exact state-aware match to official LGD district
+Varanasi,Uttar Pradesh,varanasi,uttar pradesh,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttar Pradesh,9,Varanasi,187,197,4,Exact state-aware match to official LGD district
+Banda,"Uttar Pradesh, Uttarakhand",banda,uttar pradesh uttarakhand,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Uttar Pradesh,9,Banda,128,170,1,District is solely in Uttar Pradesh
+East Uttar Kashi Pradesh,"Uttar Pradesh, Uttarakhand",east uttar kashi pradesh,uttar pradesh uttarakhand,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[REGIONAL_NARRATIVE] Corrupted regional phrase (East UP)
+Lucknow,"Uttar Pradesh, Uttarakhand",lucknow,uttar pradesh uttarakhand,TIER_2B_HISTORICAL_REORGANIZATION,APPROVED_HISTORICAL_REORG,0.90,Uttar Pradesh,9,Lucknow,162,157,1,District is solely in Uttar Pradesh
+Almora,Uttarakhand,almora,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Almora,45,064,6,Exact state-aware match to official LGD district
+Bageshwar,Uttarakhand,bageshwar,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Bageshwar,46,063,4,Exact state-aware match to official LGD district
+Chamoli,Uttarakhand,chamoli,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Chamoli,47,057,14,Exact state-aware match to official LGD district
+Champawat,Uttarakhand,champawat,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Champawat,48,065,1,Exact state-aware match to official LGD district
+Dehradun,Uttarakhand,dehradun,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Dehradun,49,060,10,Exact state-aware match to official LGD district
+Garhwal,Uttarakhand,garhwal,uttarakhand,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,8,[HISTORICAL_DIVISION] Historical division covering multiple districts
+Mathura,Uttarakhand,mathura,uttarakhand,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CLERICAL_STATE_MISMATCH] IFI lists Mathura under Uttarakhand; geographically in Uttar Pradesh
+Nainital,Uttarakhand,nainital,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Nainital,51,066,2,Exact state-aware match to official LGD district
+Pithoragarh,Uttarakhand,pithoragarh,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Pithoragarh,53,062,8,Exact state-aware match to official LGD district
+Rudra Prayag,Uttarakhand,rudra prayag,uttarakhand,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Uttarakhand,5,Rudraprayag,54,058,12,Spacing variation Rudraprayag in LGD
+Tehri Garhwal,Uttarakhand,tehri garhwal,uttarakhand,TIER_1_EXACT,APPROVED_EXACT,1.00,Uttarakhand,5,Tehri Garhwal,55,059,9,Exact state-aware match to official LGD district
+Udam Singh Nagar,Uttarakhand,udam singh nagar,uttarakhand,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Uttarakhand,5,Udham Singh Nagar,56,067,2,Spelling variation Udham Singh Nagar in LGD
+Uttar Kashi Kashi,Uttarakhand,uttar kashi kashi,uttarakhand,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,Uttarakhand,5,Uttarkashi,57,056,7,IFI regex corruption for Uttarkashi
+Bankura,West Bengal,bankura,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Bankura,305,339,1,Exact state-aware match to official LGD district
+Birbhum,West Bengal,birbhum,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Birbhum,307,334,1,Exact state-aware match to official LGD district
+Cooch Behar,West Bengal,cooch behar,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Cooch Behar,308,329,5,Exact state-aware match to official LGD district
+Dakshin Dinajpur,West Bengal,dakshin dinajpur,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Dakshin Dinajpur,310,331,7,Exact state-aware match to official LGD district
+Darjeeling,West Bengal,darjeeling,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Darjeeling,309,327,35,Exact state-aware match to official LGD district
+Greater Kolkata area,West Bengal,greater kolkata area,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,"[REGIONAL_NARRATIVE] Urban agglomeration covering Kolkata, Howrah, 24 Parganas"
+Hooghly,West Bengal,hooghly,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Hooghly,312,338,4,Exact state-aware match to official LGD district
+Howrah,West Bengal,howrah,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Howrah,313,341,5,Exact state-aware match to official LGD district
+Jalpaiguri,West Bengal,jalpaiguri,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Jalpaiguri,314,328,8,Exact state-aware match to official LGD district
+Kolkata,West Bengal,kolkata,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Kolkata,315,342,42,Exact state-aware match to official LGD district
+Malda,West Bengal,malda,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Malda,316,332,9,Exact state-aware match to official LGD district
+Maldah,West Bengal,maldah,west bengal,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,West Bengal,19,Malda,316,332,1,Transliteration variant Malda in LGD
+Murshidabad,West Bengal,murshidabad,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Murshidabad,319,333,10,Exact state-aware match to official LGD district
+Nadia,West Bengal,nadia,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Nadia,320,336,5,Exact state-aware match to official LGD district
+North 24 Parganas,West Bengal,north 24 parganas,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,North 24 Parganas,303,337,7,Exact state-aware match to official LGD district
+North Bengal,West Bengal,north bengal,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,2,[REGIONAL_NARRATIVE] Northern geographic zone covering 8 districts
+North westduar,West Bengal,north westduar,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,3,[REGIONAL_NARRATIVE] Geographic Dooars region (Jalpaiguri/Alipurduar)
+Paschim Medinipur,West Bengal,paschim medinipur,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Paschim Medinipur,318,344,1,Exact state-aware match to official LGD district
+Paschim Purba Bardhaman,West Bengal,paschim purba bardhaman,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CONCATENATED_DISTRICTS] Composite prefix corruption for Bardhaman districts
+Paschim Purba Medinipur,West Bengal,paschim purba medinipur,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[CONCATENATED_DISTRICTS] Composite prefix corruption for Medinipur districts
+Purba Bardhaman,West Bengal,purba bardhaman,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Purba Bardhaman,306,335,1,Exact state-aware match to official LGD district
+Purba Medinipur,West Bengal,purba medinipur,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Purba Medinipur,317,345,32,Exact state-aware match to official LGD district
+Purba Purba Medinipur,West Bengal,purba purba medinipur,west bengal,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,West Bengal,19,Purba Medinipur,317,345,3,IFI repeated prefix corruption for Purba Medinipur
+Purulia,West Bengal,purulia,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Purulia,321,340,4,Exact state-aware match to official LGD district
+Siliguri,West Bengal,siliguri,west bengal,TIER_3_REVIEW_QUEUE,PENDING_REVIEW,0.00,,,,,,1,[SUBDISTRICT_OR_CITY] Sub-division/city spanning Darjeeling and Jalpaiguri
+South 24 Parganas,West Bengal,south 24 parganas,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,South 24 Parganas,304,343,12,Exact state-aware match to official LGD district
+South 24 Parganas*,West Bengal,south 24 parganas,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,South 24 Parganas,304,343,1,Exact state-aware match to official LGD district
+Uttar Kashi Dinajpur,West Bengal,uttar kashi dinajpur,west bengal,TIER_2A_CONTROLLED_ALIAS,APPROVED_CONTROLLED_ALIAS,0.95,West Bengal,19,Uttar Dinajpur,311,330,1,IFI regex corruption (Uttar->Uttar Kashi) for Uttar Dinajpur
+howrah,West Bengal,howrah,west bengal,TIER_1_EXACT,APPROVED_EXACT,1.00,West Bengal,19,Howrah,313,341,1,Exact state-aware match to official LGD district

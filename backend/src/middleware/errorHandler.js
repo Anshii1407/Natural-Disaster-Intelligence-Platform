@@ -20,6 +20,15 @@
     });
   }
 
+  // Express body parser payload size limit exceeded
+  if (err.type === 'entity.too.large' || err.status === 413) {
+    return res.status(413).json({
+      success: false,
+      error: 'Payload Too Large',
+      message: 'Request payload exceeds the maximum allowed limit (1 MB). Please compress or attach a smaller photo.',
+    });
+  }
+
   // MongoDB duplicate key error
   if (err.code === 11000) {
     return res.status(400).json({

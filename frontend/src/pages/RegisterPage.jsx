@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation, Navigate } from 'react-router-dom';
 import { UserPlus, User, Mail, Lock, Eye, EyeOff, AlertCircle, Loader2, ShieldCheck, CheckCircle2 } from 'lucide-react';
 import { useAuth } from '../hooks/useAuth';
 import StatusBadge from '../components/common/StatusBadge';
+import { resolvePostLoginDestination } from '../utils/jwtClient';
 
 export default function RegisterPage() {
   const { register, isAuthenticated, user } = useAuth();
@@ -17,10 +18,10 @@ export default function RegisterPage() {
   const [formError, setFormError] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // If already logged in, redirect away from register page
+  // If already logged in, redirect away from register page subject to role permissions
   if (isAuthenticated && user) {
-    const fromPath = location.state?.from?.pathname || (user.role === 'ADMIN' ? '/dashboard' : '/assessment');
-    return <Navigate to={fromPath} replace />;
+    const destination = resolvePostLoginDestination(location.state?.from, user);
+    return <Navigate to={destination} replace />;
   }
 
   const handleSubmit = async (e) => {
@@ -57,9 +58,9 @@ export default function RegisterPage() {
 
     try {
       setIsSubmitting(true);
-      await register(trimmedName, trimmedEmail, password);
-      // New citizen accounts can immediately access reporting or assessment
-      navigate('/report', { replace: true });
+      const registeredUser = await register(trimmedName, trimmedEmail, password);
+      const destination = resolvePostLoginDestination(location.state?.from, registeredUser, '/report');
+      navigate(destination, { replace: true });
     } catch (err) {
       setFormError(err.message || 'Registration failed. Please try again.');
     } finally {
@@ -91,8 +92,8 @@ export default function RegisterPage() {
           <CheckCircle2 className="w-4 h-4 text-teal-400 shrink-0 mt-0.5" />
           <div className="leading-relaxed">
             <span className="text-cool-white font-medium">Public Access Level:</span> Registration creates a
-            standard <span className="text-teal-300 font-semibold">CITIZEN</span> account. Agency administrative
-            privileges (ADMIN) require official credential provisioning.
+            standard <span className="text-teal-300 font-semibold">Citizen</span> account. Government official
+            accounts are provisioned separately by disaster management authorities.
           </div>
         </div>
 
@@ -251,6 +252,7 @@ export default function RegisterPage() {
               Already have an account?{' '}
               <Link
                 to="/login"
+                state={{ from: location.state?.from }}
                 className="text-electric hover:text-electric-hover font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric rounded"
               >
                 Sign In
@@ -262,7 +264,7 @@ export default function RegisterPage() {
         {/* Security Notice */}
         <div className="flex items-center justify-center gap-2 text-[11px] text-cool-faint text-center">
           <ShieldCheck className="w-4 h-4 text-cool-muted" />
-          <span>Strict Role Isolation: Public Accounts Default to Citizen</span>
+          <span>Public registration provides Citizen access only</span>
         </div>
       </div>
     </div>

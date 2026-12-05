@@ -1,0 +1,241 @@
+{
+  "pipeline": "NDIP Phase 6E \u2014 Assam 19-District Binary Flood Occurrence Dataset",
+  "generated_at_utc": "2026-12-02T08:37:26.043348+00:00",
+  "date_range": {
+    "start": "2018-01-01",
+    "end": "2023-12-31",
+    "calendar_days": 2191
+  },
+  "districts_count": 19,
+  "total_panel_district_days": 41629,
+  "cwc_audit": {
+    "total_assam_ffs_stations": 84,
+    "thresholded_stations_in_19_districts": 33,
+    "stations_without_warning_level_in_19_districts": 39,
+    "embedded_header_rows_skipped": 1,
+    "invalid_numeric_station_rows_skipped": 0,
+    "duplicate_station_day_rows": 0,
+    "telemetry_spikes_removed": 17
+  },
+  "ifi_and_cwc_raw_events": {
+    "ifi_single_district_primary": 320,
+    "ifi_multi_district_cwc_confirmed": 638,
+    "ifi_monthly_aggregate_district_entries_deferred_to_cwc": 75,
+    "ifi_multi_district_unconfirmed_excluded": 111,
+    "cwc_danger_waves": 26
+  },
+  "dataset_summary": {
+    "total_observations": 28731,
+    "flood_count": 163,
+    "no_flood_count": 28568,
+    "flood_prevalence_pct": 0.567,
+    "imbalance_ratio_no_flood_to_flood": 175.26
+  },
+  "split_distribution": {
+    "train": {
+      "flood": 60,
+      "no_flood": 19663,
+      "total": 19723
+    },
+    "validation": {
+      "flood": 55,
+      "no_flood": 4440,
+      "total": 4495
+    },
+    "test": {
+      "flood": 48,
+      "no_flood": 4465,
+      "total": 4513
+    }
+  },
+  "year_distribution": {
+    "2018": {
+      "flood": 10,
+      "no_flood": 5569,
+      "total": 5579
+    },
+    "2019": {
+      "flood": 25,
+      "no_flood": 4266,
+      "total": 4291
+    },
+    "2020": {
+      "flood": 10,
+      "no_flood": 4276,
+      "total": 4286
+    },
+    "2021": {
+      "flood": 15,
+      "no_flood": 5552,
+      "total": 5567
+    },
+    "2022": {
+      "flood": 55,
+      "no_flood": 4440,
+      "total": 4495
+    },
+    "2023": {
+      "flood": 48,
+      "no_flood": 4465,
+      "total": 4513
+    }
+  },
+  "district_distribution": {
+    "BARPETA": {
+      "flood": 8,
+      "no_flood": 1345,
+      "total": 1353,
+      "excluded": 838
+    },
+    "BONGAIGAON": {
+      "flood": 8,
+      "no_flood": 1718,
+      "total": 1726,
+      "excluded": 465
+    },
+    "CACHAR": {
+      "flood": 5,
+      "no_flood": 1099,
+      "total": 1104,
+      "excluded": 1087
+    },
+    "DHUBRI": {
+      "flood": 7,
+      "no_flood": 1421,
+      "total": 1428,
+      "excluded": 763
+    },
+    "DIBRUGARH": {
+      "flood": 12,
+      "no_flood": 1219,
+      "total": 1231,
+      "excluded": 960
+    },
+    "GOALPARA": {
+      "flood": 8,
+      "no_flood": 1548,
+      "total": 1556,
+      "excluded": 635
+    },
+    "GOLAGHAT": {
+      "flood": 12,
+      "no_flood": 1530,
+      "total": 1542,
+      "excluded": 649
+    },
+    "HAILAKANDI": {
+      "flood": 4,
+      "no_flood": 1219,
+      "total": 1223,
+      "excluded": 968
+    },
+    "JORHAT": {
+      "flood": 7,
+      "no_flood": 1346,
+      "total": 1353,
+      "excluded": 838
+    },
+    "KAMRUP": {
+      "flood": 10,
+      "no_flood": 1705,
+      "total": 1715,
+      "excluded": 476
+    },
+    "KAMRUPMETRO": {
+      "flood": 8,
+      "no_flood": 1656,
+      "total": 1664,
+      "excluded": 527
+    },
+    "KOKRAJHAR": {
+      "flood": 7,
+      "no_flood": 1713,
+      "total": 1720,
+      "excluded": 471
+    },
+    "LAKHIMPUR": {
+      "flood": 12,
+      "no_flood": 1593,
+      "total": 1605,
+      "excluded": 586
+    },
+    "MORIGAON": {
+      "flood": 7,
+      "no_flood": 1696,
+      "total": 1703,
+      "excluded": 488
+    },
+    "NAGAON": {
+      "flood": 12,
+      "no_flood": 1625,
+      "total": 1637,
+      "excluded": 554
+    },
+    "NALBARI": {
+      "flood": 9,
+      "no_flood": 1701,
+      "total": 1710,
+      "excluded": 481
+    },
+    "SIVASAGAR": {
+      "flood": 10,
+      "no_flood": 1619,
+      "total": 1629,
+      "excluded": 562
+    },
+    "SONITPUR": {
+      "flood": 9,
+      "no_flood": 1316,
+      "total": 1325,
+      "excluded": 866
+    },
+    "TINSUKIA": {
+      "flood": 8,
+      "no_flood": 1499,
+      "total": 1507,
+      "excluded": 684
+    }
+  },
+  "label_source_breakdown": {
+    "CWC_BELOW_WARN_IFI_EXCLUDED": 23788,
+    "IFI_MULTI_DISTRICT_CWC_CONFIRMED": 48,
+    "CWC_BELOW_WARN_IFI_EXCLUDED_ASDMA_SUPPORT": 4780,
+    "IFI_SINGLE_DISTRICT": 89,
+    "IFI_AND_CWC_CORROBORATED": 14,
+    "CWC_DANGER_EXCEEDANCE_ONSET": 12
+  },
+  "drims_corroboration_breakdown": {
+    "0_NO_DRIMS_ARCHIVE_FOR_MONTH": 21417,
+    "1_NO_DRIMS_ARCHIVE_FOR_MONTH": 45,
+    "0_UNAFFECTED_IN_ACTIVE_MONTH": 3269,
+    "0_ACTIVE_IN_MONTH": 2371,
+    "1_ACTIVE_IN_MONTH": 117,
+    "0_ZERO_IMPACT_MONTH": 1511,
+    "1_UNAFFECTED_IN_ACTIVE_MONTH": 1
+  },
+  "exclusions_breakdown": {
+    "CWC_WARNING_ZONE_AMBIGUOUS_NO_IFI": 3239,
+    "INCOMPLETE_CWC_GAUGE_COVERAGE_ON_TARGET_DAY": 3644,
+    "INCOMPLETE_CWC_GAUGE_COVERAGE_ON_PREDICTION_DAY": 288,
+    "TRANSITION_BUFFER_14D": 4023,
+    "ACTIVE_FLOOD_CONTINUATION_DAY": 1550,
+    "UNCONFIRMED_MULTI_DISTRICT_IFI_BUFFER": 154
+  },
+  "total_excluded_district_days": 12898,
+  "reconciliation_passed": true,
+  "missing_feature_counts": {
+    "prev_1d_vs_3d_riverlevel_change_m": 185,
+    "prev_1d_min_margin_to_warning_m": 1,
+    "prev_1d_min_margin_to_danger_m": 1,
+    "prev_1d_max_riverlevel_m": 1,
+    "prev_1d_mean_riverlevel_m": 1,
+    "prev_3d_min_margin_to_warning_m": 1
+  },
+  "leakage_checks": {
+    "duplicate_district_target_date_rows": 0,
+    "prediction_date_ge_target_date_rows": 0,
+    "boundary_crossing_event_clusters": [],
+    "shared_event_clusters_across_splits": 0,
+    "zero_missing_imd_rainfall": true
+  }
+}

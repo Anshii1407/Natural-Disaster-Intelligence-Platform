@@ -1,0 +1,73 @@
+{
+  "source_dataset": "indofloods_severity_dataset.csv",
+  "split": "train",
+  "train_row_count": 3639,
+  "method": "Empirical training quantiles and seasonality support derived from historical INDOFLOODS flood events (split=train).",
+  "thresholds": {
+    "min_10d_rainfall_q05_mm": 21.8016,
+    "min_7d_positive_mm": 0.0,
+    "offseason_min_10d_rainfall_q10_mm": 47.2008,
+    "offseason_month_fraction_cutoff": 0.01
+  },
+  "feature_quantiles_mm": {
+    "pre_event_rainfall_prev_1d_mm": {
+      "min": 0.0,
+      "q05": 0.9052,
+      "q10": 3.8272,
+      "q50": 29.367,
+      "q95": 129.8829,
+      "q99": 198.7282,
+      "max": 367.7129
+    },
+    "pre_event_rainfall_prev_3d_mm": {
+      "min": 0.0,
+      "q05": 4.6411,
+      "q10": 15.0781,
+      "q50": 73.5788,
+      "q95": 297.6621,
+      "q99": 453.7551,
+      "max": 809.3213
+    },
+    "pre_event_rainfall_prev_5d_mm": {
+      "min": 0.0,
+      "q05": 8.4113,
+      "q10": 24.3981,
+      "q50": 105.5548,
+      "q95": 430.3169,
+      "q99": 666.3852,
+      "max": 1166.7592
+    },
+    "pre_event_rainfall_prev_7d_mm": {
+      "min": 0.0,
+      "q05": 13.585,
+      "q10": 33.4625,
+      "q50": 135.7378,
+      "q95": 575.8611,
+      "q99": 887.7377,
+      "max": 1400.355
+    },
+    "pre_event_rainfall_prev_10d_mm": {
+      "min": 0.0,
+      "q05": 21.8016,
+      "q10": 47.2008,
+      "q50": 179.5487,
+      "q95": 755.254,
+      "q99": 1179.5993,
+      "max": 2123.6251
+    }
+  },
+  "event_month_train_fraction": {
+    "1": 0.003572,
+    "2": 0.003298,
+    "3": 0.005496,
+    "4": 0.004122,
+    "5": 0.010717,
+    "6": 0.084913,
+    "7": 0.277274,
+    "8": 0.309975,
+    "9": 0.161033,
+    "10": 0.091783,
+    "11": 0.039022,
+    "12": 0.008794
+  }
+}

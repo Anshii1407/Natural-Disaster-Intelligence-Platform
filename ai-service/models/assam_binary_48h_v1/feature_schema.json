@@ -1,0 +1,91 @@
+{
+  "model_version": "assam_binary_48h_v1",
+  "created_at": "2026-12-02T14:51:45.271744",
+  "sklearn_version": "1.9.1",
+  "target_column": "target_flood_48h",
+  "prediction_definition": {
+    "prediction_timestamp": "{prediction_date}T23:59:59+05:30",
+    "forecast_window": "[prediction_date + 1d, prediction_date + 2d]",
+    "important_approximation_note": "Current target is a daily-resolution, next-two-calendar-day early-warning approximation derived from date-only IFI onsets, daily IMD rainfall (08:30 IST), and daily CWC stage aggregates \u2014 not an exact hour-level 48-hour forecast."
+  },
+  "selected_feature_set": "rainfall_plus_river",
+  "raw_input_columns": [
+    "prediction_month",
+    "rainfall_prev_1d_mm",
+    "rainfall_prev_3d_mm",
+    "rainfall_prev_5d_mm",
+    "rainfall_prev_7d_mm",
+    "district_thresholded_station_count",
+    "stations_reporting_at_cutoff",
+    "latest_riverlevel_lag_days",
+    "latest_riverlevel_max_m",
+    "latest_riverlevel_mean_m",
+    "min_margin_to_warning_m",
+    "min_margin_to_danger_m",
+    "max_stage_prev_3d_margin_to_warning_m",
+    "riverlevel_change_1d_m",
+    "riverlevel_change_3d_m",
+    "season"
+  ],
+  "numeric_features": [
+    "prediction_month",
+    "rainfall_prev_1d_mm",
+    "rainfall_prev_3d_mm",
+    "rainfall_prev_5d_mm",
+    "rainfall_prev_7d_mm",
+    "district_thresholded_station_count",
+    "stations_reporting_at_cutoff",
+    "latest_riverlevel_lag_days",
+    "latest_riverlevel_max_m",
+    "latest_riverlevel_mean_m",
+    "min_margin_to_warning_m",
+    "min_margin_to_danger_m",
+    "max_stage_prev_3d_margin_to_warning_m",
+    "riverlevel_change_1d_m",
+    "riverlevel_change_3d_m"
+  ],
+  "categorical_features": [
+    "season"
+  ],
+  "engineered_in_pipeline": [
+    "month_sin",
+    "month_cos",
+    "median_imputation_with_missing_indicators",
+    "one_hot_season"
+  ],
+  "transformed_feature_names": [
+    "prediction_month",
+    "rainfall_prev_1d_mm",
+    "rainfall_prev_3d_mm",
+    "rainfall_prev_5d_mm",
+    "rainfall_prev_7d_mm",
+    "district_thresholded_station_count",
+    "stations_reporting_at_cutoff",
+    "latest_riverlevel_lag_days",
+    "latest_riverlevel_max_m",
+    "latest_riverlevel_mean_m",
+    "min_margin_to_warning_m",
+    "min_margin_to_danger_m",
+    "max_stage_prev_3d_margin_to_warning_m",
+    "riverlevel_change_1d_m",
+    "riverlevel_change_3d_m",
+    "month_sin",
+    "month_cos",
+    "missingindicator_riverlevel_change_1d_m",
+    "missingindicator_riverlevel_change_3d_m",
+    "season_MONSOON",
+    "season_POST_MONSOON",
+    "season_PRE_MONSOON",
+    "season_WINTER"
+  ],
+  "frozen_alert_thresholds_from_validation": {
+    "optimal_f1": 0.58,
+    "f2_balanced": 0.273406,
+    "high_recall_80": 0.15,
+    "default_0_50": 0.5
+  },
+  "recommended_primary_threshold": {
+    "name": "f2_balanced",
+    "value": 0.273406
+  }
+}

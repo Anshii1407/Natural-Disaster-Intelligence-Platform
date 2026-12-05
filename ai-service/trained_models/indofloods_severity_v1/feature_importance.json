@@ -1,0 +1,163 @@
+[
+  {
+    "feature": "pre_event_rainfall_prev_1d_mm",
+    "importance_type": "heldout_permutation_f1",
+    "value": 0.050301,
+    "abs_importance": 0.050301,
+    "direction": "std=0.013753"
+  },
+  {
+    "feature": "pre_event_rainfall_prev_5d_mm",
+    "importance_type": "heldout_permutation_f1",
+    "value": -0.049993,
+    "abs_importance": 0.049993,
+    "direction": "std=0.010506"
+  },
+  {
+    "feature": "pre_event_rainfall_prev_10d_mm",
+    "importance_type": "heldout_permutation_f1",
+    "value": -0.038724,
+    "abs_importance": 0.038724,
+    "direction": "std=0.012925"
+  },
+  {
+    "feature": "pre_event_rainfall_prev_7d_mm",
+    "importance_type": "heldout_permutation_f1",
+    "value": -0.021701,
+    "abs_importance": 0.021701,
+    "direction": "std=0.011643"
+  },
+  {
+    "feature": "event_month",
+    "importance_type": "heldout_permutation_f1",
+    "value": -0.01754,
+    "abs_importance": 0.01754,
+    "direction": "std=0.011116"
+  },
+  {
+    "feature": "pre_event_rainfall_prev_3d_mm",
+    "importance_type": "heldout_permutation_f1",
+    "value": 0.012328,
+    "abs_importance": 0.012328,
+    "direction": "std=0.009057"
+  },
+  {
+    "feature": "num__pre_event_rainfall_prev_1d_mm",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.49029,
+    "abs_importance": 0.49029,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "num__pre_event_rainfall_prev_7d_mm",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.318255,
+    "abs_importance": 0.318255,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_10",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.280581,
+    "abs_importance": 0.280581,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_11",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.268286,
+    "abs_importance": 0.268286,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "num__pre_event_rainfall_prev_10d_mm",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.254453,
+    "abs_importance": 0.254453,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_6",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.188606,
+    "abs_importance": 0.188606,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "num__pre_event_rainfall_prev_5d_mm",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.153,
+    "abs_importance": 0.153,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_2",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.152954,
+    "abs_importance": 0.152954,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_3",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.143118,
+    "abs_importance": 0.143118,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_1",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.121042,
+    "abs_importance": 0.121042,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_8",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.097677,
+    "abs_importance": 0.097677,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_5",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.073613,
+    "abs_importance": 0.073613,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_12",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.06163,
+    "abs_importance": 0.06163,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_9",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.057958,
+    "abs_importance": 0.057958,
+    "direction": "decreases_severe_flood_score"
+  },
+  {
+    "feature": "num__pre_event_rainfall_prev_3d_mm",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.051081,
+    "abs_importance": 0.051081,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_4",
+    "importance_type": "standardized_log_odds_coef",
+    "value": 0.039369,
+    "abs_importance": 0.039369,
+    "direction": "increases_severe_flood_score"
+  },
+  {
+    "feature": "cat__event_month_7",
+    "importance_type": "standardized_log_odds_coef",
+    "value": -0.028369,
+    "abs_importance": 0.028369,
+    "direction": "decreases_severe_flood_score"
+  }
+]

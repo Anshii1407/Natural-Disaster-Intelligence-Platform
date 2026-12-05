@@ -3,6 +3,7 @@ import CitizenReport from '../models/CitizenReport.js';
 import GovernmentAlert from '../models/GovernmentAlert.js';
 import { getDatabaseStatus } from '../config/db.js';
 import { validateCoordinates } from '../middleware/validate.js';
+import { getDistrictBoundariesGeoJson } from '../services/mapBoundaryService.js';
 
 // Aggregate consolidated GeoJSON layers for Leaflet
 export const getMapLayers = async (req, res, next) => {
@@ -149,5 +150,16 @@ export const getNearbyHazards = async (req, res, next) => {
     });
   } catch (error) {
     next(error);
+  }
+};
+
+// Return simplified India district polygons (2011 Census + LGD metadata) and state border polylines
+export const getDistrictBoundaries = async (req, res, next) => {
+  try {
+    const boundaryCollection = getDistrictBoundariesGeoJson();
+    res.set('Cache-Control', 'public, max-age=3600');
+    return res.status(200).json(boundaryCollection);
+  } catch (error) {
+    return next(error);
   }
 };

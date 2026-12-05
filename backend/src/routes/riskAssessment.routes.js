@@ -4,8 +4,10 @@ import {
   getLatestAssessments,
   getAssessmentHistory,
 } from '../controllers/riskAssessment.controller.js';
+import { getFloodDistrictRainfall } from '../controllers/flood.controller.js';
 import { requireFields } from '../middleware/validate.js';
-import { authenticateInternalOrAdmin } from '../middleware/auth.js';
+import { authenticateInternalOrAdmin, optionalAuthenticate } from '../middleware/auth.js';
+import { validateDistrictRainfallQuery } from '../middleware/validateFloodPrediction.js';
 
 const router = express.Router();
 
@@ -18,5 +20,11 @@ router.post(
 );
 router.get('/latest', getLatestAssessments);
 router.get('/history', getAssessmentHistory);
+router.get(
+  '/rainfall',
+  optionalAuthenticate,
+  validateDistrictRainfallQuery,
+  getFloodDistrictRainfall
+);
 
 export default router;

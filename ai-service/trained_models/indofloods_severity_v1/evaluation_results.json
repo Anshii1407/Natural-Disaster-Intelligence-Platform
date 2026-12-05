@@ -1,0 +1,89 @@
+{
+  "pipeline_name": "indofloods_severity_v1",
+  "task_definition": "Conditional flood severity classification given a documented flood event (Flood=0 vs Severe Flood=1).",
+  "selected_model": {
+    "model_key": "logistic_regression",
+    "model_name": "LogisticRegression(C=0.05, class_weight=balanced)",
+    "selection_criterion": "Highest 4-fold StratifiedGroupKFold (GaugeID) inner CV F1-score (tie-break ROC-AUC).",
+    "decision_threshold": 0.5,
+    "probability_calibrated": false
+  },
+  "split_summary": {
+    "strategy": "StratifiedGroupKFold(n_splits=5, shuffle=True, random_state=42) grouped by GaugeID",
+    "train_rows": 3639,
+    "train_gauges": 125,
+    "train_severe_rate": 0.3581,
+    "test_rows": 909,
+    "test_gauges": 30,
+    "test_severe_rate": 0.3586
+  },
+  "model_comparison": [
+    {
+      "model_key": "logistic_regression",
+      "model_name": "LogisticRegression(C=0.05, class_weight=balanced)",
+      "cv_mean_accuracy": 0.5777,
+      "cv_mean_precision": 0.4274,
+      "cv_mean_recall": 0.5259,
+      "cv_mean_f1": 0.4714,
+      "cv_mean_roc_auc": 0.5988,
+      "test_accuracy": 0.4763,
+      "test_precision": 0.3611,
+      "test_recall": 0.5982,
+      "test_f1": 0.4503,
+      "test_roc_auc": 0.5478,
+      "test_tn": 238,
+      "test_fp": 345,
+      "test_fn": 131,
+      "test_tp": 195
+    },
+    {
+      "model_key": "random_forest",
+      "model_name": "RandomForestClassifier(n_estimators=200, max_depth=6, class_weight=balanced)",
+      "cv_mean_accuracy": 0.5508,
+      "cv_mean_precision": 0.3919,
+      "cv_mean_recall": 0.4755,
+      "cv_mean_f1": 0.4275,
+      "cv_mean_roc_auc": 0.5693,
+      "test_accuracy": 0.4752,
+      "test_precision": 0.374,
+      "test_recall": 0.6871,
+      "test_f1": 0.4843,
+      "test_roc_auc": 0.52,
+      "test_tn": 208,
+      "test_fp": 375,
+      "test_fn": 102,
+      "test_tp": 224
+    },
+    {
+      "model_key": "decision_tree",
+      "model_name": "DecisionTreeClassifier(max_depth=4, class_weight=balanced)",
+      "cv_mean_accuracy": 0.5597,
+      "cv_mean_precision": 0.4117,
+      "cv_mean_recall": 0.4376,
+      "cv_mean_f1": 0.4112,
+      "cv_mean_roc_auc": 0.5429,
+      "test_accuracy": 0.5358,
+      "test_precision": 0.3824,
+      "test_recall": 0.4785,
+      "test_f1": 0.4251,
+      "test_roc_auc": 0.5067,
+      "test_tn": 331,
+      "test_fp": 252,
+      "test_fn": 170,
+      "test_tp": 156
+    }
+  ],
+  "heldout_test_metrics": {
+    "accuracy": 0.4763,
+    "precision": 0.3611,
+    "recall": 0.5982,
+    "f1_score": 0.4503,
+    "roc_auc": 0.5478,
+    "confusion_matrix": {
+      "tn": 238,
+      "fp": 345,
+      "fn": 131,
+      "tp": 195
+    }
+  }
+}

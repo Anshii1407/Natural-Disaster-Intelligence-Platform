@@ -1,0 +1,281 @@
+{
+  "pipeline_metadata": {
+    "pipeline_name": "NDIP IMD Gridded Daily Rainfall Processing & Feature Engineering Pipeline",
+    "module": "Phase 4 AI Service - Environmental Feature Store",
+    "version": "2.0.0",
+    "execution_timestamp": "2026-11-25T15:04:11.856770",
+    "execution_duration_seconds": 152.88,
+    "python_version": "3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "input_datasets": {
+    "rainfall_netcdf_files": [
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2014_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2014-01-01",
+        "end_date": "2014-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2015_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2015-01-01",
+        "end_date": "2015-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2016_rfp25.nc",
+        "file_size_bytes": 25501500,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2016-01-01",
+        "end_date": "2016-12-31",
+        "days_count": 366
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2017_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2017-01-01",
+        "end_date": "2017-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2018_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2018-01-01",
+        "end_date": "2018-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2019_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2019-01-01",
+        "end_date": "2019-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2020_rfp25.nc",
+        "file_size_bytes": 25501500,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2020-01-01",
+        "end_date": "2020-12-31",
+        "days_count": 366
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2021_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2021-01-01",
+        "end_date": "2021-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2022_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2022-01-01",
+        "end_date": "2022-12-31",
+        "days_count": 365
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2023_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "netcdf_version": "CDF-1",
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2023-01-01",
+        "end_date": "2023-12-31",
+        "days_count": 365
+      }
+    ],
+    "temporal_coverage": {
+      "start_date": "2014-01-01",
+      "end_date": "2023-12-31",
+      "total_days": 3652,
+      "calendar_gaps": []
+    },
+    "spatial_grid": {
+      "latitudes": 129,
+      "longitudes": 135,
+      "total_grid_cells": 17415,
+      "resolution_degrees": 0.25,
+      "variable": "RAINFALL",
+      "units": "mm",
+      "missing_value_sentinel": -999.0
+    },
+    "district_boundaries": {
+      "file_path": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\reference\\2011_Dist.geojson",
+      "total_geojson_features": 641,
+      "districts_processed": 640,
+      "crs": "urn:ogc:def:crs:OGC:1.3:CRS84"
+    },
+    "lgd_master_reference": {
+      "file_path": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\reference\\lgd_district_master.csv",
+      "mapped_districts_count": 638,
+      "unmapped_census_2011_districts": [
+        {
+          "census_2011_code": "634",
+          "district_name": "Yanam",
+          "state_name": "Puducherry"
+        },
+        {
+          "census_2011_code": "636",
+          "district_name": "Mahe",
+          "state_name": "Puducherry"
+        }
+      ]
+    }
+  },
+  "spatial_aggregation": {
+    "method": "Analytical Sutherland-Hodgman polygon-to-grid clipping with Shoelace planar area weighting (hole-aware); dynamic daily renormalization over valid land cells only.",
+    "total_districts": 640,
+    "total_district_day_observations": 2337280,
+    "total_grid_cell_intersections": 10291,
+    "average_grid_cells_per_district": 16.08,
+    "coverage_breakdown_by_observation": {
+      "VALID": 2216759,
+      "PARTIAL_COVERAGE": 105912,
+      "NO_DATA": 14609
+    },
+    "districts_with_full_valid_coverage_count": 602,
+    "districts_with_partial_only_coverage_count": 33,
+    "districts_with_transient_outage_count": 1,
+    "districts_with_permanent_zero_coverage_count": 4,
+    "permanently_uncovered_island_districts": [
+      {
+        "census_2011_code": "587",
+        "district_name": "Lakshadweep",
+        "state_name": "Lakshadweep",
+        "total_intersecting_grid_cells": 24,
+        "missing_days_count": 3652,
+        "reason": "Oceanic island territory outside IMD 0.25-degree land mask (-999.0)"
+      },
+      {
+        "census_2011_code": "638",
+        "district_name": "Nicobar",
+        "state_name": "Andaman & Nicobar Island",
+        "total_intersecting_grid_cells": 20,
+        "missing_days_count": 3652,
+        "reason": "Oceanic island territory outside IMD 0.25-degree land mask (-999.0)"
+      },
+      {
+        "census_2011_code": "639",
+        "district_name": "North & Middle Andaman",
+        "state_name": "Andaman & Nicobar Island",
+        "total_intersecting_grid_cells": 15,
+        "missing_days_count": 3652,
+        "reason": "Oceanic island territory outside IMD 0.25-degree land mask (-999.0)"
+      },
+      {
+        "census_2011_code": "640",
+        "district_name": "South Andaman",
+        "state_name": "Andaman & Nicobar Island",
+        "total_intersecting_grid_cells": 20,
+        "missing_days_count": 3652,
+        "reason": "Oceanic island territory outside IMD 0.25-degree land mask (-999.0)"
+      }
+    ],
+    "transient_outage_districts": [
+      {
+        "census_2011_code": "478",
+        "district_name": "Porbandar",
+        "state_name": "Gujarat",
+        "missing_days_count": 1,
+        "valid_days_count": 3651,
+        "reason": "Transient regional missing-data gap in IMD grid"
+      }
+    ],
+    "dynamic_mask_fluctuations": [
+      {
+        "date": "2023-10-12",
+        "valid_land_cells": 4885,
+        "modal_land_cells": 4964,
+        "missing_cells_delta": 79
+      }
+    ]
+  },
+  "temporal_feature_definitions": {
+    "cutoff_policy": "Strictly pre-event windows end at t-1 (excluding target date t and future dates > t); same-day R1 is stored in a clearly separated column.",
+    "features": {
+      "same_day_rainfall_r1_mm": "Area-weighted rainfall on target date t [t] (same-day assessment only; excluded from pre-event predictors).",
+      "pre_event_rainfall_prev_1d_mm": "Strictly pre-event rainfall on [t-1] (complete 1 consecutive calendar day).",
+      "pre_event_rainfall_prev_3d_mm": "Strictly pre-event cumulative rainfall over [t-3, t-2, t-1] (complete 3 consecutive calendar days).",
+      "pre_event_rainfall_prev_5d_mm": "Strictly pre-event cumulative rainfall over [t-5, ..., t-1] (complete 5 consecutive calendar days).",
+      "pre_event_rainfall_prev_7d_mm": "Strictly pre-event cumulative rainfall over [t-7, ..., t-1] (complete 7 consecutive calendar days).",
+      "pre_event_rainfall_prev_10d_mm": "Strictly pre-event cumulative rainfall over [t-10, ..., t-1] (complete 10 consecutive calendar days)."
+    },
+    "valid_feature_row_counts": {
+      "same_day_rainfall_r1_mm": 2322671,
+      "pre_event_rainfall_prev_1d_mm": 2322035,
+      "pre_event_rainfall_prev_3d_mm": 2320761,
+      "pre_event_rainfall_prev_5d_mm": 2319487,
+      "pre_event_rainfall_prev_7d_mm": 2318213,
+      "pre_event_rainfall_prev_10d_mm": 2316302
+    }
+  },
+  "rainfall_distribution": {
+    "units": "mm",
+    "total_valid_observations": 2322671,
+    "missing_observations_count": 14609,
+    "min_mm": 0.0,
+    "mean_mm": 3.51,
+    "median_mm": 0.0,
+    "p95_mm": 19.56,
+    "p99_mm": 47.88,
+    "max_mm": 603.87
+  },
+  "data_integrity_validation": {
+    "expected_row_count": 2337280,
+    "actual_row_count": 2337280,
+    "row_count_match": true,
+    "non_negative_rainfall_check": true,
+    "missing_value_preservation_check": true,
+    "crs_compatibility_check": true,
+    "strict_pre_event_no_future_leakage": true,
+    "zero_rainfall_count": 1296459,
+    "rainy_district_days_count": 891569
+  },
+  "outputs": {
+    "district_daily_rainfall_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\district_daily_rainfall.csv",
+    "district_rainfall_features_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\district_rainfall_features.csv"
+  },
+  "limitations": [
+    "Processed 10 annual NetCDF file(s) covering 2014-01-01 to 2023-12-31 (3652 days).",
+    "4 island districts (Lakshadweep, Nicobar, North & Middle Andaman, South Andaman) lie outside the IMD 0.25-degree land mask and have NO_DATA across all dates.",
+    "2 Census 2011 Puducherry enclaves (Mahe 636, Yanam 634) do not have 1:1 entries in lgd_district_master.csv and keep empty district_lgd_code without fabrication.",
+    "Boundary days at the start of the series (and days immediately following transient NO_DATA gaps such as Porbandar 2023-10-12) leave incomplete pre-event rolling windows blank rather than zero-filling.",
+    "The 0.25-degree resolution (~27.7 km) smooths hyper-localized convective peaks in steep terrain."
+  ]
+}

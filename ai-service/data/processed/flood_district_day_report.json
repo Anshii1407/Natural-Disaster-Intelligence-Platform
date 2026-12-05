@@ -1,0 +1,61 @@
+{
+  "pipeline_metadata": {
+    "pipeline_name": "ndip_flood_district_day_events",
+    "version": "1.0.0",
+    "execution_timestamp": "2026-11-25T14:19:08.214381",
+    "input_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_events_cleaned.csv",
+    "lgd_master_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\reference\\lgd_district_master.csv",
+    "output_csv_file": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_district_day_events.csv"
+  },
+  "reconciliation": {
+    "input_cleaned_records": 4208,
+    "output_district_day_records": 4208,
+    "records_dropped_or_modified": 0,
+    "reconciliation_status": "PASSED"
+  },
+  "district_day_statistics": {
+    "total_event_records": 4208,
+    "unique_district_day_combinations": 4147,
+    "primary_onset_targets": 4147,
+    "single_incident_district_days": 4098,
+    "multi_incident_duplicate_groups": 49,
+    "duplicate_incident_reports": 61,
+    "duplicate_status_breakdown": {
+      "UNIQUE": 4098,
+      "PRIMARY": 49,
+      "DUPLICATE_INCIDENT": 61
+    }
+  },
+  "spatial_coverage": {
+    "unique_approved_districts": 570,
+    "unique_states_and_uts": 35,
+    "mapping_tier_distribution": {
+      "TIER_1_EXACT": 3968,
+      "TIER_2A_CONTROLLED_ALIAS": 174,
+      "TIER_2B_HISTORICAL_REORGANIZATION": 66
+    },
+    "post_2011_districts_without_census_2011_code": 52,
+    "records_without_census_2011_code": 159
+  },
+  "temporal_coverage": {
+    "min_event_date": "1968-08-01",
+    "max_event_date": "2023-09-12",
+    "unique_years_count": 54,
+    "end_date_before_start_date_source_anomalies": 2
+  },
+  "validation_checks": {
+    "all_dates_valid_iso": true,
+    "all_districts_approved_mapping": true,
+    "all_districts_verified_against_lgd_master": true,
+    "no_missing_district_identifiers": true,
+    "duplicate_groups_traceable": true,
+    "primary_onset_distinguishable_from_duplicates": true,
+    "record_count_preserved": true
+  },
+  "limitations": [
+    "Only single-district records with APPROVED LGD mappings and valid start dates from flood_events_cleaned.csv are included; 2,668 unresolved/multi-district records remain in flood_events_mapping_review.csv.",
+    "159 records across 52 post-2011 districts have census_2011_code='000' and require LGD-to-2011-polygon mapping when joining to Census 2011 rainfall geometries.",
+    "2 source records have raw end_date_iso earlier than start_date_iso (preserved verbatim without alteration).",
+    "Records represent reported flood onsets only; no negative (non-flood) district-day samples are generated in this stage."
+  ]
+}

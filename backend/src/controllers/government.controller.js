@@ -1,12 +1,21 @@
 import GovernmentAlert from '../models/GovernmentAlert.js';
 import CitizenReport from '../models/CitizenReport.js';
 import RiskAssessment from '../models/RiskAssessment.js';
+import AssistanceRequest from '../models/AssistanceRequest.js';
 import { getDatabaseStatus } from '../config/db.js';
+
+export const __govTestDeps = {
+  getDatabaseStatus,
+  GovernmentAlert,
+  CitizenReport,
+  RiskAssessment,
+  AssistanceRequest,
+};
 
 // Aggregate dashboard summary indicators
 export const getDashboardSummary = async (req, res, next) => {
   try {
-    const { isConnected } = getDatabaseStatus();
+    const { isConnected } = __govTestDeps.getDatabaseStatus();
     if (!isConnected) {
       return res.status(200).json({
         success: true,
@@ -15,17 +24,20 @@ export const getDashboardSummary = async (req, res, next) => {
           pendingReportsCount: 0,
           verifiedReportsCount: 0,
           criticalRiskZonesCount: 0,
+          pendingAssistanceRequestsCount: 0,
         },
         note: 'Database disconnected.',
       });
     }
 
-    const [activeAlerts, pendingReports, verifiedReports, criticalRiskZones] = await Promise.all([
-      GovernmentAlert.countDocuments({ status: 'active', expiresAt: { $gte: new Date() } }),
-      CitizenReport.countDocuments({ status: 'pending' }),
-      CitizenReport.countDocuments({ status: 'verified' }),
-      RiskAssessment.countDocuments({ riskLevel: { $in: ['High', 'Severe'] } }),
-    ]);
+    const [activeAlerts, pendingReports, verifiedReports, criticalRiskZones, pendingAssistanceRequests] =
+      await Promise.all([
+        __govTestDeps.GovernmentAlert.countDocuments({ status: 'active', expiresAt: { $gte: new Date() } }),
+        __govTestDeps.CitizenReport.countDocuments({ status: 'pending' }),
+        __govTestDeps.CitizenReport.countDocuments({ status: 'verified' }),
+        __govTestDeps.RiskAssessment.countDocuments({ riskLevel: { $in: ['High', 'Severe'] } }),
+        __govTestDeps.AssistanceRequest.countDocuments({ status: 'pending' }),
+      ]);
 
     res.status(200).json({
       success: true,
@@ -34,6 +46,7 @@ export const getDashboardSummary = async (req, res, next) => {
         pendingReportsCount: pendingReports,
         verifiedReportsCount: verifiedReports,
         criticalRiskZonesCount: criticalRiskZones,
+        pendingAssistanceRequestsCount: pendingAssistanceRequests,
       },
     });
   } catch (error) {

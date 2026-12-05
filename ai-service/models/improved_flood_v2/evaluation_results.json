@@ -1,0 +1,224 @@
+{
+  "baseline_reference": {
+    "model_name": "LogisticRegression(C=0.1, class_weight=balanced)",
+    "validation_metrics": {
+      "threshold": 0.5,
+      "precision": 0.495094,
+      "recall": 0.575944,
+      "f1_score": 0.532468,
+      "pr_auc": 0.560157,
+      "roc_auc": 0.74805,
+      "confusion_matrix": {
+        "tn": 2748,
+        "fp": 669,
+        "fn": 483,
+        "tp": 656,
+        "matrix_2x2": [
+          [
+            2748,
+            669
+          ],
+          [
+            483,
+            656
+          ]
+        ]
+      },
+      "support": {
+        "positives": 1139,
+        "proxy_negatives": 3417,
+        "total": 4556
+      }
+    }
+  },
+  "best_experiment_candidate": {
+    "model_name": "LogReg[compact_log1p_state](C=0.5, balanced)",
+    "model_family": "LogisticRegression",
+    "feature_scope": "compact_log1p_state",
+    "params": {
+      "C": 0.5,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "validation_metrics": {
+      "threshold": 0.5,
+      "pr_auc": 0.548067,
+      "roc_auc": 0.764867,
+      "precision": 0.398382,
+      "recall": 0.734855,
+      "f1_score": 0.516667,
+      "confusion_matrix": {
+        "tn": 2153,
+        "fp": 1264,
+        "fn": 302,
+        "tp": 837,
+        "matrix_2x2": [
+          [
+            2153,
+            1264
+          ],
+          [
+            302,
+            837
+          ]
+        ]
+      }
+    },
+    "pr_auc_delta_vs_baseline": -0.01209
+  },
+  "selection_decision": "RETAIN_ORIGINAL_BASELINE (best experiment delta -0.0121 < +0.005 threshold)",
+  "beats_baseline_meaningfully": false,
+  "min_meaningful_pr_auc_gain_threshold": 0.005,
+  "test_set_used_for_selection": false,
+  "validation_best_per_family": {
+    "LogisticRegression": {
+      "model_name": "LogReg[compact_log1p_state](C=0.5, balanced)",
+      "model_family": "LogisticRegression",
+      "feature_scope": "compact_log1p_state",
+      "params_json": "{\"C\": 0.5, \"class_weight\": \"balanced\", \"max_iter\": 2000, \"random_state\": 42}",
+      "val_pr_auc": 0.548067,
+      "val_roc_auc": 0.764867,
+      "val_f1_score": 0.516667,
+      "val_precision": 0.398382,
+      "val_recall": 0.734855,
+      "val_tn": 2153,
+      "val_fp": 1264,
+      "val_fn": 302,
+      "val_tp": 837,
+      "pr_auc_delta_vs_baseline": -0.01209
+    },
+    "RandomForestClassifier": {
+      "model_name": "RandomForest[compact_log1p+dist](depth=10, leaf=5, balanced_subsample)",
+      "model_family": "RandomForestClassifier",
+      "feature_scope": "compact_log1p+dist",
+      "params_json": "{\"n_estimators\": 300, \"max_depth\": 10, \"min_samples_leaf\": 5, \"max_features\": \"sqrt\", \"class_weight\": \"balanced_subsample\", \"random_state\": 42, \"n_jobs\": -1}",
+      "val_pr_auc": 0.522289,
+      "val_roc_auc": 0.744111,
+      "val_f1_score": 0.516966,
+      "val_precision": 0.416176,
+      "val_recall": 0.682177,
+      "val_tn": 2327,
+      "val_fp": 1090,
+      "val_fn": 362,
+      "val_tp": 777,
+      "pr_auc_delta_vs_baseline": -0.037868
+    },
+    "HistGradientBoostingClassifier": {
+      "model_name": "HistGB[compact_log1p_state](lr=0.03, depth=3, l2=2.0, balanced)",
+      "model_family": "HistGradientBoostingClassifier",
+      "feature_scope": "compact_log1p_state",
+      "params_json": "{\"learning_rate\": 0.03, \"max_iter\": 200, \"max_depth\": 3, \"min_samples_leaf\": 25, \"l2_regularization\": 2.0, \"class_weight\": \"balanced\", \"random_state\": 42}",
+      "val_pr_auc": 0.461582,
+      "val_roc_auc": 0.684937,
+      "val_f1_score": 0.466069,
+      "val_precision": 0.366751,
+      "val_recall": 0.639157,
+      "val_tn": 2160,
+      "val_fp": 1257,
+      "val_fn": 411,
+      "val_tp": 728,
+      "pr_auc_delta_vs_baseline": -0.098575
+    }
+  },
+  "feature_importance_engineered_top10": [
+    {
+      "feature": "log1p_prev_5d",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.132658,
+      "importance_std": 0.009294
+    },
+    {
+      "feature": "log1p_prev_1d",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.078429,
+      "importance_std": 0.009691
+    },
+    {
+      "feature": "event_month",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.060061,
+      "importance_std": 0.005004
+    },
+    {
+      "feature": "log1p_prev_3d",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.029324,
+      "importance_std": 0.005749
+    },
+    {
+      "feature": "state_code",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.006977,
+      "importance_std": 0.00371
+    },
+    {
+      "feature": "log1p_prev_10d",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": 0.005271,
+      "importance_std": 0.001019
+    },
+    {
+      "feature": "log1p_prev_7d",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": -0.003779,
+      "importance_std": 0.003805
+    },
+    {
+      "feature": "rain_1d_to_7d_share",
+      "level": "engineered_feature",
+      "importance_mean_pr_auc_drop": -0.007524,
+      "importance_std": 0.00439
+    }
+  ],
+  "feature_importance_raw_inputs": [
+    {
+      "feature": "pre_event_rainfall_prev_1d_mm",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.271343,
+      "importance_std": 0.004112
+    },
+    {
+      "feature": "pre_event_rainfall_prev_5d_mm",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.132658,
+      "importance_std": 0.009294
+    },
+    {
+      "feature": "pre_event_rainfall_prev_7d_mm",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.091002,
+      "importance_std": 0.010317
+    },
+    {
+      "feature": "event_month",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.060061,
+      "importance_std": 0.005004
+    },
+    {
+      "feature": "pre_event_rainfall_prev_3d_mm",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.029324,
+      "importance_std": 0.005749
+    },
+    {
+      "feature": "state_code",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.006977,
+      "importance_std": 0.00371
+    },
+    {
+      "feature": "pre_event_rainfall_prev_10d_mm",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.005271,
+      "importance_std": 0.001019
+    },
+    {
+      "feature": "district_lgd_code",
+      "level": "raw_input",
+      "importance_mean_pr_auc_drop": 0.0,
+      "importance_std": 0.0
+    }
+  ]
+}

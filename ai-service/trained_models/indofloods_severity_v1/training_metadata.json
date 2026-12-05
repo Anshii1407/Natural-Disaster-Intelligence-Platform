@@ -1,0 +1,79 @@
+{
+  "pipeline_name": "indofloods_severity_v1",
+  "created_at_utc": "2026-11-30T16:49:51.742184+00:00",
+  "sklearn_version": "1.9.1",
+  "dataset_summary": {
+    "raw_events_rows": 4548,
+    "raw_precip_rows": 4548,
+    "matched_event_rows": 4548,
+    "unique_gauges": 155,
+    "date_min": "1965-07-21",
+    "date_max": "2020-09-24",
+    "class_counts": {
+      "Flood": 2919,
+      "Severe Flood": 1629
+    },
+    "zero_10d_precip_events": 68,
+    "identical_precip_profile_rows": 164,
+    "duplicate_gauge_start_date_rows": 0
+  },
+  "target": {
+    "source_column": "Flood Type",
+    "encoded_column": "target_severity",
+    "mapping": {
+      "Flood": 0,
+      "Severe Flood": 1
+    },
+    "conditional_scope": "Conditional on a documented flood event at a CWC river gauge."
+  },
+  "features": {
+    "input_feature_columns": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm",
+      "event_month"
+    ],
+    "numeric_features": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm"
+    ],
+    "categorical_features": [
+      "event_month"
+    ],
+    "source_column_mapping": {
+      "T1d": "pre_event_rainfall_prev_1d_mm",
+      "T3d": "pre_event_rainfall_prev_3d_mm",
+      "T5d": "pre_event_rainfall_prev_5d_mm",
+      "T7d": "pre_event_rainfall_prev_7d_mm",
+      "T10d": "pre_event_rainfall_prev_10d_mm"
+    },
+    "excluded_leakage_columns": [
+      "End Date",
+      "Event Duration (days)",
+      "EventID",
+      "Flood Type",
+      "Flood Volume (cumec)",
+      "GaugeID",
+      "Num Peak FL",
+      "Peak Discharge Date",
+      "Peak Discharge Q (cumec)",
+      "Peak FL Date",
+      "Peak Flood Level (m)",
+      "Recession Time (day)",
+      "Start Date",
+      "Time to Peak (days)",
+      "target_severity"
+    ]
+  },
+  "limitations": [
+    "Predicts conditional severity (Flood vs Severe Flood) given a documented flood event; not a zero-vs-flood occurrence forecaster.",
+    "Trained on 155 CWC river gauge basins in INDOFLOODS; no gauge-to-LGD-district coordinates exist in the dataset.",
+    "Pre-event rainfall alone has moderate discriminative power across unseen gauges because Flood vs Severe Flood depends on basin-specific danger-level stage thresholds and geomorphology.",
+    "Output scores from class_weight='balanced' models are uncalibrated decision scores, NOT calibrated real-world probabilities."
+  ]
+}

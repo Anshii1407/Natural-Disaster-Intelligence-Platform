@@ -1,0 +1,216 @@
+{
+  "audit_metadata": {
+    "audit_timestamp": "2026-11-20T22:45:00+05:30",
+    "project": "National Disaster Intelligence Platform",
+    "module": "Phase 4 AI/ML Service - Flood Risk Prediction",
+    "target_scope": "India-only Flood Risk Prediction",
+    "status": "Research and Dataset Preparation Stage"
+  },
+  "datasets": {
+    "floodevents_indofloods": {
+      "filename": "floodevents_indofloods.csv",
+      "size_bytes": 469728,
+      "rows": 4548,
+      "columns": 13,
+      "primary_key": "EventID",
+      "unique_primary_keys": 4548,
+      "duplicate_rows": 0,
+      "temporal_coverage": {
+        "start_date": "1965-07-21",
+        "end_date": "2020-09-25",
+        "date_format": "YYYY-MM-DD",
+        "missing_dates": 0,
+        "peak_season_months": {
+          "July": 1187,
+          "August": 1351,
+          "September": 730
+        }
+      },
+      "geographic_entities": {
+        "unique_gauges": 155,
+        "has_coordinates": false,
+        "has_district_names": false,
+        "has_state_names": false,
+        "entity_type": "Hydrological River Gauge (CWC)"
+      },
+      "classes": {
+        "Flood": 4007,
+        "Severe Flood": 541
+      },
+      "key_data_quality_concerns": [
+        "Discharge and flood volume missing in ~12.2% to 12.7% of records",
+        "Extreme event duration outliers (max duration 11,147 days / ~30.5 years) due to sensor/datum/warning-level anomalies",
+        "Stage datum inconsistencies (max peak flood level 4,485 m indicates MSL altitude vs relative gauge datum)",
+        "Zero-discharge records present in valid flood entries"
+      ]
+    },
+    "precipitation_variables_indofloods": {
+      "filename": "precipitation_variables_indofloods.csv",
+      "size_bytes": 677548,
+      "rows": 4548,
+      "columns": 11,
+      "primary_key": "EventID",
+      "unique_primary_keys": 4548,
+      "duplicate_rows": 0,
+      "temporal_coverage": {
+        "span": "Pre-flood antecedent cumulative windows (T1d to T10d) for events 1965-2020",
+        "granularity": "Daily cumulative pre-event precipitation (mm)"
+      },
+      "precipitation_metrics_mm": {
+        "T1d": { "min": 0.0, "median": 25.15, "max": 367.71, "mean": 39.30 },
+        "T3d": { "min": 0.0, "median": 64.08, "max": 809.32, "mean": 94.43 },
+        "T7d": { "min": 0.0, "median": 121.72, "max": 1400.36, "mean": 173.23 },
+        "T10d": { "min": 0.0, "median": 161.44, "max": 2123.63, "mean": 227.04 }
+      },
+      "key_data_quality_concerns": [
+        "92 events (2.02%) have T1d = 0.0 mm preceding flood onset",
+        "68 events (1.50%) have 0.0 mm across all 10 antecedent days (dam releases/snowmelt/spatial mismatch)",
+        "Only pre-flood windows are included; zero continuous daily data for non-flood days"
+      ]
+    },
+    "catchment_characteristics_indofloods": {
+      "filename": "catchment_characteristics_indofloods.csv",
+      "size_bytes": 146653,
+      "rows": 155,
+      "columns": 108,
+      "primary_key": "GaugeID",
+      "unique_primary_keys": 155,
+      "duplicate_rows": 0,
+      "feature_groups": {
+        "geomorphology": 62,
+        "climatology_worldclim": 19,
+        "koppen_geiger": 1,
+        "socioeconomic_anthropogenic": 23,
+        "land_cover": 1,
+        "soil_type": 1,
+        "lithology_type": 1
+      },
+      "catchment_drainage_area_km2": {
+        "min": 24.71,
+        "median": 4400.07,
+        "max": 305683.81,
+        "mean": 22622.25
+      },
+      "key_data_quality_concerns": [
+        "Higher-order stream metrics contain structural missingness (8th order 100% null, 7th order 96.8% null)",
+        "No geographic coordinates, station names, river names, or administrative district labels present in file",
+        "Static multi-decadal aggregates only; no dynamic soil moisture or time-varying vegetative indices"
+      ]
+    },
+    "ifi_impacts": {
+      "filename": "India_Flood_Inventory_v3.csv",
+      "size_bytes": 1801579,
+      "rows": 6876,
+      "columns": 23,
+      "primary_key": "UEI",
+      "unique_primary_keys": 6876,
+      "duplicate_rows": 0,
+      "temporal_coverage": {
+        "start_date": "1967-07-02",
+        "end_date": "2023-09-12",
+        "missing_start_dates": 20,
+        "missing_end_dates": 20
+      },
+      "geographic_entities": {
+        "has_coordinates": false,
+        "coordinate_null_pct": 100.0,
+        "location_null_pct": 100.0,
+        "severity_null_pct": 100.0,
+        "area_affected_null_pct": 100.0,
+        "total_unique_states_mentioned": 36,
+        "events_with_districts": 6816,
+        "district_granularity_breakdown": {
+          "single_district": 4438,
+          "2_to_5_districts": 1477,
+          "6_to_20_districts": 662,
+          "over_20_districts": 239,
+          "max_districts_in_single_event": 267
+        }
+      },
+      "impact_metrics": {
+        "human_fatalities_reported_events": 3770,
+        "human_fatalities_null_pct": 45.17,
+        "human_fatalities_stats": {
+          "median": 3.0,
+          "mean": 18.75,
+          "max": 5000.0
+        },
+        "human_injured_null_pct": 84.61,
+        "human_displaced_null_pct": 98.23
+      },
+      "key_data_quality_concerns": [
+        "100% missing coordinates (Latitude, Longitude), Location, and Severity fields",
+        "Coarse spatial aggregation: regional monsoon spells aggregate up to 267 districts into single records",
+        "Reporting bias toward high-casualty/infrastructure loss events",
+        "UTF-8 BOM present on first column header"
+      ]
+    }
+  },
+  "dataset_compatibility_matrix": {
+    "floodevents_vs_precipitation": {
+      "link_field": "EventID",
+      "floodevents_count": 4548,
+      "precipitation_count": 4548,
+      "matched_count": 4548,
+      "orphaned_count": 0,
+      "match_rate_pct": 100.0,
+      "compatibility_status": "FULL_COMPATIBILITY"
+    },
+    "floodevents_vs_catchment": {
+      "link_field": "GaugeID (derived from EventID via regex/split)",
+      "unique_gauges_in_events": 155,
+      "unique_gauges_in_catchment": 155,
+      "matched_gauges": 155,
+      "matched_events": 4548,
+      "match_rate_pct": 100.0,
+      "compatibility_status": "FULL_COMPATIBILITY"
+    },
+    "indofloods_vs_ifi_impacts": {
+      "shared_identifiers": false,
+      "shared_coordinates": false,
+      "shared_administrative_names": false,
+      "overlapping_years_count": 53,
+      "overlapping_year_range": [1967, 2020],
+      "compatibility_status": "INCOMPATIBLE_WITHOUT_EXTERNAL_GAUGE_METADATA",
+      "required_bridge": "Central Water Commission (CWC) Gauge Station Metadata Table containing GaugeID, Station Name, Latitude, Longitude, District, and State"
+    }
+  },
+  "research_feasibility_evaluation": {
+    "research_objective": "Predict whether a flood event will begin within the next 24 hours at a district/location level",
+    "feasibility_verdict": "NOT_FEASIBLE_WITH_CURRENT_RAW_DATASETS_ALONE",
+    "critical_blockers": [
+      {
+        "blocker": "No Negative Samples (Survival/Selection Bias)",
+        "description": "All 4,548 IndoFloods events and 6,876 IFI events represent positive flood occurrences. No non-flood days exist in the datasets. A 24-hour onset classifier cannot be trained without negative baseline days."
+      },
+      {
+        "blocker": "No Continuous Meteorological Time Series",
+        "description": "Precipitation data is restricted to static 10-day pre-flood windows. No continuous daily rainfall or humidity data is available to simulate continuous inference."
+      },
+      {
+        "blocker": "Spatial Disconnect (Catchment vs District)",
+        "description": "IndoFloods is indexed by hydrological gauge catchments with no coordinates or district labels. IFI-Impacts has 100% missing coordinates and bundles up to 267 districts per record."
+      },
+      {
+        "blocker": "Label Leakage Vulnerability",
+        "description": "Including hydrological outcome features (Peak Flood Level, Peak Discharge, Flood Volume, Event Duration, Time to Peak) introduces severe label leakage."
+      },
+      {
+        "blocker": "Forecast vs Observed Reanalysis",
+        "description": "Operational 24h forecasting requires forecast inputs (NWP), whereas IndoFloods provides historical reanalysis rainfall (EM-Earth)."
+      }
+    ],
+    "what_is_supported": [
+      "Conditional flood severity classification (Flood vs Severe Flood given an onset)",
+      "Catchment-scale flood susceptibility profiling using 108 geomorphological and climatological features",
+      "Antecedent rainfall threshold analysis for known flood events",
+      "Macro-level impact assessment and historical disaster frequency analysis at the State level using IFI-Impacts"
+    ],
+    "prerequisite_external_data_required": [
+      "Continuous daily gridded meteorological reanalysis (IMD or ERA5-Land) for both flood and non-flood days across India",
+      "IndoFloods CWC Gauge Station Metadata (GaugeID -> Station, Lat, Lon, River, District, State)",
+      "Official Survey of India / LGD District GeoJSON boundaries",
+      "Operational weather forecast API integration (NWP / GFS / Open-Meteo) for real-time 24h forward prediction"
+    ]
+  }
+}

@@ -3,6 +3,11 @@ import { verifyToken, getInternalServiceKey } from '../utils/jwt.js';
 import User from '../models/User.js';
 import { getDatabaseStatus } from '../config/db.js';
 
+export const __authMiddlewareTestDeps = {
+  getDatabaseStatus,
+  User,
+};
+
 /**
  * Timing-safe string comparison to protect against timing attacks.
  */
@@ -33,7 +38,7 @@ export const authenticate = async (req, res, next) => {
       });
     }
 
-    const token = authHeader.split(' ')[1];
+    const token = authHeader.slice(7).trim();
     let decoded;
 
     try {
@@ -53,10 +58,18 @@ export const authenticate = async (req, res, next) => {
       });
     }
 
-    // If database is connected, verify user still exists and is active
-    const { isConnected } = getDatabaseStatus();
+    if (!decoded?.id || !['CITIZEN', 'ADMIN'].includes(decoded?.role)) {
+      return res.status(401).json({
+        success: false,
+        error: 'Unauthorized',
+        message: 'Authentication token payload is missing valid user claims.',
+      });
+    }
+
+    // If database is connected, verify user still exists, is active, and session tokenVersion is current
+    const { isConnected } = __authMiddlewareTestDeps.getDatabaseStatus();
     if (isConnected) {
-      const user = await User.findById(decoded.id).select('-password');
+      const user = await __authMiddlewareTestDeps.User.findById(decoded.id).select('-password');
       if (!user) {
         return res.status(401).json({
           success: false,
@@ -69,6 +82,13 @@ export const authenticate = async (req, res, next) => {
           success: false,
           error: 'Forbidden',
           message: 'User account has been deactivated.',
+        });
+      }
+      if ((decoded.tokenVersion ?? 0) !== (user.tokenVersion ?? 0)) {
+        return res.status(401).json({
+          success: false,
+          error: 'Unauthorized',
+          message: 'Your session is no longer valid after a security update. Please sign in again.',
         });
       }
       req.user = user;
@@ -105,10 +125,10 @@ export const optionalAuthenticate = async (req, res, next) => {
     const token = authHeader.split(' ')[1];
     try {
       const decoded = verifyToken(token);
-      const { isConnected } = getDatabaseStatus();
+      const { isConnected } = __authMiddlewareTestDeps.getDatabaseStatus();
       if (isConnected) {
-        const user = await User.findById(decoded.id).select('-password');
-        if (user && user.isActive) {
+        const user = await __authMiddlewareTestDeps.User.findById(decoded.id).select('-password');
+        if (user && user.isActive && (decoded.tokenVersion ?? 0) === (user.tokenVersion ?? 0)) {
           req.user = user;
         } else {
           req.user = null;
@@ -197,7 +217,7 @@ export const authenticateInternalOrAdmin = async (req, res, next) => {
 
   // 2. Check Admin JWT Token
   if (authHeader && authHeader.startsWith('Bearer ')) {
-    const token = authHeader.split(' ')[1];
+    const token = authHeader.slice(7).trim();
     let decoded;
 
     try {
@@ -214,6 +234,14 @@ export const authenticateInternalOrAdmin = async (req, res, next) => {
         success: false,
         error: 'Unauthorized',
         message: 'Invalid, malformed, or expired authentication token.',
+      });
+    }
+
+    if (!decoded?.id || !['CITIZEN', 'ADMIN'].includes(decoded?.role)) {
+      return res.status(401).json({
+        success: false,
+        error: 'Unauthorized',
+        message: 'Authentication token payload is missing valid user claims.',
       });
     }
 

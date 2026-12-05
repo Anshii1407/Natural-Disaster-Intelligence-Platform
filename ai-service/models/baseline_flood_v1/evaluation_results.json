@@ -1,0 +1,166 @@
+{
+  "selected_model": {
+    "model_name": "LogisticRegression(C=0.1, class_weight=balanced)",
+    "model_family": "LogisticRegression",
+    "params": {
+      "C": 0.1,
+      "class_weight": "balanced",
+      "max_iter": 2000,
+      "random_state": 42
+    },
+    "selection_criterion": "Validation PR-AUC (average_precision_score)"
+  },
+  "validation_best_per_family": {
+    "LogisticRegression": {
+      "model_name": "LogisticRegression(C=0.1, class_weight=balanced)",
+      "model_family": "LogisticRegression",
+      "params_json": "{\"C\": 0.1, \"class_weight\": \"balanced\", \"max_iter\": 2000, \"random_state\": 42}",
+      "val_pr_auc": 0.560157,
+      "val_roc_auc": 0.74805,
+      "val_f1_score": 0.532468,
+      "val_precision": 0.495094,
+      "val_recall": 0.575944,
+      "val_tn": 2748,
+      "val_fp": 669,
+      "val_fn": 483,
+      "val_tp": 656
+    },
+    "RandomForestClassifier": {
+      "model_name": "RandomForest(max_depth=10, class_weight=None)",
+      "model_family": "RandomForestClassifier",
+      "params_json": "{\"n_estimators\": 300, \"max_depth\": 10, \"min_samples_leaf\": 3, \"class_weight\": null, \"random_state\": 42, \"n_jobs\": -1}",
+      "val_pr_auc": 0.55071,
+      "val_roc_auc": 0.754211,
+      "val_f1_score": 0.029412,
+      "val_precision": 1.0,
+      "val_recall": 0.014925,
+      "val_tn": 3417,
+      "val_fp": 0,
+      "val_fn": 1122,
+      "val_tp": 17
+    },
+    "HistGradientBoostingClassifier": {
+      "model_name": "HistGradientBoosting(lr=0.03, max_depth=3, l2=1.0)",
+      "model_family": "HistGradientBoostingClassifier",
+      "params_json": "{\"learning_rate\": 0.03, \"max_iter\": 300, \"max_depth\": 3, \"min_samples_leaf\": 15, \"l2_regularization\": 1.0, \"random_state\": 42}",
+      "val_pr_auc": 0.464816,
+      "val_roc_auc": 0.673715,
+      "val_f1_score": 0.259259,
+      "val_precision": 0.686792,
+      "val_recall": 0.159789,
+      "val_tn": 3334,
+      "val_fp": 83,
+      "val_fn": 957,
+      "val_tp": 182
+    }
+  },
+  "selected_model_validation_metrics": {
+    "threshold": 0.5,
+    "precision": 0.495094,
+    "recall": 0.575944,
+    "f1_score": 0.532468,
+    "pr_auc": 0.560157,
+    "roc_auc": 0.74805,
+    "confusion_matrix": {
+      "tn": 2748,
+      "fp": 669,
+      "fn": 483,
+      "tp": 656,
+      "matrix_2x2": [
+        [
+          2748,
+          669
+        ],
+        [
+          483,
+          656
+        ]
+      ]
+    },
+    "support": {
+      "positives": 1139,
+      "proxy_negatives": 3417,
+      "total": 4556
+    }
+  },
+  "selected_model_final_test_metrics": {
+    "threshold": 0.5,
+    "precision": 0.382208,
+    "recall": 0.425688,
+    "f1_score": 0.402778,
+    "pr_auc": 0.395862,
+    "roc_auc": 0.670517,
+    "confusion_matrix": {
+      "tn": 1260,
+      "fp": 375,
+      "fn": 313,
+      "tp": 232,
+      "matrix_2x2": [
+        [
+          1260,
+          375
+        ],
+        [
+          313,
+          232
+        ]
+      ]
+    },
+    "support": {
+      "positives": 545,
+      "proxy_negatives": 1635,
+      "total": 2180
+    }
+  },
+  "feature_importance_validation_pr_auc_drop": [
+    {
+      "feature": "pre_event_rainfall_prev_1d_mm",
+      "feature_group": "pre_event_rainfall",
+      "importance_mean_pr_auc_drop": 0.244371,
+      "importance_std": 0.007815
+    },
+    {
+      "feature": "pre_event_rainfall_prev_5d_mm",
+      "feature_group": "pre_event_rainfall",
+      "importance_mean_pr_auc_drop": 0.077092,
+      "importance_std": 0.006218
+    },
+    {
+      "feature": "pre_event_rainfall_prev_7d_mm",
+      "feature_group": "pre_event_rainfall",
+      "importance_mean_pr_auc_drop": 0.064032,
+      "importance_std": 0.004746
+    },
+    {
+      "feature": "event_month",
+      "feature_group": "seasonal_or_spatial",
+      "importance_mean_pr_auc_drop": 0.030773,
+      "importance_std": 0.002483
+    },
+    {
+      "feature": "state_code",
+      "feature_group": "seasonal_or_spatial",
+      "importance_mean_pr_auc_drop": 0.005878,
+      "importance_std": 0.001147
+    },
+    {
+      "feature": "district_lgd_code",
+      "feature_group": "seasonal_or_spatial",
+      "importance_mean_pr_auc_drop": 0.001728,
+      "importance_std": 0.001573
+    },
+    {
+      "feature": "pre_event_rainfall_prev_3d_mm",
+      "feature_group": "pre_event_rainfall",
+      "importance_mean_pr_auc_drop": 8e-05,
+      "importance_std": 0.002635
+    },
+    {
+      "feature": "pre_event_rainfall_prev_10d_mm",
+      "feature_group": "pre_event_rainfall",
+      "importance_mean_pr_auc_drop": -0.003514,
+      "importance_std": 0.002581
+    }
+  ],
+  "probability_caveat": "Model scores are trained on a 3:1 proxy-negative sampled dataset (25% positive) rather than the ~0.09% natural unlabelled rate and must NOT be interpreted directly as calibrated real-world flood probabilities."
+}

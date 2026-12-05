@@ -1,0 +1,244 @@
+{
+  "pipeline_metadata": {
+    "pipeline_name": "NDIP Historical Flood Training Dataset Integration Pipeline",
+    "module": "Phase 4 AI Service - Step 3 Training Dataset Construction",
+    "version": "1.1.0",
+    "execution_timestamp": "2026-11-25T15:05:33.473331",
+    "execution_duration_seconds": 247.51
+  },
+  "historical_rainfall_coverage": {
+    "planned_research_period": "2014-2023",
+    "available_rainfall_years": [
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "unavailable_rainfall_years": [],
+    "rebuilt_rainfall_datasets": true,
+    "valid_netcdf_files": [
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2014_rfp25.nc",
+        "file_name": "RF25_ind2014_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2014-01-01",
+        "end_date": "2014-12-31",
+        "days_count": 365,
+        "years": [
+          2014
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2015_rfp25.nc",
+        "file_name": "RF25_ind2015_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2015-01-01",
+        "end_date": "2015-12-31",
+        "days_count": 365,
+        "years": [
+          2015
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2016_rfp25.nc",
+        "file_name": "RF25_ind2016_rfp25.nc",
+        "file_size_bytes": 25501500,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2016-01-01",
+        "end_date": "2016-12-31",
+        "days_count": 366,
+        "years": [
+          2016
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2017_rfp25.nc",
+        "file_name": "RF25_ind2017_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2017-01-01",
+        "end_date": "2017-12-31",
+        "days_count": 365,
+        "years": [
+          2017
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2018_rfp25.nc",
+        "file_name": "RF25_ind2018_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2018-01-01",
+        "end_date": "2018-12-31",
+        "days_count": 365,
+        "years": [
+          2018
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2019_rfp25.nc",
+        "file_name": "RF25_ind2019_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2019-01-01",
+        "end_date": "2019-12-31",
+        "days_count": 365,
+        "years": [
+          2019
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2020_rfp25.nc",
+        "file_name": "RF25_ind2020_rfp25.nc",
+        "file_size_bytes": 25501500,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2020-01-01",
+        "end_date": "2020-12-31",
+        "days_count": 366,
+        "years": [
+          2020
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2021_rfp25.nc",
+        "file_name": "RF25_ind2021_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2021-01-01",
+        "end_date": "2021-12-31",
+        "days_count": 365,
+        "years": [
+          2021
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2022_rfp25.nc",
+        "file_name": "RF25_ind2022_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2022-01-01",
+        "end_date": "2022-12-31",
+        "days_count": 365,
+        "years": [
+          2022
+        ]
+      },
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_ind2023_rfp25.nc",
+        "file_name": "RF25_ind2023_rfp25.nc",
+        "file_size_bytes": 25431832,
+        "variable": "RAINFALL",
+        "units": "mm",
+        "missing_sentinel": -999.0,
+        "start_date": "2023-01-01",
+        "end_date": "2023-12-31",
+        "days_count": 365,
+        "years": [
+          2023
+        ]
+      }
+    ],
+    "skipped_invalid_netcdf_files": [
+      {
+        "file_path": "C:\\Users\\Asus\\Downloads\\RF25_indselect_rfp25.nc",
+        "file_name": "RF25_indselect_rfp25.nc",
+        "reason": "NetCDF file is empty or truncated (0 bytes): C:\\Users\\Asus\\Downloads\\RF25_indselect_rfp25.nc"
+      }
+    ],
+    "rainfall_date_range": {
+      "min_date": "2014-01-01",
+      "max_date": "2023-12-31"
+    }
+  },
+  "dataset_statistics": {
+    "total_district_day_records": 2337280,
+    "unique_census_2011_districts": 640,
+    "unique_lgd_mapped_districts": 638,
+    "unique_dates": 3652,
+    "missing_rainfall_records": 14609,
+    "complete_10d_pre_event_records": 2316302,
+    "label_status_breakdown": {
+      "UNLABELLED_NO_EVENT_REPORT": 2313313,
+      "CONFIRMED_FLOOD_EVENT": 2054,
+      "UNKNOWN_NO_RAINFALL_COVERAGE": 14609,
+      "UNKNOWN_UNMAPPED_LGD": 7304
+    },
+    "data_quality_status_breakdown": {
+      "BOUNDARY_OR_GAP_INCOMPLETE_WINDOW": 6350,
+      "COMPLETE_VALID": 2203395,
+      "PARTIAL_RAINFALL_COVERAGE": 105622,
+      "NO_RAINFALL_COVERAGE": 14609,
+      "UNMAPPED_LGD_IDENTIFIER": 7304
+    }
+  },
+  "flood_label_reconciliation": {
+    "total_cleaned_district_day_event_rows": 4208,
+    "total_unique_district_day_onsets": 4147,
+    "outside_available_rainfall_years_rows": 1940,
+    "outside_available_rainfall_years_primary_onsets": 1939,
+    "in_rainfall_years_matched_event_rows": 2113,
+    "in_rainfall_years_matched_primary_onsets": 2054,
+    "in_rainfall_years_unmatched_event_rows": 155,
+    "in_rainfall_years_unmatched_primary_onsets": 154,
+    "matched_positive_quality_breakdown": {
+      "COMPLETE_VALID": 2027,
+      "PARTIAL_RAINFALL_COVERAGE": 27
+    },
+    "matched_positive_coverage_breakdown": {
+      "VALID": 2027,
+      "PARTIAL_COVERAGE": 27
+    },
+    "reconciliation_passed": true
+  },
+  "leakage_and_label_integrity": {
+    "prediction_cutoff_policy": "Strictly pre-event predictors (`pre_event_rainfall_prev_{1,3,5,7,10}d_mm`) use only completed calendar days [t-k, ..., t-1] prior to flood onset date t. `same_day_rainfall_r1_mm` is isolated for same-day assessment only and must be excluded from pre-event forecasting.",
+    "prediction_horizon_note": "Because IFI records daily onset dates without sub-daily timestamps and IMD daily rainfall spans 08:30 IST to 08:30 IST, this dataset supports next-day onset prediction conditioned on rainfall accumulated up to day t-1 rather than claiming sub-daily 24-hour lead precision.",
+    "negative_labels_generated": 0,
+    "synthetic_data_generated": false,
+    "validation_checks": {
+      "district_date_uniqueness_passed": true,
+      "lgd_date_uniqueness_passed": true,
+      "zero_fabricated_negative_labels": true,
+      "daily_vs_feature_alignment_passed": true,
+      "missing_rainfall_preserved_as_blank": true,
+      "pre_event_cutoff_enforced": true,
+      "event_reconciliation_passed": true
+    }
+  },
+  "outputs": {
+    "flood_training_dataset_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_training_dataset.csv",
+    "flood_training_unmatched_events_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_training_unmatched_events.csv"
+  },
+  "limitations": [
+    "155 event rows (154 primary onsets) inside available rainfall years occur in post-2011 districts without separate Census 2011 polygons and are preserved in flood_training_unmatched_events.csv without fabricating rainfall.",
+    "7,304 rows (Yanam 634 and Mahe 636) lack LGD codes in lgd_district_master.csv and are flagged UNKNOWN_UNMAPPED_LGD.",
+    "14,609 rows have NO_DATA rainfall coverage (oceanic island districts and transient grid outages) and are flagged UNKNOWN_NO_RAINFALL_COVERAGE.",
+    "No negative labels (0) are generated because absence of an IFI report does not prove physical non-flood status."
+  ]
+}

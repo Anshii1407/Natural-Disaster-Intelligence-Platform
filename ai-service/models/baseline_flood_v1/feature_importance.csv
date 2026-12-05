@@ -1,0 +1,9 @@
+feature,feature_group,importance_mean_pr_auc_drop,importance_std
+pre_event_rainfall_prev_1d_mm,pre_event_rainfall,0.244371,0.007815
+pre_event_rainfall_prev_5d_mm,pre_event_rainfall,0.077092,0.006218
+pre_event_rainfall_prev_7d_mm,pre_event_rainfall,0.064032,0.004746
+event_month,seasonal_or_spatial,0.030773,0.002483
+state_code,seasonal_or_spatial,0.005878,0.001147
+district_lgd_code,seasonal_or_spatial,0.001728,0.001573
+pre_event_rainfall_prev_3d_mm,pre_event_rainfall,8e-05,0.002635
+pre_event_rainfall_prev_10d_mm,pre_event_rainfall,-0.003514,0.002581

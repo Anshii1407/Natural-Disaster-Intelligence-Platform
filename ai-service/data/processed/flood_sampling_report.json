@@ -1,0 +1,219 @@
+{
+  "pipeline_metadata": {
+    "pipeline_name": "NDIP Modeling Sample Preparation & Chronological Split Pipeline",
+    "module": "Phase 4 AI Service - Flood Risk Modeling Dataset Preparation",
+    "version": "1.0.0",
+    "execution_timestamp": "2026-11-25T23:49:46.362738",
+    "execution_duration_seconds": 50.56
+  },
+  "sampling_configuration": {
+    "input_dataset": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_training_dataset.csv",
+    "chronological_splits": {
+      "train": "2014-2020",
+      "validation": "2021-2022",
+      "test": "2023-2023"
+    },
+    "buffer_days": 14,
+    "target_max_neg_to_pos_ratio": 3,
+    "random_seed": 42,
+    "stratification_hierarchy": [
+      "SAME_DISTRICT_YEAR_MONTH",
+      "SAME_DISTRICT_YEAR_SEASON",
+      "SAME_STATE_YEAR_MONTH",
+      "SAME_YEAR_MONTH"
+    ]
+  },
+  "feature_policy": {
+    "model_predictor_features": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm",
+      "event_month",
+      "state_code",
+      "district_lgd_code"
+    ],
+    "pre_event_rainfall_features": [
+      "pre_event_rainfall_prev_1d_mm",
+      "pre_event_rainfall_prev_3d_mm",
+      "pre_event_rainfall_prev_5d_mm",
+      "pre_event_rainfall_prev_7d_mm",
+      "pre_event_rainfall_prev_10d_mm"
+    ],
+    "temporal_seasonal_features": [
+      "event_month"
+    ],
+    "static_geographic_features": [
+      "state_code",
+      "district_lgd_code"
+    ],
+    "excluded_leakage_columns": [
+      "same_day_rainfall_r1_mm",
+      "event_raw_row_id",
+      "event_uei",
+      "event_source",
+      "event_mapping_tier",
+      "event_mapping_confidence",
+      "event_duplicate_status",
+      "event_duplicate_group_id",
+      "event_incident_count",
+      "label_source"
+    ]
+  },
+  "label_provenance": {
+    "1_CONFIRMED_FLOOD_EVENT": "Documented primary flood onset from IFI v3 with COMPLETE_VALID pre-event rainfall features.",
+    "0_PROXY_NEGATIVE": "Sampled from UNLABELLED_NO_EVENT_REPORT (COMPLETE_VALID) outside +/-14 days of any documented flood event in the same district; represents absence of a reported event, NOT a physically verified flood-free day."
+  },
+  "sample_counts": {
+    "total_modeling_samples": 8108,
+    "total_positives": 2027,
+    "total_proxy_negatives": 6081,
+    "overall_achieved_neg_to_pos_ratio": 3.0,
+    "class_imbalance_note": "Controlled 3.0:1 proxy-negative to positive ratio (25.0% positive) vs. ~0.09% raw unlabelled positive rate; predicted probabilities require calibration or prior-adjustment for operational deployment.",
+    "by_split": {
+      "train": {
+        "years": "2014-2020",
+        "date_range": {
+          "min_date": "2014-01-22",
+          "max_date": "2020-11-30"
+        },
+        "positives": 343,
+        "proxy_negatives": 1029,
+        "total_samples": 1372,
+        "achieved_neg_to_pos_ratio": 3.0,
+        "positive_class_share": 0.25,
+        "eligible_candidate_pool_outside_buffer": 1531477,
+        "buffer_excluded_candidates": 9115,
+        "proxy_negative_stratum_breakdown": {
+          "SAME_DISTRICT_YEAR_SEASON": 126,
+          "SAME_DISTRICT_YEAR_MONTH": 878,
+          "SAME_STATE_YEAR_MONTH": 25
+        }
+      },
+      "validation": {
+        "years": "2021-2022",
+        "date_range": {
+          "min_date": "2021-01-03",
+          "max_date": "2022-12-22"
+        },
+        "positives": 1139,
+        "proxy_negatives": 3417,
+        "total_samples": 4556,
+        "achieved_neg_to_pos_ratio": 3.0,
+        "positive_class_share": 0.25,
+        "eligible_candidate_pool_outside_buffer": 420401,
+        "buffer_excluded_candidates": 20110,
+        "proxy_negative_stratum_breakdown": {
+          "SAME_DISTRICT_YEAR_MONTH": 1730,
+          "SAME_DISTRICT_YEAR_SEASON": 1569,
+          "SAME_STATE_YEAR_MONTH": 118
+        }
+      },
+      "test": {
+        "years": "2023-2023",
+        "date_range": {
+          "min_date": "2023-01-15",
+          "max_date": "2023-12-06"
+        },
+        "positives": 545,
+        "proxy_negatives": 1635,
+        "total_samples": 2180,
+        "achieved_neg_to_pos_ratio": 3.0,
+        "positive_class_share": 0.25,
+        "eligible_candidate_pool_outside_buffer": 211374,
+        "buffer_excluded_candidates": 8891,
+        "proxy_negative_stratum_breakdown": {
+          "SAME_DISTRICT_YEAR_MONTH": 861,
+          "SAME_DISTRICT_YEAR_SEASON": 624,
+          "SAME_STATE_YEAR_MONTH": 150
+        }
+      }
+    },
+    "by_year": {
+      "2014": {
+        "positives": 32,
+        "proxy_negatives": 96,
+        "total": 128
+      },
+      "2015": {
+        "positives": 23,
+        "proxy_negatives": 69,
+        "total": 92
+      },
+      "2016": {
+        "positives": 47,
+        "proxy_negatives": 141,
+        "total": 188
+      },
+      "2017": {
+        "positives": 49,
+        "proxy_negatives": 147,
+        "total": 196
+      },
+      "2018": {
+        "positives": 42,
+        "proxy_negatives": 126,
+        "total": 168
+      },
+      "2019": {
+        "positives": 85,
+        "proxy_negatives": 255,
+        "total": 340
+      },
+      "2020": {
+        "positives": 65,
+        "proxy_negatives": 195,
+        "total": 260
+      },
+      "2021": {
+        "positives": 247,
+        "proxy_negatives": 741,
+        "total": 988
+      },
+      "2022": {
+        "positives": 892,
+        "proxy_negatives": 2676,
+        "total": 3568
+      },
+      "2023": {
+        "positives": 545,
+        "proxy_negatives": 1635,
+        "total": 2180
+      }
+    }
+  },
+  "exclusions": {
+    "total_input_training_grid_rows": 2337280,
+    "counts_by_reason": {
+      "BOUNDARY_OR_GAP_INCOMPLETE_WINDOW": 6350,
+      "PARTIAL_RAINFALL_COVERAGE_UNLABELLED": 105595,
+      "PARTIAL_RAINFALL_COVERAGE_POSITIVE": 27,
+      "NO_RAINFALL_COVERAGE": 14609,
+      "UNMAPPED_LGD_IDENTIFIER": 7304,
+      "POST_2011_DISTRICT_NO_CENSUS_2011_POLYGON": 155,
+      "WITHIN_EVENT_BUFFER_14D": 38116,
+      "NOT_SAMPLED_ELIGIBLE_CANDIDATE_POOL": 2157171
+    }
+  },
+  "validation_checks": {
+    "chronological_split_integrity_confirmed": true,
+    "no_duplicate_district_date_samples": true,
+    "all_complete_valid_positives_retained": true,
+    "zero_missing_predictors": true,
+    "zero_same_day_or_future_leakage_columns": true
+  },
+  "outputs": {
+    "flood_modeling_dataset_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_modeling_dataset.csv",
+    "flood_train_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_train.csv",
+    "flood_validation_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_validation.csv",
+    "flood_test_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_test.csv",
+    "flood_excluded_samples_csv": "C:\\Users\\Asus\\Natural-Disaster-Intelligence-Platform\\ai-service\\data\\processed\\flood_excluded_samples.csv"
+  },
+  "limitations": [
+    "Proxy-negatives reflect absence of a documented IFI flood report outside +/-14 days, not ground-truth physical non-inundation.",
+    "27 PARTIAL_RAINFALL_COVERAGE positives and 155 post-2011 district flood rows are excluded from the primary modeling dataset.",
+    "Positive report density rises sharply in 2021-2023 (1,684 of 2,027 COMPLETE_VALID positives) compared to 2014-2020 (343 positives) due to improved disaster reporting.",
+    "Downstream models must evaluate calibration and adjust threshold/priors if deploying on full continuous district-day populations."
+  ]
+}

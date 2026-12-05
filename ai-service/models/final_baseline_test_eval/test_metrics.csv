@@ -1,0 +1,2 @@
+model_name,split,year,total_samples,positives,proxy_negatives,threshold,pr_auc,roc_auc,precision,recall,f1_score,accuracy,tn,fp,fn,tp
+"LogisticRegression(C=0.1, class_weight=balanced)",test,2023,2180,545,1635,0.5,0.395862,0.670517,0.382208,0.425688,0.402778,0.684404,1260,375,313,232

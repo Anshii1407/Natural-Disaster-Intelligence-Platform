@@ -1,13 +1,25 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { AuthContext } from './authContextDef';
 import { loginApi, registerApi, getMeApi } from '../services/authApi';
+import {
+  TOKEN_STORAGE_KEY,
+  SESSION_EXPIRED_EVENT,
+  isJwtTokenValidAndUnexpired,
+  getJwtRemainingMs,
+} from '../utils/jwtClient';
 
-const TOKEN_STORAGE_KEY = 'ndip_auth_token';
+const MAX_TIMEOUT_MS = 2147483647;
 
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(null);
   const [token, setToken] = useState(null);
   const [isLoading, setIsLoading] = useState(true);
+
+  const clearSessionState = useCallback(() => {
+    localStorage.removeItem(TOKEN_STORAGE_KEY);
+    setToken(null);
+    setUser(null);
+  }, []);
 
   // Initialize auth state on mount from stored JWT token
   useEffect(() => {
@@ -15,8 +27,11 @@ export function AuthProvider({ children }) {
 
     async function initializeAuth() {
       const storedToken = localStorage.getItem(TOKEN_STORAGE_KEY);
-      if (!storedToken) {
+      if (!storedToken || !isJwtTokenValidAndUnexpired(storedToken)) {
+        localStorage.removeItem(TOKEN_STORAGE_KEY);
         if (isMounted) {
+          setToken(null);
+          setUser(null);
           setIsLoading(false);
         }
         return;
@@ -24,9 +39,21 @@ export function AuthProvider({ children }) {
 
       try {
         const response = await getMeApi(storedToken);
-        if (isMounted && response?.user) {
+        const verifiedUser = response?.user;
+        if (
+          isMounted &&
+          verifiedUser &&
+          ['CITIZEN', 'ADMIN'].includes(verifiedUser.role) &&
+          isJwtTokenValidAndUnexpired(storedToken)
+        ) {
           setToken(storedToken);
-          setUser(response.user);
+          setUser(verifiedUser);
+        } else {
+          localStorage.removeItem(TOKEN_STORAGE_KEY);
+          if (isMounted) {
+            setToken(null);
+            setUser(null);
+          }
         }
       } catch {
         // Token is invalid, expired, or server rejected it: safely purge
@@ -49,20 +76,83 @@ export function AuthProvider({ children }) {
     };
   }, []);
 
+  // Automatically log out when the active JWT reaches its `exp` deadline
+  useEffect(() => {
+    if (!token) return undefined;
+
+    const remainingMs = getJwtRemainingMs(token);
+    const delayMs = Math.min(Math.max(0, remainingMs), MAX_TIMEOUT_MS);
+    const timer = setTimeout(() => {
+      clearSessionState();
+    }, delayMs);
+
+    return () => clearTimeout(timer);
+  }, [token, clearSessionState]);
+
+  // Synchronize logout across browser tabs, bfcache restores, history back, and API 401s
+  useEffect(() => {
+    const verifyActiveStorageSession = () => {
+      const storedToken = localStorage.getItem(TOKEN_STORAGE_KEY);
+      if (!storedToken || !isJwtTokenValidAndUnexpired(storedToken)) {
+        clearSessionState();
+      }
+    };
+
+    const handleStorage = (e) => {
+      if (e.key === null || e.key === TOKEN_STORAGE_KEY) {
+        verifyActiveStorageSession();
+      }
+    };
+
+    const handlePageShow = () => {
+      verifyActiveStorageSession();
+    };
+
+    const handlePopState = () => {
+      verifyActiveStorageSession();
+    };
+
+    const handleSessionExpired = () => {
+      clearSessionState();
+    };
+
+    window.addEventListener('storage', handleStorage);
+    window.addEventListener('pageshow', handlePageShow);
+    window.addEventListener('popstate', handlePopState);
+    window.addEventListener(SESSION_EXPIRED_EVENT, handleSessionExpired);
+
+    return () => {
+      window.removeEventListener('storage', handleStorage);
+      window.removeEventListener('pageshow', handlePageShow);
+      window.removeEventListener('popstate', handlePopState);
+      window.removeEventListener(SESSION_EXPIRED_EVENT, handleSessionExpired);
+    };
+  }, [clearSessionState]);
+
   const login = useCallback(async (email, password) => {
     const data = await loginApi({ email, password });
-    if (data?.token && data?.user) {
+    if (
+      data?.token &&
+      data?.user &&
+      ['CITIZEN', 'ADMIN'].includes(data.user.role) &&
+      isJwtTokenValidAndUnexpired(data.token)
+    ) {
       localStorage.setItem(TOKEN_STORAGE_KEY, data.token);
       setToken(data.token);
       setUser(data.user);
       return data.user;
     }
-    throw new Error('Authentication response did not contain user credentials.');
+    throw new Error('Authentication response did not contain valid credentials.');
   }, []);
 
   const register = useCallback(async (name, email, password) => {
     const data = await registerApi({ name, email, password });
-    if (data?.token && data?.user) {
+    if (
+      data?.token &&
+      data?.user &&
+      ['CITIZEN', 'ADMIN'].includes(data.user.role) &&
+      isJwtTokenValidAndUnexpired(data.token)
+    ) {
       localStorage.setItem(TOKEN_STORAGE_KEY, data.token);
       setToken(data.token);
       setUser(data.user);
@@ -72,17 +162,17 @@ export function AuthProvider({ children }) {
   }, []);
 
   const logout = useCallback(() => {
-    localStorage.removeItem(TOKEN_STORAGE_KEY);
-    setToken(null);
-    setUser(null);
-  }, []);
+    clearSessionState();
+  }, [clearSessionState]);
+
+  const hasValidSession = Boolean(user && token && isJwtTokenValidAndUnexpired(token));
 
   const value = {
-    user,
-    token,
+    user: hasValidSession ? user : null,
+    token: hasValidSession ? token : null,
     isLoading,
-    isAuthenticated: Boolean(user),
-    isAdmin: user?.role === 'ADMIN',
+    isAuthenticated: hasValidSession,
+    isAdmin: hasValidSession && user?.role === 'ADMIN',
     login,
     register,
     logout,

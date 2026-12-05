@@ -1,12 +1,14 @@
 import React from 'react';
-import { Navigate, useLocation, Link } from 'react-router-dom';
+import { Navigate, useLocation, useNavigate, Link } from 'react-router-dom';
 import { ShieldAlert, ArrowLeft, LogOut, Loader2 } from 'lucide-react';
 import { useAuth } from '../../hooks/useAuth';
 import StatusBadge from './StatusBadge';
+import { TOKEN_STORAGE_KEY, isJwtTokenValidAndUnexpired } from '../../utils/jwtClient';
 
-export default function ProtectedRoute({ children, requiredRole }) {
-  const { user, isAuthenticated, isLoading, logout } = useAuth();
+export default function ProtectedRoute({ children, requiredRole = null, allowedRoles = null }) {
+  const { user, token, isAuthenticated, isLoading, logout } = useAuth();
   const location = useLocation();
+  const navigate = useNavigate();
 
   if (isLoading) {
     return (
@@ -19,11 +21,27 @@ export default function ProtectedRoute({ children, requiredRole }) {
     );
   }
 
-  if (!isAuthenticated) {
+  const storedToken =
+    typeof window !== 'undefined' ? window.localStorage.getItem(TOKEN_STORAGE_KEY) : token;
+  const hasValidSession = Boolean(
+    isAuthenticated &&
+      user &&
+      token &&
+      storedToken === token &&
+      isJwtTokenValidAndUnexpired(token)
+  );
+
+  if (!hasValidSession) {
     return <Navigate to="/login" state={{ from: location }} replace />;
   }
 
-  if (requiredRole && user?.role !== requiredRole) {
+  const effectiveRoles = allowedRoles || (requiredRole ? [requiredRole] : null);
+  if (!user?.role || (effectiveRoles && !effectiveRoles.includes(user.role))) {
+    const handleSwitchAccount = () => {
+      logout();
+      navigate('/login', { replace: true });
+    };
+
     return (
       <div className="max-w-2xl mx-auto py-12 px-4 sm:px-6 text-center space-y-6">
         <div className="w-16 h-16 rounded-2xl bg-rose-500/10 border border-rose-500/30 flex items-center justify-center text-rose-400 mx-auto">
@@ -33,15 +51,17 @@ export default function ProtectedRoute({ children, requiredRole }) {
         <div className="space-y-2">
           <div className="flex items-center justify-center gap-2">
             <StatusBadge variant="alert">Access Restricted</StatusBadge>
-            <StatusBadge variant="info">Role: {user.role}</StatusBadge>
+            <StatusBadge variant="info">
+              {user.role === 'ADMIN' ? 'Government Official' : 'Citizen Account'}
+            </StatusBadge>
           </div>
           <h2 className="text-2xl font-bold text-cool-white">
-            Administrative Authorization Required
+            Government Official Access Required
           </h2>
           <p className="text-sm text-cool-muted max-w-lg mx-auto leading-relaxed">
-            Module 4 Government Dashboard is strictly restricted to designated emergency management
-            authorities and response coordinators with <span className="text-cool-white font-medium">ADMIN</span> credentials.
-            Public accounts with Citizen status cannot access triage, verification, or broadcast tools.
+            Module 4 (Government Dashboard) is restricted to authorized emergency management officials.
+            Citizen accounts can access Risk Assessment, Disaster Map, and Citizen Reporting, but cannot
+            access government triage, alert broadcasts, or administrative tools.
           </p>
         </div>
 
@@ -62,7 +82,7 @@ export default function ProtectedRoute({ children, requiredRole }) {
           </Link>
           <button
             type="button"
-            onClick={logout}
+            onClick={handleSwitchAccount}
             className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-navy-elevated hover:bg-navy-surface border border-navy-border text-cool-muted hover:text-cool-white text-sm font-medium transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-electric"
           >
             <LogOut className="w-4 h-4" />

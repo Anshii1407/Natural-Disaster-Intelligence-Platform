@@ -3,6 +3,7 @@ import { Link, useNavigate, useLocation, Navigate } from 'react-router-dom';
 import { LogIn, Mail, Lock, Eye, EyeOff, AlertCircle, Loader2, ShieldCheck } from 'lucide-react';
 import { useAuth } from '../hooks/useAuth';
 import StatusBadge from '../components/common/StatusBadge';
+import { resolvePostLoginDestination } from '../utils/jwtClient';
 
 export default function LoginPage() {
   const { login, isAuthenticated, user } = useAuth();
@@ -15,10 +16,10 @@ export default function LoginPage() {
   const [formError, setFormError] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
 
-  // If already logged in, redirect away from login page
+  // If already logged in, redirect away from login page subject to role permissions
   if (isAuthenticated && user) {
-    const fromPath = location.state?.from?.pathname || (user.role === 'ADMIN' ? '/dashboard' : '/assessment');
-    return <Navigate to={fromPath} replace />;
+    const destination = resolvePostLoginDestination(location.state?.from, user);
+    return <Navigate to={destination} replace />;
   }
 
   const handleSubmit = async (e) => {
@@ -45,7 +46,7 @@ export default function LoginPage() {
     try {
       setIsSubmitting(true);
       const authenticatedUser = await login(trimmedEmail, password);
-      const destination = location.state?.from?.pathname || (authenticatedUser?.role === 'ADMIN' ? '/dashboard' : '/assessment');
+      const destination = resolvePostLoginDestination(location.state?.from, authenticatedUser);
       navigate(destination, { replace: true });
     } catch (err) {
       setFormError(err.message || 'Login failed. Please check your credentials.');
@@ -145,6 +146,14 @@ export default function LoginPage() {
                   {showPassword ? <EyeOff className="w-4 h-4" /> : <Eye className="w-4 h-4" />}
                 </button>
               </div>
+              <div className="flex justify-end pt-1">
+                <Link
+                  to="/forgot-password"
+                  className="text-xs font-medium text-electric hover:text-electric-hover underline underline-offset-2 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric rounded"
+                >
+                  Forgot Password?
+                </Link>
+              </div>
             </div>
 
             {/* Submit Button */}
@@ -173,6 +182,7 @@ export default function LoginPage() {
               Need access for public incident reporting?{' '}
               <Link
                 to="/register"
+                state={{ from: location.state?.from }}
                 className="text-electric hover:text-electric-hover font-medium underline underline-offset-2 focus-visible:outline-none focus-visible:ring-1 focus-visible:ring-electric rounded"
               >
                 Register Citizen Account
@@ -184,7 +194,7 @@ export default function LoginPage() {
         {/* Security Notice */}
         <div className="flex items-center justify-center gap-2 text-[11px] text-cool-faint text-center">
           <ShieldCheck className="w-4 h-4 text-cool-muted" />
-          <span>Protected by Rate Limiting and JWT Role Authorization</span>
+          <span>Secured role-based access for citizens and authorized officials</span>
         </div>
       </div>
     </div>
